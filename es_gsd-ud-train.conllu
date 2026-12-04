@@ -159502,29 +159502,31 @@
 
 # sent_id = es-train-011-s271
 # text = Poco después de haberse introducido el primer tema, el estudio progresa con rapidez hacia un segundo tema, de breve duración.
-1	Poco	poco	ADV	_	_	5	advmod	_	_
-2	después	después	ADV	_	ExtPos=ADP	5	case	_	_
+1	Poco	poco	ADV	_	_	6	advmod	_	_
+2	después	después	ADV	_	ExtPos=ADP	6	case	_	_
 3	de	de	ADP	_	_	2	fixed	_	_
-4	haberse	haber	AUX	_	VerbForm=Inf	5	aux	_	_
-5	introducido	introducir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	12	advcl	_	_
-6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
-7	primer	primero	ADJ	_	Gender=Masc|Number=Sing|NumType=Ord	8	amod	_	_
-8	tema	tema	NOUN	_	Gender=Masc|Number=Sing	5	obj	_	SpaceAfter=No
-9	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
-10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
-11	estudio	estudio	NOUN	_	Gender=Masc|Number=Sing	12	nsubj	_	_
-12	progresa	progresar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-13	con	con	ADP	_	_	14	case	_	_
-14	rapidez	rapidez	NOUN	_	Gender=Fem|Number=Sing	12	obl	_	_
-15	hacia	hacia	ADP	_	_	18	case	_	_
-16	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
-17	segundo	segundo	ADJ	_	Gender=Masc|Number=Sing|NumType=Ord	18	amod	_	_
-18	tema	tema	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
-19	,	,	PUNCT	_	PunctType=Comm	22	punct	_	_
-20	de	de	ADP	_	_	22	case	_	_
-21	breve	breve	ADJ	_	Number=Sing	22	amod	_	_
-22	duración	duración	NOUN	_	Gender=Fem|Number=Sing	18	nmod	_	SpaceAfter=No
-23	.	.	PUNCT	_	PunctType=Peri	12	punct	_	_
+4-5	haberse	_	_	_	_	_	_	_	_
+4	haber	haber	AUX	_	VerbForm=Inf	6	aux	_	_
+5	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	6	expl:pv	_	_
+6	introducido	introducir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	13	advcl	_	_
+7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+8	primer	primero	ADJ	_	Gender=Masc|Number=Sing|NumType=Ord	9	amod	_	_
+9	tema	tema	NOUN	_	Gender=Masc|Number=Sing	6	obj	_	SpaceAfter=No
+10	,	,	PUNCT	_	PunctType=Comm	6	punct	_	_
+11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	estudio	estudio	NOUN	_	Gender=Masc|Number=Sing	13	nsubj	_	_
+13	progresa	progresar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+14	con	con	ADP	_	_	15	case	_	_
+15	rapidez	rapidez	NOUN	_	Gender=Fem|Number=Sing	13	obl	_	_
+16	hacia	hacia	ADP	_	_	19	case	_	_
+17	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+18	segundo	segundo	ADJ	_	Gender=Masc|Number=Sing|NumType=Ord	19	amod	_	_
+19	tema	tema	NOUN	_	Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
+20	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
+21	de	de	ADP	_	_	23	case	_	_
+22	breve	breve	ADJ	_	Number=Sing	23	amod	_	_
+23	duración	duración	NOUN	_	Gender=Fem|Number=Sing	19	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	_	PunctType=Peri	13	punct	_	_
 
 # sent_id = es-train-011-s272
 # text = La capital del Reino Tierra es Ba Sing Se.
