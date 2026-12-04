@@ -367292,17 +367292,19 @@
 42	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	43	expl:pv	_	_
 43	propone	proponer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	40	acl:relcl	_	_
 44	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	45	punct	_	SpaceAfter=No
-45	véase	ver	VERB	_	Mood=Imp|Number=Sing|Person=3|VerbForm=Fin	34	parataxis	_	_
-46	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	_	_
-47	punto	punto	NOUN	_	Gender=Masc|Number=Sing	45	obj	_	_
-48	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	49	punct	_	SpaceAfter=No
-49	vii	vii	NUM	_	NumForm=Roman|NumType=Card	47	nummod	_	SpaceAfter=No
-50	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	49	punct	_	SpaceAfter=No
-51	,	,	PUNCT	_	PunctType=Comm	53	punct	_	_
-52	más	más	ADV	_	Degree=Cmp	53	advmod	_	_
-53	abajo	abajo	ADV	_	_	45	advmod	_	SpaceAfter=No
-54	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	45	punct	_	SpaceAfter=No
-55	.	.	PUNCT	_	PunctType=Peri	15	punct	_	_
+45-46	véase	_	_	_	_	_	_	_	_
+45	véa	ver	VERB	_	Mood=Imp|Number=Sing|Person=3|VerbForm=Fin	34	parataxis	_	_
+46	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	45	expl:pv	_	_
+47	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	48	det	_	_
+48	punto	punto	NOUN	_	Gender=Masc|Number=Sing	45	obj	_	_
+49	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	50	punct	_	SpaceAfter=No
+50	vii	vii	NUM	_	NumForm=Roman|NumType=Card	48	nummod	_	SpaceAfter=No
+51	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	50	punct	_	SpaceAfter=No
+52	,	,	PUNCT	_	PunctType=Comm	54	punct	_	_
+53	más	más	ADV	_	Degree=Cmp	54	advmod	_	_
+54	abajo	abajo	ADV	_	_	45	advmod	_	SpaceAfter=No
+55	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	45	punct	_	SpaceAfter=No
+56	.	.	PUNCT	_	PunctType=Peri	15	punct	_	_
 
 # sent_id = es-train-025-s6
 # text = Como sabían muy bien los militares rebeldes "la influencia moral del cañón mortero o del tiro ajustado de ametralladoras era enorme" sobre oponentes armados generalmente con escopetas de caza.
