@@ -48,11 +48,11 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV,PRON">2060</feat><!-- más, mayor, menos, mejor, mejores, menor, mayores, menores, peor, peores -->
     <feat name="Degree" value="Pos" upos="ADJ">2</feat><!-- Annual, Clear -->
     <feat name="Degree" value="Sup" upos="ADJ">79</feat><!-- máximo, máxima, mínima, mínimo, mínimas, óptimo, máximas, máximos, mínimos, óptima -->
-    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">879</feat><!-- junto, después, a, dentro, frente, antes, cerca, además, gracias, debido -->
-    <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,SCONJ">481</feat><!-- a, después, antes, además, sin, en, dentro, más, hoy, ni -->
-    <feat name="ExtPos" value="CCONJ" upos="ADJ,ADP,ADV,AUX,CCONJ,PRON,VERB">353</feat><!-- sin, así, es, no, además, o, sino, ya, a, esto -->
+    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">428</feat><!-- junto, a, además, gracias, debido, pese, en, respecto, como, por -->
+    <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,SCONJ">313</feat><!-- a, además, sin, en, más, hoy, ni, mientras, no, por -->
+    <feat name="ExtPos" value="CCONJ" upos="ADJ,ADP,ADV,AUX,CCONJ,PRON,VERB">352</feat><!-- sin, así, es, no, además, o, sino, ya, a, esto -->
     <feat name="ExtPos" value="PROPN" upos="NOUN,VERB">2</feat><!-- Llanto, danzo -->
-    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ,VERB">524</feat><!-- ya, mientras, después, antes, si, a, puesto, así, luego, además -->
+    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ,VERB">442</feat><!-- ya, mientras, si, a, puesto, así, además, como, siempre, debido -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,NUM,PART,PRON,PROPN,PUNCT,SCONJ,VERB,X">276</feat><!-- no, the, I, Inc., Let, a, to, ,, Bass, Boy -->
     <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">68282</feat><!-- la, una, las, esta, parte, población, ciudad, personas, primera, familia -->
     <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">90572</feat><!-- el, los, un, lo, este, años, año, todo, uno, otros -->
@@ -115,13 +115,13 @@
     <dep name="acl">2862</dep>
     <dep name="acl:relcl">5293</dep>
     <dep name="advcl">7118</dep>
-    <dep name="advmod">11205</dep>
+    <dep name="advmod">11435</dep>
     <dep name="amod">24068</dep>
     <dep name="appos">8763</dep>
     <dep name="aux">3233</dep>
     <dep name="aux:pass">1906</dep>
-    <dep name="case">67110</dep>
-    <dep name="cc">13345</dep>
+    <dep name="case">67382</dep>
+    <dep name="cc">13344</dep>
     <dep name="ccomp">1617</dep>
     <dep name="compound">392</dep>
     <dep name="conj">17290</dep>
@@ -136,18 +136,18 @@
     <dep name="expl:impers">1</dep>
     <dep name="expl:pass">11</dep>
     <dep name="expl:pv">5336</dep>
-    <dep name="fixed">2618</dep>
+    <dep name="fixed">1893</dep>
     <dep name="flat">7428</dep>
     <dep name="goeswith">2</dep>
     <dep name="iobj">1</dep>
-    <dep name="mark">8448</dep>
-    <dep name="nmod">39086</dep>
+    <dep name="mark">8366</dep>
+    <dep name="nmod">39065</dep>
     <dep name="nsubj">18550</dep>
     <dep name="nsubj:outer">2</dep>
     <dep name="nsubj:pass">1253</dep>
     <dep name="nummod">6239</dep>
     <dep name="obj">13981</dep>
-    <dep name="obl">23794</dep>
+    <dep name="obl">24121</dep>
     <dep name="obl:agent">1542</dep>
     <dep name="obl:arg">2059</dep>
     <dep name="orphan">7</dep>

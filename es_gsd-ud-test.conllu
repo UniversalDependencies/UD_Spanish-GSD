@@ -580,10 +580,10 @@
 9	ser	ser	AUX	_	VerbForm=Inf	11	cop	_	_
 10	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
 11	artista	artista	NOUN	_	Number=Sing	8	xcomp	_	_
-12	lejos	lejos	ADV	_	ExtPos=ADP	15	case	_	_
-13	de	de	ADP	_	_	12	fixed	_	_
+12	lejos	lejos	ADV	_	_	11	nmod	_	_
+13	de	de	ADP	_	_	15	case	_	_
 14	Nueva	nuevo	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	_
-15	York	York	PROPN	_	_	11	nmod	_	SpaceAfter=No
+15	York	York	PROPN	_	_	12	obl	_	SpaceAfter=No
 16	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 17	regresa	regresar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	_
 18	a	a	ADP	_	_	20	case	_	_
@@ -1250,11 +1250,11 @@
 11	guitarra	guitarra	NOUN	_	Number=Sing	3	conj	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
 13	y	y	CCONJ	_	_	23	cc	_	_
-14	frente	frente	NOUN	_	_	17	nmod	_	_
+14	frente	frente	NOUN	_	_	23	nmod	_	_
 15-16	al	_	_	_	_	_	_	_	_
-15	a	a	ADP	_	_	14	fixed	_	_
+15	a	a	ADP	_	_	17	case	_	_
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
-17	escenario	escenario	NOUN	_	Gender=Masc|Number=Sing	23	nmod	_	SpaceAfter=No
+17	escenario	escenario	NOUN	_	Gender=Masc|Number=Sing	14	obl	_	SpaceAfter=No
 18	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 19	para	para	ADP	_	_	20	case	_	_
 20	él	él	PRON	_	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	23	nmod	_	SpaceAfter=No
@@ -2128,11 +2128,11 @@
 18	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	_
 19	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	20	det	_	_
 20	espía	espía	NOUN	_	Number=Sing	14	ccomp	_	_
-21	dentro	dentro	ADV	_	ExtPos=ADP	24	case	_	_
+21	dentro	dentro	ADV	_	_	20	nmod	_	_
 22-23	del	_	_	_	_	_	_	_	_
-22	de	de	ADP	_	_	21	fixed	_	_
+22	de	de	ADP	_	_	24	case	_	_
 23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
-24	carguero	carguero	NOUN	_	Gender=Masc|Number=Sing	20	nmod	_	_
+24	carguero	carguero	NOUN	_	Gender=Masc|Number=Sing	21	obl	_	_
 25	Kahana	Kahana	PROPN	_	_	24	appos	_	SpaceAfter=No
 26	.	.	PUNCT	_	PunctType=Peri	14	punct	_	_
 
@@ -2258,9 +2258,9 @@
 35	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	37	det	_	_
 36	mágicos	mágico	ADJ	_	Gender=Masc|Number=Plur	37	amod	_	_
 37	dedos	dedo	NOUN	_	Gender=Masc|Number=Plur	29	obl	_	_
-38	después	después	ADV	_	ExtPos=SCONJ	40	mark	_	_
-39	de	de	ADP	_	_	38	fixed	_	_
-40	tocar	tocar	VERB	_	VerbForm=Inf	29	advcl	_	_
+38	después	después	ADV	_	_	29	advcl	_	_
+39	de	de	ADP	_	_	40	case	_	_
+40	tocar	tocar	VERB	_	VerbForm=Inf	38	obl	_	_
 41	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	42	det	_	_
 42	par	par	NOUN	_	Gender=Masc|Number=Sing	40	obj	_	_
 43	de	de	ADP	_	_	44	case	_	_
@@ -2916,12 +2916,12 @@
 
 # sent_id = es-dev-004-s14
 # text = Alrededor del 9.30 % de la población estaba bajo el umbral de pobreza nacional.
-1	Alrededor	alrededor	ADV	_	ExtPos=ADP	5	case	_	_
+1	Alrededor	alrededor	ADV	_	_	9	advmod	_	_
 2-3	del	_	_	_	_	_	_	_	_
-2	de	de	ADP	_	_	1	fixed	_	_
+2	de	de	ADP	_	_	5	case	_	_
 3	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 4	9.30	9.30	NUM	_	NumForm=Digit|NumType=Card	5	nummod	_	_
-5	%	%	SYM	_	_	9	obl	_	_
+5	%	%	SYM	_	_	1	obl	_	_
 6	de	de	ADP	_	_	8	case	_	_
 7	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	población	población	NOUN	_	Gender=Fem|Number=Sing	5	nmod	_	_
@@ -4049,12 +4049,12 @@
 
 # sent_id = es-dev-004-s51
 # text = Alrededor del 1.3 % de la población estaban por debajo del umbral de pobreza.
-1	Alrededor	alrededor	ADV	_	ExtPos=ADP	5	case	_	_
+1	Alrededor	alrededor	ADV	_	_	9	advmod	_	_
 2-3	del	_	_	_	_	_	_	_	_
-2	de	de	ADP	_	_	1	fixed	_	_
+2	de	de	ADP	_	_	5	case	_	_
 3	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 4	1.3	1.3	NUM	_	NumForm=Digit|NumType=Card	5	nummod	_	_
-5	%	%	SYM	_	_	9	obl	_	_
+5	%	%	SYM	_	_	1	obl	_	_
 6	de	de	ADP	_	_	8	case	_	_
 7	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	población	población	NOUN	_	Gender=Fem|Number=Sing	5	nmod	_	_
@@ -4323,10 +4323,10 @@
 
 # sent_id = es-dev-004-s62
 # text = Después de los estudios de Roberval, Newton se percató de que el método de tangentes podía utilizarse para obtener las velocidades instantáneas de una trayectoria conocida.
-1	Después	después	ADV	_	ExtPos=ADP	4	case	_	_
-2	de	de	ADP	_	_	1	fixed	_	_
+1	Después	después	ADV	_	_	10	advmod	_	_
+2	de	de	ADP	_	_	4	case	_	_
 3	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	_	_
-4	estudios	estudio	NOUN	_	Gender=Masc|Number=Plur	10	obl	_	_
+4	estudios	estudio	NOUN	_	Gender=Masc|Number=Plur	1	obl	_	_
 5	de	de	ADP	_	_	6	case	_	_
 6	Roberval	Roberval	PROPN	_	_	4	nmod	_	SpaceAfter=No
 7	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
@@ -4388,10 +4388,10 @@
 30	Breugnot	Breugnot	PROPN	_	Number=Sing	29	flat	_	_
 31	unas	uno	DET	_	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	32	nmod	_	_
 32	semanas	semana	NOUN	_	Gender=Fem|Number=Plur	36	nmod	_	_
-33	antes	antes	ADV	_	ExtPos=ADP	36	case	_	_
-34	de	de	ADP	_	_	33	fixed	_	_
+33	antes	antes	ADV	_	_	25	advmod	_	_
+34	de	de	ADP	_	_	36	case	_	_
 35	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	36	det	_	_
-36	muerte	muerte	NOUN	_	Gender=Fem|Number=Sing	25	obl	_	SpaceAfter=No
+36	muerte	muerte	NOUN	_	Gender=Fem|Number=Sing	33	obl	_	SpaceAfter=No
 37	,	,	PUNCT	_	PunctType=Comm	38	punct	_	_
 38	llamado	llamar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	24	acl	_	_
 39	La	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	40	det	_	_
@@ -5117,11 +5117,11 @@
 6	que	que	PRON	_	PronType=Rel	7	nsubj	_	_
 7	tendrán	tener	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	4	acl:relcl	_	_
 8	lugar	lugar	NOUN	_	Gender=Masc|Number=Sing	7	obj	_	_
-9	dentro	dentro	ADV	_	ExtPos=ADV	12	advmod	_	_
+9	dentro	dentro	ADV	_	_	7	advmod	_	_
 10-11	del	_	_	_	_	_	_	_	_
-10	de	de	ADP	_	_	9	fixed	_	_
+10	de	de	ADP	_	_	12	case	_	_
 11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
-12	festival	festival	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	_
+12	festival	festival	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	_
 13	que	que	PRON	_	PronType=Rel	15	nsubj	_	_
 14	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	15	expl:pv	_	_
 15	celebrará	celebrar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	12	acl:relcl	_	_
@@ -6608,9 +6608,9 @@
 30	Kinect	Kinect	PROPN	_	_	28	nmod	_	_
 31	en	en	ADP	_	_	32	case	_	_
 32	Windows	Windows	PROPN	_	_	26	obl	_	_
-33	antes	antes	ADV	_	ExtPos=ADV	35	advmod	_	_
-34	de	de	ADP	_	_	33	fixed	_	_
-35	tiempo	tiempo	NOUN	_	Gender=Masc|Number=Sing	26	obl	_	SpaceAfter=No
+33	antes	antes	ADV	_	_	26	advmod	_	_
+34	de	de	ADP	_	_	35	case	_	_
+35	tiempo	tiempo	NOUN	_	Gender=Masc|Number=Sing	33	obl	_	SpaceAfter=No
 36	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
 
 # sent_id = es-test-001-s62
@@ -7237,10 +7237,10 @@
 10	de	de	ADP	_	_	9	case	_	_
 11	dólares	dólar	NOUN	_	_	5	obj	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
-13	después	después	ADV	_	ExtPos=ADV	16	advmod	_	_
-14	de	de	ADP	_	_	13	fixed	_	_
+13	después	después	ADV	_	_	5	advcl	_	_
+14	de	de	ADP	_	_	16	case	_	_
 15	haber	haber	AUX	_	VerbForm=Inf	16	aux	_	_
-16	recibido	recibir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	advcl	_	_
+16	recibido	recibir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	13	obl	_	_
 17	en	en	ADP	_	_	19	case	_	_
 18	11	11	NUM	_	NumForm=Digit|NumType=Card	19	nummod	_	_
 19	años	año	NOUN	_	Gender=Masc|Number=Plur	16	obl	_	_
@@ -7645,11 +7645,11 @@
 38	estar	estar	VERB	_	VerbForm=Inf	37	xcomp	_	_
 39	3	3	NUM	_	NumForm=Digit|NumType=Card	40	nummod	_	_
 40	años	año	NOUN	_	Gender=Masc|Number=Plur	38	obl	_	_
-41	fuera	fuera	ADV	_	ExtPos=ADV	45	advmod	_	_
-42	de	de	ADP	_	_	41	fixed	_	_
+41	fuera	fuera	ADV	_	_	38	advmod	_	_
+42	de	de	ADP	_	_	45	case	_	_
 43	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	45	det	_	_
 44	Premier	Premier	PROPN	_	_	45	amod	_	_
-45	League	League	PROPN	_	_	38	obl	_	_
+45	League	League	PROPN	_	_	41	obl	_	_
 46	y	y	CCONJ	_	_	50	cc	_	_
 47	en	en	ADP	_	ExtPos=ADV	50	advmod	_	_
 48	concreto	concreto	ADJ	_	Gender=Masc|Number=Sing	47	fixed	_	_
@@ -7896,9 +7896,9 @@
 28	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 29	añade	añadir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
 30	,	,	PUNCT	_	PunctType=Comm	33	punct	_	_
-31	antes	antes	ADV	_	ExtPos=ADV	33	advmod	_	_
-32	de	de	ADP	_	_	31	fixed	_	_
-33	recordar	recordar	VERB	_	VerbForm=Inf	29	advcl	_	_
+31	antes	antes	ADV	_	_	29	advcl	_	_
+32	de	de	ADP	_	_	33	case	_	_
+33	recordar	recordar	VERB	_	VerbForm=Inf	31	obl	_	_
 34	que	que	SCONJ	_	_	36	mark	_	_
 35	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	aux	_	_
 36	habido	haber	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	33	ccomp	_	_
@@ -8267,11 +8267,11 @@
 7	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	solución	solución	NOUN	_	Gender=Fem|Number=Sing	4	nmod	_	_
 9	política	político	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	_
-10	antes	antes	ADV	_	ExtPos=ADV	13	advmod	_	_
+10	antes	antes	ADV	_	_	2	advmod	_	_
 11-12	del	_	_	_	_	_	_	_	_
-11	de	de	ADP	_	_	10	fixed	_	_
+11	de	de	ADP	_	_	13	case	_	_
 12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
-13	mes	mes	NOUN	_	Gender=Masc|Number=Sing	2	obl	_	_
+13	mes	mes	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	_
 14-15	del	_	_	_	_	_	_	_	_
 14	de	de	ADP	_	_	16	case	_	_
 15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
@@ -8485,11 +8485,11 @@
 18	todas	todo	DET	_	Gender=Fem|Number=Plur|PronType=Tot	20	det	_	_
 19	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	20	det	_	_
 20	nucleares	nuclear	NOUN	_	Number=Plur	17	nsubj	_	_
-21	antes	antes	ADV	_	ExtPos=ADV	24	advmod	_	_
+21	antes	antes	ADV	_	_	17	advmod	_	_
 22-23	del	_	_	_	_	_	_	_	_
-22	de	de	ADP	_	_	21	fixed	_	_
+22	de	de	ADP	_	_	24	case	_	_
 23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
-24	2030	2030	NUM	_	NumForm=Digit|NumType=Card	17	obl	_	SpaceAfter=No
+24	2030	2030	NUM	_	NumForm=Digit|NumType=Card	21	obl	_	SpaceAfter=No
 25	.	.	PUNCT	_	PunctType=Peri	4	punct	_	_
 
 # sent_id = es-test-001-s113
@@ -9601,11 +9601,11 @@
 15	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 16	estaban	estar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	1	parataxis	_	_
 17	por	por	ADP	_	_	21	case	_	_
-18	encima	encima	ADV	_	ExtPos=ADP	21	case	_	_
+18	encima	encima	ADV	_	_	16	advmod	_	_
 19-20	del	_	_	_	_	_	_	_	_
-19	de	de	ADP	_	_	18	fixed	_	_
+19	de	de	ADP	_	_	21	case	_	_
 20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
-21	voltaje	voltaje	NOUN	_	Gender=Masc|Number=Sing	16	obl	_	_
+21	voltaje	voltaje	NOUN	_	Gender=Masc|Number=Sing	18	obl	_	_
 22	nominal	nominal	ADJ	_	Number=Sing	21	amod	_	_
 23	y	y	CCONJ	_	_	25	cc	_	_
 24	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	25	expl:pv	_	_
@@ -10690,10 +10690,10 @@
 15	días	día	NOUN	_	Gender=Masc|Number=Plur	12	obl	_	_
 16	de	de	ADP	_	_	17	case	_	_
 17	búsqueda	búsqueda	NOUN	_	Gender=Fem|Number=Sing	15	nmod	_	_
-18	cerca	cerca	ADV	_	ExtPos=ADV	21	advmod	_	_
-19	de	de	ADP	_	_	18	fixed	_	_
+18	cerca	cerca	ADV	_	_	12	advmod	_	_
+19	de	de	ADP	_	_	21	case	_	_
 20	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
-21	Isla	isla	NOUN	_	_	12	obl	_	_
+21	Isla	isla	NOUN	_	_	18	obl	_	_
 22-23	del	_	_	_	_	_	_	_	_
 22	de	de	ADP	_	_	24	case	_	_
 23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
@@ -12604,10 +12604,10 @@
 28	no	no	ADV	_	Polarity=Neg	29	advmod	_	_
 29	hay	haber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	acl:relcl	_	_
 30	y	y	CCONJ	_	_	44	cc	_	_
-31	después	después	ADV	_	ExtPos=ADV	33	advmod	_	_
-32	de	de	ADP	_	_	31	fixed	_	_
+31	después	después	ADV	_	_	44	advcl	_	_
+32	de	de	ADP	_	_	33	case	_	_
 33-34	quejarnos	_	_	_	_	_	_	_	_
-33	quejar	quejar	VERB	_	VerbForm=Inf	44	advcl	_	_
+33	quejar	quejar	VERB	_	VerbForm=Inf	31	obl	_	_
 34	nos	yo	PRON	_	Case=Dat|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs	33	obl:arg	_	_
 35	y	y	CCONJ	_	_	37	cc	_	_
 36	de	de	ADP	_	_	37	mark	_	_
