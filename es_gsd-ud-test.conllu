@@ -5970,7 +5970,7 @@
 14	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 15-16	al	_	_	_	_	_	_	_	_
 15	a	a	ADP	_	ExtPos=SCONJ	20	mark	_	_
-16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	fixed	_	_
 17	menos	menos	ADV	_	Degree=Cmp	15	fixed	_	_
 18	eso	ese	PRON	_	Number=Sing|PronType=Dem	20	nsubj	_	_
 19	me	yo	PRON	_	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	20	obl:arg	_	_
@@ -9123,7 +9123,7 @@
 55	,	,	PUNCT	_	PunctType=Comm	61	punct	_	_
 56-57	al	_	_	_	_	_	_	_	_
 56	a	a	ADP	_	ExtPos=SCONJ	61	mark	_	_
-57	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	61	det	_	_
+57	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	56	fixed	_	_
 58	tiempo	tiempo	NOUN	_	Gender=Masc|Number=Sing	56	fixed	_	_
 59	que	que	SCONJ	_	_	56	fixed	_	_
 60	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	61	aux	_	_

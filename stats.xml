@@ -10,7 +10,7 @@
     <dev><sentences>1400</sentences><tokens>36465</tokens><words>37166</words><fused>699</fused></dev>
     <test><sentences>427</sentences><tokens>11735</tokens><words>12007</words><fused>272</fused></test>
   </size>
-  <lemmas unique="33966" /><!-- el, de, ,, ., en, y, a, él, uno, que, ser, su, por, con, " -->
+  <lemmas unique="33967" /><!-- el, de, ,, ., en, y, a, él, uno, que, ser, su, por, con, " -->
   <forms unique="45474" /><!-- de, ,, el, ., la, en, y, a, que, los, se, un, por, con, una -->
   <fusions unique="864" /><!-- del, al, convertirse, verse, darle, hacerse, hacerlo, convirtiéndose, dedicarse, quedarse, casarse, ponerse, encontrarse, haberse, presentarse -->
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
@@ -18,19 +18,19 @@
     <tag name="ADJ">25951</tag><!-- primero, nuevo, santo, mismo, gran, último, segundo, buen, mayor, principal -->
     <tag name="ADP">69466</tag><!-- de, en, a, por, con, para, entre, desde, sobre, durante -->
     <tag name="ADV">12572</tag><!-- no, más, también, mucho, donde, ya, sólo, además, así, después -->
-    <tag name="AUX">10828</tag><!-- ser, haber, poder, estar, deber, be, querer, can, do, saber -->
-    <tag name="CCONJ">12864</tag><!-- y, o, pero, e, ni, sino, que, pues, u, i -->
+    <tag name="AUX">10829</tag><!-- ser, haber, poder, estar, deber, be, querer, can, do, saber -->
+    <tag name="CCONJ">12862</tag><!-- y, o, pero, e, ni, sino, que, pues, u, i -->
     <tag name="DET">61028</tag><!-- el, uno, su, este, otro, todo, ese, alguno, varios, mucho -->
     <tag name="INTJ">37</tag><!-- sí, no, salve -->
-    <tag name="NOUN">78732</tag><!-- año, parte, población, ciudad, vez, persona, estado, municipio, familia, habitante -->
+    <tag name="NOUN">78734</tag><!-- año, parte, población, ciudad, vez, persona, estado, municipio, familia, habitante -->
     <tag name="NUM">11057</tag><!-- dos, tres, 2010, 0, cuatro, 3, 1, 2, 10, 4 -->
     <tag name="PART">38</tag><!-- hola, ex, re, co, ir, l, not, abandono, adio, de -->
     <tag name="PRON">17603</tag><!-- él, que, yo, uno, este, cual, tú, quien, todo, otro -->
-    <tag name="PROPN">37140</tag><!-- Unido, España, Juan, madrid, Estados, José, María, Argentina, Francia, Barcelona -->
+    <tag name="PROPN">37138</tag><!-- Unido, España, Juan, madrid, Estados, José, María, Argentina, Francia, Barcelona -->
     <tag name="PUNCT">47475</tag><!-- ,, ., ", (, ), -, :, ;, ', / -->
-    <tag name="SCONJ">7237</tag><!-- que, como, si, cuando, para, aunque, mientras, porque, pues, según -->
+    <tag name="SCONJ">7239</tag><!-- que, como, si, cuando, para, aunque, mientras, porque, pues, según -->
     <tag name="SYM">1659</tag><!-- %, ², km, $, º, °, €, /, m, ª -->
-    <tag name="VERB">36296</tag><!-- tener, ser, hacer, encontrar, dar, haber, estar, decir, llegar, ir -->
+    <tag name="VERB">36295</tag><!-- tener, ser, hacer, encontrar, dar, haber, estar, decir, llegar, ir -->
     <tag name="X">1749</tag><!-- ex, 's, etc., c, x, d, i, mm, and, c. -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->
@@ -48,20 +48,20 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV,PRON">2060</feat><!-- más, mayor, menos, mejor, mejores, menor, mayores, menores, peor, peores -->
     <feat name="Degree" value="Pos" upos="ADJ">2</feat><!-- Annual, Clear -->
     <feat name="Degree" value="Sup" upos="ADJ">79</feat><!-- máximo, máxima, mínima, mínimo, mínimas, óptimo, máximas, máximos, mínimos, óptima -->
-    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">892</feat><!-- junto, después, a, dentro, frente, antes, cerca, además, gracias, debido -->
-    <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,SCONJ">485</feat><!-- a, después, antes, además, sin, dentro, en, hoy, más, ni -->
+    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">895</feat><!-- junto, después, a, dentro, frente, antes, cerca, además, gracias, debido -->
+    <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,SCONJ">484</feat><!-- a, después, antes, además, sin, en, dentro, más, hoy, ni -->
     <feat name="ExtPos" value="CCONJ" upos="ADJ,ADP,ADV,AUX,CCONJ,PRON,VERB">353</feat><!-- sin, así, es, no, además, o, sino, ya, a, esto -->
     <feat name="ExtPos" value="PROPN" upos="NOUN,VERB">2</feat><!-- Llanto, danzo -->
-    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ,VERB">526</feat><!-- ya, mientras, después, antes, a, si, puesto, así, luego, además -->
+    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ,VERB">527</feat><!-- ya, mientras, después, antes, a, si, puesto, así, luego, además -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,NUM,PART,PRON,PROPN,PUNCT,SCONJ,VERB,X">276</feat><!-- no, the, I, Inc., Let, a, to, ,, Bass, Boy -->
-    <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">68281</feat><!-- la, una, las, esta, parte, población, ciudad, personas, primera, familia -->
-    <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">90571</feat><!-- el, los, un, lo, este, años, año, todo, uno, otros -->
+    <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">68282</feat><!-- la, una, las, esta, parte, población, ciudad, personas, primera, familia -->
+    <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">90572</feat><!-- el, los, un, lo, este, años, año, todo, uno, otros -->
     <feat name="Mood" value="Cnd" upos="AUX,VERB">592</feat><!-- sería, podría, habría, podrían, tendría, serían, debería, gustaría, estaría, haría -->
     <feat name="Mood" value="Imp" upos="AUX,VERB">80</feat><!-- véa, Descubre, Let, Note, Sigan, da, olvida, Ayudemos, Cierra, Comprueba -->
     <feat name="Mood" value="Ind" upos="AUX,VERB">28816</feat><!-- es, fue, ha, son, eran, era, tiene, está, han, había -->
     <feat name="Mood" value="Sub" upos="AUX,VERB">1285</feat><!-- sea, fuera, haya, sean, tenga, pese, pueda, puedan, fuese, hubiera -->
-    <feat name="Number" value="Plur" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">53238</feat><!-- los, las, sus, son, dos, años, eran, han, personas, otros -->
-    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">158426</feat><!-- el, la, un, una, es, su, fue, lo, este, ha -->
+    <feat name="Number" value="Plur" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">53239</feat><!-- los, las, sus, son, dos, años, eran, han, personas, otros -->
+    <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">158427</feat><!-- el, la, un, una, es, su, fue, lo, este, ha -->
     <feat name="Number[psor]" value="Plur" upos="DET">148</feat><!-- nuestra, nuestros, nuestro, nuestras, vuestra, vuestras, vuestro -->
     <feat name="Number[psor]" value="Sing" upos="DET">213</feat><!-- mi, tu, mis, tus -->
     <feat name="NumForm" value="Digit" upos="ADJ,NUM">8951</feat><!-- 2010, 0, 3, 1, 2, 10, 4, 5, 20, 2011 -->
@@ -114,40 +114,40 @@
   <deps unique="45">
     <dep name="acl">2859</dep>
     <dep name="acl:relcl">5293</dep>
-    <dep name="advcl">7117</dep>
-    <dep name="advmod">11198</dep>
+    <dep name="advcl">7118</dep>
+    <dep name="advmod">11193</dep>
     <dep name="amod">24068</dep>
-    <dep name="appos">8762</dep>
+    <dep name="appos">8763</dep>
     <dep name="aux">3233</dep>
     <dep name="aux:pass">1906</dep>
-    <dep name="case">67094</dep>
+    <dep name="case">67104</dep>
     <dep name="cc">13345</dep>
     <dep name="ccomp">1617</dep>
     <dep name="compound">392</dep>
-    <dep name="conj">17289</dep>
-    <dep name="cop">5621</dep>
+    <dep name="conj">17290</dep>
+    <dep name="cop">5622</dep>
     <dep name="csubj">702</dep>
     <dep name="csubj:pass">11</dep>
-    <dep name="dep">1116</dep>
-    <dep name="det">61275</dep>
+    <dep name="dep">1115</dep>
+    <dep name="det">61259</dep>
     <dep name="discourse">5</dep>
     <dep name="dislocated">54</dep>
     <dep name="expl">204</dep>
     <dep name="expl:impers">1</dep>
     <dep name="expl:pass">11</dep>
     <dep name="expl:pv">5336</dep>
-    <dep name="fixed">2640</dep>
+    <dep name="fixed">2646</dep>
     <dep name="flat">7428</dep>
     <dep name="goeswith">2</dep>
     <dep name="iobj">1</dep>
-    <dep name="mark">8445</dep>
-    <dep name="nmod">39091</dep>
-    <dep name="nsubj">18549</dep>
+    <dep name="mark">8448</dep>
+    <dep name="nmod">39086</dep>
+    <dep name="nsubj">18550</dep>
     <dep name="nsubj:outer">2</dep>
     <dep name="nsubj:pass">1253</dep>
-    <dep name="nummod">6240</dep>
+    <dep name="nummod">6239</dep>
     <dep name="obj">13981</dep>
-    <dep name="obl">23785</dep>
+    <dep name="obl">23789</dep>
     <dep name="obl:agent">1542</dep>
     <dep name="obl:arg">2059</dep>
     <dep name="orphan">7</dep>
