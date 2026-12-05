@@ -83,8 +83,8 @@
 5	reseñas	reseño	NOUN	_	Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
 6	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
 7-8	al	_	_	_	_	_	_	_	_
-7	a	a	ADP	_	ExtPos=CCONJ	8	cc	_	_
-8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+7	a	a	ADP	_	ExtPos=CCONJ	12	cc	_	_
+8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	fixed	_	_
 9	igual	igual	ADJ	_	Number=Sing	7	fixed	_	_
 10	que	que	SCONJ	_	_	7	fixed	_	_
 11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_

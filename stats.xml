@@ -129,14 +129,14 @@
     <dep name="csubj">702</dep>
     <dep name="csubj:pass">11</dep>
     <dep name="dep">1115</dep>
-    <dep name="det">61259</dep>
+    <dep name="det">61258</dep>
     <dep name="discourse">5</dep>
     <dep name="dislocated">54</dep>
     <dep name="expl">204</dep>
     <dep name="expl:impers">1</dep>
     <dep name="expl:pass">11</dep>
     <dep name="expl:pv">5336</dep>
-    <dep name="fixed">2646</dep>
+    <dep name="fixed">2647</dep>
     <dep name="flat">7428</dep>
     <dep name="goeswith">2</dep>
     <dep name="iobj">1</dep>
