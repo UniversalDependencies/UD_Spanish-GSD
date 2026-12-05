@@ -6159,12 +6159,12 @@
 12	DE	de	ADP	_	_	13	case	_	_
 13	GRUPOS	grupo	NOUN	_	Gender=Masc|Number=Plur	9	nmod	_	_
 14	FASCISTAS	fascista	ADJ	_	Number=Plur	13	amod	_	_
-15	DENTRO	dentro	ADV	_	ExtPos=ADV	20	advmod	_	_
+15	DENTRO	dentro	ADV	_	_	20	advmod	_	_
 16	Y	y	CCONJ	_	_	17	cc	_	_
 17	FUERA	fuera	ADV	_	_	15	conj	_	_
-18	DE	de	ADP	_	_	15	fixed	_	_
-19	EUSKAL	Euskal	PROPN	_	_	20	amod	_	_
-20	HERRIA	Herria	PROPN	_	_	9	nmod	_	SpaceAfter=No
+18	DE	de	ADP	_	_	20	case	_	_
+19	EUSKAL	Euskal	PROPN	_	_	20	nmod	_	_
+20	HERRIA	Herria	PROPN	_	_	15	obl	_	SpaceAfter=No
 21	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
 22	SIENDO	ser	AUX	_	VerbForm=Ger	23	cop	_	_
 23	SOLIDARIO	solidario	ADJ	_	Gender=Masc|Number=Sing	4	advcl	_	_

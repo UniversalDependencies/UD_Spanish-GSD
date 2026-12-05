@@ -20632,9 +20632,9 @@
 30	en	en	ADP	_	_	31	case	_	_
 31	aguas	agua	NOUN	_	Gender=Fem|Number=Plur	29	nmod	_	_
 32	disputadas	disputar	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part	31	acl	_	_
-33	por	por	ADP	_	_	32	obl	_	_
-34	ambos	ambos	DET	_	Gender=Masc|Number=Plur|NumType=Card|PronType=Tot	33	det	_	_
-35	países	país	NOUN	_	Gender=Masc|Number=Plur	33	fixed	_	_
+33	por	por	ADP	_	_	35	case	_	_
+34	ambos	ambos	DET	_	Gender=Masc|Number=Plur|NumType=Card|PronType=Tot	35	det	_	_
+35	países	país	NOUN	_	Gender=Masc|Number=Plur	32	obl	_	_
 36	en	en	ADP	_	_	38	case	_	_
 37	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	38	det	_	_
 38	costa	costa	NOUN	_	Gender=Fem|Number=Sing	31	nmod	_	_
