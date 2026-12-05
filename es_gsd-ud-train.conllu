@@ -284926,7 +284926,7 @@
 12	Brianna	Brianna	PROPN	_	_	10	nmod	_	_
 13	coincidía	coincidir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	ccomp	_	_
 14	con	con	ADP	_	_	15	case	_	_
-15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	nmod	_	_
+15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	nmod	_	_
 16	de	de	ADP	_	_	18	case	_	_
 17	otras	otro	DET	_	Gender=Fem|Number=Plur|PronType=Ind	18	det	_	_
 18	chicas	chica	NOUN	_	Gender=Fem|Number=Plur	15	nmod	_	_
