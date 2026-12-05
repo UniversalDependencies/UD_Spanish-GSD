@@ -5357,7 +5357,7 @@
 19	o	o	CCONJ	_	_	29	cc	_	_
 20-21	al	_	_	_	_	_	_	_	_
 20	a	a	ADP	_	ExtPos=ADV	29	advmod	_	_
-21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	fixed	_	_
 22	menos	menos	ADV	_	Degree=Cmp	20	fixed	_	_
 23	por	por	ADP	_	_	25	case	_	_
 24	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_

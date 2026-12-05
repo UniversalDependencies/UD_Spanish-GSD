@@ -23355,7 +23355,7 @@
 10	garantizan	garantizar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	_
 11-12	al	_	_	_	_	_	_	_	_
 11	a	a	ADP	_	ExtPos=ADV	10	advmod	_	_
-12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	fixed	_	_
 13	menos	menos	ADV	_	Degree=Cmp	11	fixed	_	_
 14	unos	uno	DET	_	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	15	det	_	_
 15	ingresos	ingreso	NOUN	_	Gender=Masc|Number=Plur	10	nsubj	_	SpaceAfter=No
@@ -57485,7 +57485,7 @@
 7	de	de	ADP	_	_	12	case	_	_
 8-9	al	_	_	_	_	_	_	_	_
 8	a	a	ADP	_	ExtPos=ADV	11	advmod	_	_
-9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	fixed	_	_
 10	menos	menos	ADV	_	Degree=Cmp	8	fixed	_	_
 11	seis	seis	NUM	_	Number=Plur|NumForm=Word|NumType=Card	12	nummod	_	_
 12	meses	mes	NOUN	_	Gender=Masc|Number=Plur	6	nmod	_	_
@@ -75281,7 +75281,7 @@
 21	país	país	NOUN	_	Gender=Masc|Number=Sing	18	nmod	_	_
 22-23	al	_	_	_	_	_	_	_	_
 22	a	a	ADP	_	ExtPos=ADV	28	advmod	_	_
-23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	fixed	_	_
 24	menos	menos	ADV	_	Degree=Cmp	22	fixed	_	_
 25	hasta	hasta	ADP	_	_	28	case	_	_
 26	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
@@ -134934,7 +134934,7 @@
 10	sumen	sumir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
 11-12	al	_	_	_	_	_	_	_	_
 11	a	a	ADP	_	ExtPos=ADV	14	advmod	_	_
-12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	fixed	_	_
 13	menos	menos	ADV	_	Degree=Cmp	11	fixed	_	_
 14	24	24	NUM	_	NumForm=Digit|NumType=Card	15	nummod	_	_
 15	meses	mes	NOUN	_	Gender=Masc|Number=Plur	10	obj	_	_
@@ -141632,7 +141632,7 @@
 6	salida	salida	NOUN	_	Gender=Fem|Number=Sing	5	obj	_	_
 7-8	al	_	_	_	_	_	_	_	_
 7	a	a	ADP	_	ExtPos=ADV	5	advmod	_	_
-8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	fixed	_	_
 9	menos	menos	ADV	_	Degree=Cmp	7	fixed	_	_
 10	a	a	ADP	_	_	12	case	_	_
 11	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
@@ -178478,7 +178478,7 @@
 31	de	de	ADP	_	_	36	case	_	_
 32-33	al	_	_	_	_	_	_	_	_
 32	a	a	ADP	_	ExtPos=ADV	36	advmod	_	_
-33	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+33	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	fixed	_	_
 34	menos	menos	ADV	_	Degree=Cmp	32	fixed	_	_
 35	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
 36	50	50	NUM	_	NumForm=Digit|NumType=Card	30	nmod	_	_
@@ -197899,7 +197899,7 @@
 17	fuera	fuera	ADV	_	_	15	advmod	_	_
 18-19	al	_	_	_	_	_	_	_	_
 18	a	a	ADP	_	ExtPos=ADV	17	advmod	_	_
-19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	fixed	_	_
 20	menos	menos	ADV	_	Degree=Cmp	18	fixed	_	SpaceAfter=No
 21	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
@@ -201682,7 +201682,7 @@
 23	productos	producto	NOUN	_	Gender=Masc|Number=Plur	22	obj	_	_
 24-25	al	_	_	_	_	_	_	_	_
 24	a	a	ADP	_	ExtPos=ADV	22	advmod	_	_
-25	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+25	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	fixed	_	_
 26	por	por	ADP	_	_	24	fixed	_	_
 27	mayor	mayor	ADV	_	_	24	fixed	_	SpaceAfter=No
 28	.	.	PUNCT	_	PunctType=Peri	5	punct	_	_
@@ -204815,7 +204815,7 @@
 21	registrado	registrar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	13	acl:relcl	_	_
 22-23	al	_	_	_	_	_	_	_	_
 22	a	a	ADP	_	ExtPos=ADV	25	advmod	_	_
-23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	fixed	_	_
 24	menos	menos	ADV	_	Degree=Cmp	22	fixed	_	_
 25	39	39	NUM	_	NumForm=Digit|NumType=Card	21	nsubj	_	_
 26	de	de	ADP	_	_	27	case	_	_
@@ -222218,7 +222218,7 @@
 25	o	o	CCONJ	_	_	30	cc	_	_
 26-27	al	_	_	_	_	_	_	_	_
 26	a	a	ADP	_	ExtPos=ADV	30	advmod	_	_
-27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	fixed	_	_
 28	menos	menos	ADV	_	Degree=Cmp	26	fixed	_	_
 29	de	de	ADP	_	_	30	case	_	_
 30	alguno	alguno	PRON	_	Gender=Masc|Number=Sing|PronType=Ind	24	conj	_	_
@@ -234509,7 +234509,7 @@
 21	tiros	tiro	NOUN	_	Gender=Masc|Number=Plur	19	obl	_	_
 22-23	al	_	_	_	_	_	_	_	_
 22	a	a	ADP	_	ExtPos=ADV	26	advmod	_	_
-23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	fixed	_	_
 24	menos	menos	ADV	_	Degree=Cmp	22	fixed	_	_
 25	a	a	ADP	_	_	27	case	_	_
 26	800	800	NUM	_	NumForm=Digit|NumType=Card	27	nummod	_	_
@@ -297239,7 +297239,7 @@
 11	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
 12-13	al	_	_	_	_	_	_	_	_
 12	a	a	ADP	_	_	6	dep	_	_
-13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	fixed	_	_
 14	igual	igual	ADJ	_	Gender=Masc|Number=Sing	12	fixed	_	_
 15	que	que	SCONJ	_	_	12	fixed	_	_
 16	en	en	ADP	_	_	18	case	_	_
@@ -306954,7 +306954,7 @@
 4	informados	informar	VERB	_	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
 5-6	al	_	_	_	_	_	_	_	_
 5	a	a	ADP	_	ExtPos=ADV	8	advmod	_	_
-6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	fixed	_	_
 7	menos	menos	ADV	_	Degree=Cmp	5	fixed	_	_
 8	una	uno	NUM	_	Gender=Fem|Number=Sing|NumForm=Word|NumType=Card	9	nummod	_	_
 9	semana	semana	NOUN	_	Gender=Fem|Number=Sing	14	nmod	_	_
@@ -317634,7 +317634,7 @@
 2	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
 3-4	al	_	_	_	_	_	_	_	_
 3	a	a	ADP	_	ExtPos=ADV	1	advmod	_	_
-4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	fixed	_	_
 5	igual	igual	ADJ	_	Gender=Masc|Number=Sing	3	fixed	_	_
 6	que	que	SCONJ	_	_	8	case	_	_
 7	compañeros	compañero	NOUN	_	Gender=Masc|Number=Plur	3	nmod	_	_
@@ -322022,7 +322022,7 @@
 6	por	por	ADP	_	_	11	case	_	_
 7-8	al	_	_	_	_	_	_	_	_
 7	a	a	ADP	_	ExtPos=ADV	10	advmod	_	_
-8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	fixed	_	_
 9	menos	menos	ADV	_	Degree=Cmp	7	fixed	_	_
 10	dos	dos	NUM	_	Number=Plur|NumForm=Word|NumType=Card	11	nummod	_	_
 11	círculos	círculo	NOUN	_	Gender=Masc|Number=Plur	5	nmod	_	_
@@ -380462,7 +380462,7 @@
 13	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
 14-15	al	_	_	_	_	_	_	_	_
 14	a	a	ADP	_	_	11	amod	_	_
-15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	fixed	_	_
 16	igual	igual	ADJ	_	Gender=Masc|Number=Sing	14	fixed	_	_
 17	que	que	SCONJ	_	_	14	fixed	_	_
 18	en	en	ADP	_	_	21	case	_	_
@@ -385042,7 +385042,7 @@
 36	Wiimote	Wiimote	PROPN	_	Gender=Masc|Number=Sing	34	obj	_	_
 37-38	al	_	_	_	_	_	_	_	_
 37	a	a	ADP	_	ExtPos=ADV	42	advmod	_	_
-38	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	_	_
+38	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	fixed	_	_
 39	igual	igual	ADJ	_	Gender=Masc|Number=Sing	37	fixed	_	_
 40	que	que	CCONJ	_	_	37	cc	_	_
 41	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	42	det	_	_
@@ -396372,7 +396372,7 @@
 13	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	19	punct	_	SpaceAfter=No
 14-15	al	_	_	_	_	_	_	_	_
 14	a	a	ADP	_	ExtPos=ADV	19	advmod	_	_
-15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	fixed	_	_
 16	menos	menos	ADV	_	Degree=Cmp	14	fixed	_	_
 17-18	del	_	_	_	_	_	_	_	_
 17	de	de	ADP	_	_	19	case	_	_
@@ -423491,7 +423491,7 @@
 33	provocando	provocar	VERB	_	VerbForm=Ger	6	advcl	_	_
 34-35	al	_	_	_	_	_	_	_	_
 34	a	a	ADP	_	ExtPos=ADV	37	advmod	_	_
-35	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
+35	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	fixed	_	_
 36	menos	menos	ADV	_	Degree=Cmp	34	fixed	_	_
 37	82	82	NUM	_	NumForm=Digit|NumType=Card	38	nummod	_	_
 38	muertos	muerto	NOUN	_	Gender=Masc|Number=Plur	33	obj	_	SpaceAfter=No

@@ -6402,7 +6402,7 @@
 5	Benfica	Benfica	PROPN	_	_	2	obl	_	_
 6-7	al	_	_	_	_	_	_	_	_
 6	a	a	ADP	_	ExtPos=ADV	9	advmod	_	_
-7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	fixed	_	_
 8	menos	menos	ADV	_	Degree=Cmp	6	fixed	_	_
 9	una	uno	NUM	_	Gender=Fem|Number=Sing|NumForm=Word|NumType=Card	10	nummod	_	_
 10	temporada	temporada	NOUN	_	Gender=Fem|Number=Sing	2	obl	_	_
