@@ -16,8 +16,8 @@
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
   <tags unique="17">
     <tag name="ADJ">25951</tag><!-- primero, nuevo, santo, mismo, gran, último, segundo, buen, mayor, principal -->
-    <tag name="ADP">69466</tag><!-- de, en, a, por, con, para, entre, desde, sobre, durante -->
-    <tag name="ADV">12572</tag><!-- no, más, también, mucho, donde, ya, sólo, además, así, después -->
+    <tag name="ADP">69463</tag><!-- de, en, a, por, con, para, entre, desde, sobre, durante -->
+    <tag name="ADV">12575</tag><!-- no, más, también, mucho, donde, ya, sólo, además, así, después -->
     <tag name="AUX">10829</tag><!-- ser, haber, poder, estar, deber, be, querer, can, do, saber -->
     <tag name="CCONJ">12862</tag><!-- y, o, pero, e, ni, sino, que, pues, u, i -->
     <tag name="DET">61028</tag><!-- el, uno, su, este, otro, todo, ese, alguno, varios, mucho -->
@@ -141,13 +141,13 @@
     <dep name="goeswith">2</dep>
     <dep name="iobj">1</dep>
     <dep name="mark">8366</dep>
-    <dep name="nmod">39065</dep>
+    <dep name="nmod">39126</dep>
     <dep name="nsubj">18550</dep>
     <dep name="nsubj:outer">2</dep>
     <dep name="nsubj:pass">1253</dep>
     <dep name="nummod">6239</dep>
     <dep name="obj">13981</dep>
-    <dep name="obl">24329</dep>
+    <dep name="obl">24268</dep>
     <dep name="obl:agent">1542</dep>
     <dep name="obl:arg">2059</dep>
     <dep name="orphan">7</dep>

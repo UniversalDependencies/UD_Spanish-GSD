@@ -15353,7 +15353,7 @@
 28	Plate	Plate	PROPN	_	Number=Sing	27	flat	_	_
 29	frente	frente	NOUN	_	_	26	nmod	_	_
 30	a	a	ADP	_	_	31	case	_	_
-31	Instituto	Instituto	PROPN	_	_	29	obl	_	_
+31	Instituto	Instituto	PROPN	_	_	29	nmod	_	_
 32	por	por	ADP	_	_	33	case	_	_
 33	3	3	NUM	_	NumForm=Digit|NumType=Card	23	nmod	_	_
 34	a	a	ADP	_	_	35	case	_	_
@@ -17402,7 +17402,7 @@
 12-13	al	_	_	_	_	_	_	_	_
 12	a	a	ADP	_	_	14	case	_	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
-14	precio	precio	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	_
+14	precio	precio	NOUN	_	Gender=Masc|Number=Sing	11	nmod	_	_
 15	de	de	ADP	_	_	16	case	_	_
 16	referencia	referencia	NOUN	_	Gender=Fem|Number=Sing	14	nmod	_	_
 17	de	de	ADP	_	_	18	case	_	_
@@ -26353,7 +26353,7 @@
 30-31	al	_	_	_	_	_	_	_	_
 30	a	a	ADP	_	_	32	case	_	_
 31	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
-32	Pabellón	Pabellón	PROPN	_	_	29	obl	_	_
+32	Pabellón	Pabellón	PROPN	_	_	29	nmod	_	_
 33	de	de	ADP	_	_	35	case	_	_
 34	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	35	det	_	_
 35	Navegación	Navegación	PROPN	_	_	32	nmod	_	SpaceAfter=No
@@ -28963,7 +28963,7 @@
 25	a	a	ADP	_	_	28	case	_	_
 26	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	28	det	_	_
 27	608	608	NUM	_	NumForm=Digit|NumType=Card	28	nummod	_	_
-28	millones	millón	NOUN	_	Gender=Masc|Number=Plur	24	obl	_	_
+28	millones	millón	NOUN	_	Gender=Masc|Number=Plur	24	nmod	_	_
 29	obtenidos	obtener	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part	28	acl	_	_
 30	por	por	ADP	_	_	31	case	_	_
 31	easyJet	Easyjet	PROPN	_	Gender=Masc|Number=Sing	29	obl:agent	_	SpaceAfter=No
@@ -48396,7 +48396,7 @@
 16	frente	frente	NOUN	_	_	7	nmod	_	_
 17	a	a	ADP	_	_	19	case	_	_
 18	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
-19	península	península	NOUN	_	Gender=Fem|Number=Sing	16	obl	_	_
+19	península	península	NOUN	_	Gender=Fem|Number=Sing	16	nmod	_	_
 20	de	de	ADP	_	_	21	case	_	_
 21	Taitao	Taitao	PROPN	_	_	19	nmod	_	SpaceAfter=No
 22	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
@@ -49205,7 +49205,7 @@
 15	más	más	ADV	_	Degree=Cmp	17	advmod	_	_
 16	de	de	ADP	_	_	15	case	_	_
 17	1	1	NUM	_	NumForm=Digit|NumType=Card	18	nummod	_	_
-18	AÑO	año	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
+18	AÑO	año	NOUN	_	Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
 19	!	!	PUNCT	_	PunctSide=Fin|PunctType=Excl	3	punct	_	_
 
 # sent_id = es-train-004-s113
@@ -56927,7 +56927,7 @@
 34	frente	frente	NOUN	_	_	30	obl	_	_
 35	a	a	ADP	_	_	37	case	_	_
 36	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	37	det	_	_
-37	Selección	selección	NOUN	_	_	34	obl	_	_
+37	Selección	selección	NOUN	_	_	34	nmod	_	_
 38	de	de	ADP	_	_	39	case	_	_
 39	Turquía	Turquía	PROPN	_	_	37	nmod	_	SpaceAfter=No
 40	,	,	PUNCT	_	PunctType=Comm	42	punct	_	_
@@ -77594,7 +77594,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	NOUN	_	_	10	obl	_	_
+13	$	$	NOUN	_	_	10	nmod	_	_
 14	25,357	25,357	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -81874,7 +81874,7 @@
 33	frente	frente	NOUN	_	_	28	obl	_	_
 34	a	a	ADP	_	_	36	case	_	_
 35	8.4	8.4	NUM	_	NumForm=Digit|NumType=Card	36	nummod	_	_
-36	millones	millón	NOUN	_	Gender=Masc|Number=Plur	33	obl	_	_
+36	millones	millón	NOUN	_	Gender=Masc|Number=Plur	33	nmod	_	_
 37	en	en	ADP	_	_	36	case	_	_
 38	junio	junio	NOUN	_	_	36	nmod	_	SpaceAfter=No
 39	.	.	PUNCT	_	PunctType=Peri	17	punct	_	_
@@ -105569,7 +105569,7 @@
 47	frente	frente	NOUN	_	_	46	nmod	_	_
 48	a	a	ADP	_	_	50	case	_	_
 49	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	50	det	_	_
-50	desidia	desidia	NOUN	_	Gender=Fem|Number=Sing	47	obl	_	_
+50	desidia	desidia	NOUN	_	Gender=Fem|Number=Sing	47	nmod	_	_
 51	de	de	ADP	_	_	53	case	_	_
 52	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	53	det	_	_
 53	familiar	familiar	NOUN	_	Number=Sing	50	nmod	_	_
@@ -111191,7 +111191,7 @@
 31	tapones	tapón	NOUN	_	Gender=Masc|Number=Plur	15	conj	_	_
 32	frente	frente	NOUN	_	_	15	nmod	_	_
 33	a	a	ADP	_	_	34	case	_	_
-34	Georgetown	Georgetown	PROPN	_	_	32	obl	_	SpaceAfter=No
+34	Georgetown	Georgetown	PROPN	_	_	32	nmod	_	SpaceAfter=No
 35	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
 # sent_id = es-train-008-s153
@@ -115957,7 +115957,7 @@
 28	frente	frente	NOUN	_	_	9	nmod	_	_
 29	a	a	ADP	_	_	31	case	_	_
 30	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	31	det	_	_
-31	costas	costa	NOUN	_	Gender=Fem|Number=Plur	28	obl	_	_
+31	costas	costa	NOUN	_	Gender=Fem|Number=Plur	28	nmod	_	_
 32	septentrionales	septentrional	ADJ	_	Number=Plur	31	amod	_	_
 33	de	de	ADP	_	_	34	case	_	_
 34	Sudamérica	Sudamérica	PROPN	_	_	31	nmod	_	SpaceAfter=No
@@ -126407,7 +126407,7 @@
 12	frente	frente	NOUN	_	_	9	nmod	_	_
 13	a	a	ADP	_	_	15	case	_	_
 14	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
-15	Reforma	Reforma	PROPN	_	_	12	obl	_	SpaceAfter=No
+15	Reforma	Reforma	PROPN	_	_	12	nmod	_	SpaceAfter=No
 16	:	:	PUNCT	_	PunctType=Colo	18	punct	_	_
 17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
 18	gremialismo	gremialismo	NOUN	_	Gender=Masc|Number=Sing	9	appos	_	SpaceAfter=No
@@ -138503,7 +138503,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	NOUN	_	_	10	obl	_	_
+13	$	$	NOUN	_	_	10	nmod	_	_
 14	32,344	32344	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -141944,7 +141944,7 @@
 20	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
 21	frente	frente	NOUN	_	_	2	obl	_	_
 22	a	a	ADP	_	_	23	case	_	_
-23	Zozova	Zozova	PROPN	_	_	21	obl	_	_
+23	Zozova	Zozova	PROPN	_	_	21	nmod	_	_
 24	Balka	Balka	PROPN	_	_	23	flat	_	SpaceAfter=No
 25	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
 26	34	34	NUM	_	NumForm=Digit|NumType=Card	27	nummod	_	_
@@ -151593,7 +151593,7 @@
 16	frente	frente	NOUN	_	_	5	nmod	_	_
 17	a	a	ADP	_	_	19	case	_	_
 18	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
-19	costa	costa	NOUN	_	Gender=Fem|Number=Sing	16	obl	_	_
+19	costa	costa	NOUN	_	Gender=Fem|Number=Sing	16	nmod	_	_
 20	oriental	oriental	ADJ	_	Number=Sing	19	amod	_	_
 21	de	de	ADP	_	_	22	case	_	_
 22	Nicaragua	Nicaragua	PROPN	_	_	19	nmod	_	SpaceAfter=No
@@ -153900,7 +153900,7 @@
 21	caribeña	caribeño	ADJ	_	Gender=Fem|Number=Sing	20	amod	_	_
 22	frente	frente	NOUN	_	_	15	nmod	_	_
 23	a	a	ADP	_	_	24	case	_	_
-24	Brasil	Brasil	PROPN	_	_	22	obl	_	SpaceAfter=No
+24	Brasil	Brasil	PROPN	_	_	22	nmod	_	SpaceAfter=No
 25	,	,	PUNCT	_	PunctType=Comm	28	punct	_	_
 26	en	en	ADP	_	_	28	case	_	_
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
@@ -159022,7 +159022,7 @@
 52-53	al	_	_	_	_	_	_	_	_
 52	a	a	ADP	_	_	54	case	_	_
 53	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	51	det	_	_
-54	resto	resto	NOUN	_	Gender=Masc|Number=Sing	51	obl	_	_
+54	resto	resto	NOUN	_	Gender=Masc|Number=Sing	51	nmod	_	_
 55	de	de	ADP	_	_	57	case	_	_
 56	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	57	det	_	_
 57	población	población	NOUN	_	Gender=Fem|Number=Sing	54	nmod	_	SpaceAfter=No
@@ -163407,7 +163407,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	NOUN	_	_	10	obl	_	_
+13	$	$	NOUN	_	_	10	nmod	_	_
 14	24,038	24038	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -167200,7 +167200,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	SYM	_	_	10	obl	_	_
+13	$	$	SYM	_	_	10	nmod	_	_
 14	26,071	26071	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -171039,7 +171039,7 @@
 22-23	al	_	_	_	_	_	_	_	_
 22	a	a	ADP	_	_	24	case	_	_
 23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
-24	APOEL	Apoel	PROPN	_	Gender=Masc|Number=Sing	21	obl	_	_
+24	APOEL	Apoel	PROPN	_	Gender=Masc|Number=Sing	21	nmod	_	_
 25	F.	f.	X	_	_	24	appos	_	_
 26	C.	c.	X	_	Gender=Fem	25	appos	_	_
 27	de	de	ADP	_	_	28	case	_	_
@@ -177265,7 +177265,7 @@
 12	frente	frente	NOUN	_	_	8	obl	_	_
 13	a	a	ADP	_	_	15	case	_	_
 14	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
-15	explosión	explosión	NOUN	_	Gender=Fem|Number=Sing	12	obl	_	_
+15	explosión	explosión	NOUN	_	Gender=Fem|Number=Sing	12	nmod	_	_
 16	de	de	ADP	_	_	17	case	_	_
 17	Artefacto	artefacto	NOUN	_	_	15	nmod	_	_
 18	explosivo	explosivo	ADJ	_	Gender=Masc|Number=Sing	17	amod	_	_
@@ -179727,7 +179727,7 @@
 17	frente	frente	NOUN	_	_	7	obl	_	_
 18	a	a	ADP	_	_	20	case	_	_
 19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
-20	3	3	NUM	_	NumForm=Digit|NumType=Card	17	obl	_	_
+20	3	3	NUM	_	NumForm=Digit|NumType=Card	17	nmod	_	_
 21	de	de	ADP	_	_	22	case	_	_
 22	diciembre	diciembre	NOUN	_	_	20	nmod	_	_
 23	de	de	ADP	_	_	24	case	_	_
@@ -180315,7 +180315,7 @@
 38-39	al	_	_	_	_	_	_	_	_
 38	a	a	ADP	_	_	40	case	_	_
 39	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	_	_
-40	japonés	japonés	NOUN	_	Gender=Masc|Number=Sing	37	obl	_	_
+40	japonés	japonés	NOUN	_	Gender=Masc|Number=Sing	37	nmod	_	_
 41	Hikaru	Hikaru	PROPN	_	_	40	appos	_	_
 42	Sato	Sato	PROPN	_	_	41	flat	_	_
 43	por	por	ADP	_	_	44	case	_	_
@@ -180498,7 +180498,7 @@
 30	frente	frente	NOUN	_	_	26	obl	_	_
 31	a	a	ADP	_	_	33	case	_	_
 32	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
-33	terminal	terminal	NOUN	_	Number=Sing	30	obl	_	_
+33	terminal	terminal	NOUN	_	Number=Sing	30	nmod	_	_
 34	y	y	CCONJ	_	_	36	cc	_	_
 35	a	a	ADP	_	_	36	case	_	_
 36	minutos	minuto	NOUN	_	Gender=Masc|Number=Plur	33	conj	_	_
@@ -182428,7 +182428,7 @@
 20	frente	frente	NOUN	_	_	19	nmod	_	_
 21	a	a	ADP	_	_	23	case	_	_
 22	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	23	det	_	_
-23	compatriota	compatriota	NOUN	_	Number=Sing	20	obl	_	_
+23	compatriota	compatriota	NOUN	_	Number=Sing	20	nmod	_	_
 24	Jelena	Jelena	PROPN	_	_	23	appos	_	_
 25	Jankovic	Jankovic	PROPN	_	_	24	flat	_	_
 26	por	por	ADP	_	_	27	case	_	_
@@ -193755,7 +193755,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	SYM	_	_	10	obl	_	_
+13	$	$	SYM	_	_	10	nmod	_	_
 14	20,750	20750	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -194746,7 +194746,7 @@
 13-14	al	_	_	_	_	_	_	_	_
 13	a	a	ADP	_	_	15	case	_	_
 14	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
-15	FC	Fc	PROPN	_	_	12	obl	_	_
+15	FC	Fc	PROPN	_	_	12	nmod	_	_
 16	Oporto	Oporto	PROPN	_	_	15	appos	_	SpaceAfter=No
 17	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
 18	donde	donde	ADV	_	PronType=Rel	19	advmod	_	_
@@ -240152,7 +240152,7 @@
 11-12	al	_	_	_	_	_	_	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
-13	Hotel	hotel	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	_
+13	Hotel	hotel	NOUN	_	Gender=Masc|Number=Sing	10	nmod	_	_
 14	zona	zona	NOUN	_	Gender=Fem|Number=Sing	9	obj	_	_
 15	azul	azul	ADJ	_	Number=Sing	14	amod	_	_
 16	por	por	ADP	_	_	18	case	_	_
@@ -241204,7 +241204,7 @@
 20	frente	frente	NOUN	_	_	18	nmod	_	_
 21	a	a	ADP	_	_	23	case	_	_
 22	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	23	det	_	_
-23	bancarrota	bancarrota	NOUN	_	Gender=Fem|Number=Sing	20	obl	_	_
+23	bancarrota	bancarrota	NOUN	_	Gender=Fem|Number=Sing	20	nmod	_	_
 24	económica	económico	ADJ	_	Gender=Fem|Number=Sing	23	amod	_	_
 25	y	y	CCONJ	_	_	28	cc	_	_
 26	de	de	ADP	_	_	28	case	_	_
@@ -251842,7 +251842,7 @@
 59	frente	frente	NOUN	_	_	45	obl	_	_
 60	a	a	ADP	_	_	62	case	_	_
 61	cualquier	cualquiera	DET	_	Number=Sing|PronType=Ind	62	det	_	_
-62	aspiración	aspiración	NOUN	_	Gender=Fem|Number=Sing	59	obl	_	_
+62	aspiración	aspiración	NOUN	_	Gender=Fem|Number=Sing	59	nmod	_	_
 63-64	del	_	_	_	_	_	_	_	_
 63	de	de	ADP	_	_	65	case	_	_
 64	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	65	det	_	_
@@ -256842,7 +256842,7 @@
 31	tenido	tener	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	29	xcomp	_	_
 32	frente	frente	NOUN	_	_	31	obl	_	_
 33	a	a	ADP	_	_	34	case	_	_
-34	él	él	PRON	_	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	32	obl	_	_
+34	él	él	PRON	_	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	32	nmod	_	_
 35	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
 36	prototipo	prototipo	NOUN	_	Gender=Masc|Number=Sing	31	obj	_	_
 37-38	del	_	_	_	_	_	_	_	_
@@ -268499,7 +268499,7 @@
 17	a	a	ADP	_	_	20	case	_	_
 18	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
 19	actual	actual	ADJ	_	Number=Sing	20	amod	_	_
-20	ciudad	ciudad	NOUN	_	Gender=Fem|Number=Sing	16	obl	_	_
+20	ciudad	ciudad	NOUN	_	Gender=Fem|Number=Sing	16	nmod	_	_
 21	de	de	ADP	_	_	22	case	_	_
 22	Tetuán	Tetuán	PROPN	_	_	20	nmod	_	SpaceAfter=No
 23	.	.	PUNCT	_	PunctType=Peri	4	punct	_	_
@@ -285480,7 +285480,7 @@
 10	frente	frente	NOUN	_	_	5	nmod	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	NOUN	_	_	10	obl	_	_
+13	$	$	NOUN	_	_	10	nmod	_	_
 14	35,510	35510	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -290881,7 +290881,7 @@
 5	goles	gol	NOUN	_	Gender=Masc|Number=Plur	3	obj	_	_
 6	frente	frente	NOUN	_	_	3	obl	_	_
 7	a	a	ADP	_	_	8	case	_	_
-8	Bolivia	Bolivia	PROPN	_	_	6	obl	_	_
+8	Bolivia	Bolivia	PROPN	_	_	6	nmod	_	_
 9	realizando	realizar	VERB	_	VerbForm=Ger	3	advcl	_	_
 10	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
 11	buen	buen	ADJ	_	Gender=Masc|Number=Sing	12	amod	_	_
@@ -299565,7 +299565,7 @@
 42	frente	frente	NOUN	_	_	33	nmod	_	_
 43	a	a	ADP	_	_	45	case	_	_
 44	Old	Old	PROPN	_	_	45	amod	_	_
-45	Queens	Queens	PROPN	_	_	42	obl	_	SpaceAfter=No
+45	Queens	Queens	PROPN	_	_	42	nmod	_	SpaceAfter=No
 46	,	,	PUNCT	_	PunctType=Comm	50	punct	_	_
 47-48	al	_	_	_	_	_	_	_	_
 47	a	a	ADP	_	_	50	case	_	_
@@ -299978,7 +299978,7 @@
 8	frente	frente	NOUN	_	_	3	obl	_	_
 9	a	a	ADP	_	_	11	case	_	_
 10	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	_
-11	costas	costa	NOUN	_	Gender=Fem|Number=Plur	8	obl	_	_
+11	costas	costa	NOUN	_	Gender=Fem|Number=Plur	8	nmod	_	_
 12	de	de	ADP	_	_	13	case	_	_
 13	Coron	Coron	PROPN	_	_	11	nmod	_	_
 14	y	y	CCONJ	_	_	15	cc	_	_
@@ -302415,7 +302415,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	SYM	_	_	10	obl	_	_
+13	$	$	SYM	_	_	10	nmod	_	_
 14	31,608	31608	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -311950,7 +311950,7 @@
 14	frente	frente	NOUN	_	_	13	obl	_	_
 15	a	a	ADP	_	_	17	case	_	_
 16	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
-17	suya	suyo	PRON	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	14	obl	_	SpaceAfter=No
+17	suya	suyo	PRON	_	Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs	14	nmod	_	SpaceAfter=No
 18	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
 # sent_id = es-train-021-s218
@@ -316550,7 +316550,7 @@
 19	frente	frente	NOUN	_	_	15	obl	_	_
 20	a	a	ADP	_	_	22	case	_	_
 21	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	22	det	_	_
-22	conspiraciones	conspiración	NOUN	_	Gender=Fem|Number=Plur	19	obl	_	_
+22	conspiraciones	conspiración	NOUN	_	Gender=Fem|Number=Plur	19	nmod	_	_
 23	de	de	ADP	_	_	25	case	_	_
 24	algunos	alguno	DET	_	Gender=Masc|Number=Plur|PronType=Ind	25	det	_	_
 25	grupos	grupo	NOUN	_	Gender=Masc|Number=Plur	22	nmod	_	_
@@ -336575,7 +336575,7 @@
 10	frente	frente	NOUN	_	_	8	nmod	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	SYM	_	_	10	obl	_	_
+13	$	$	SYM	_	_	10	nmod	_	_
 14	28,192	28192	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -339187,7 +339187,7 @@
 11	a	a	ADP	_	_	14	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	14	det	_	_
 13	21.250	21.250	NUM	_	NumForm=Digit|NumType=Card	14	nummod	_	_
-14	$	$	SYM	_	_	10	obl	_	_
+14	$	$	SYM	_	_	10	nmod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
 17	mujeres	mujer	NOUN	_	Gender=Fem|Number=Plur	14	nmod	_	SpaceAfter=No
@@ -342785,7 +342785,7 @@
 13	frente	frente	NOUN	_	_	12	nmod	_	_
 14	a	a	ADP	_	_	16	case	_	_
 15	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
-16	actividad	actividad	NOUN	_	Gender=Fem|Number=Sing	13	obl	_	_
+16	actividad	actividad	NOUN	_	Gender=Fem|Number=Sing	13	nmod	_	_
 17	volcánica	volcánico	ADJ	_	Gender=Fem|Number=Sing	16	amod	_	SpaceAfter=No
 18	;	;	PUNCT	_	PunctType=Semi	12	punct	_	_
 
@@ -372057,7 +372057,7 @@
 31-32	al	_	_	_	_	_	_	_	_
 31	a	a	ADP	_	_	33	case	_	_
 32	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
-33	Congreso	congreso	NOUN	_	_	30	obl	_	_
+33	Congreso	congreso	NOUN	_	_	30	nmod	_	_
 34	de	de	ADP	_	_	36	case	_	_
 35	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	36	det	_	_
 36	Diputados	diputados	NOUN	_	_	33	nmod	_	SpaceAfter=No
@@ -384117,7 +384117,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	SYM	_	_	10	obl	_	_
+13	$	$	SYM	_	_	10	nmod	_	_
 14	33,620	33620	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -388913,7 +388913,7 @@
 9	frente	frente	NOUN	_	_	8	nmod	_	_
 10	a	a	ADP	_	_	12	case	_	_
 11	este	este	DET	_	Gender=Masc|Number=Sing|PronType=Dem	12	det	_	_
-12	modelo	modelo	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	_
+12	modelo	modelo	NOUN	_	Gender=Masc|Number=Sing	9	nmod	_	_
 13	de	de	ADP	_	_	14	case	_	_
 14	autodefensa	autodefensa	NOUN	_	Gender=Fem|Number=Sing	12	nmod	_	_
 15	e	e	CCONJ	_	_	16	cc	_	_
@@ -395149,7 +395149,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	NOUN	_	_	10	obl	_	_
+13	$	$	NOUN	_	_	10	nmod	_	_
 14	27,888	27888	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -396531,7 +396531,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	NOUN	_	_	10	obl	_	_
+13	$	$	NOUN	_	_	10	nmod	_	_
 14	19,063	19,063	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -402705,7 +402705,7 @@
 8	frente	frente	NOUN	_	_	12	obl	_	_
 9	a	a	ADP	_	_	11	case	_	_
 10	Argentinos	Argentinos	PROPN	_	_	11	amod	_	_
-11	Juniors	Juniors	PROPN	_	_	8	obl	_	_
+11	Juniors	Juniors	PROPN	_	_	8	nmod	_	_
 12	Marcó	marcar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 13	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	15	det	_	_
 14	primer	primero	ADJ	_	Gender=Masc|Number=Sing|NumType=Ord	15	amod	_	_
@@ -404624,7 +404624,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	SYM	_	_	10	obl	_	_
+13	$	$	SYM	_	_	10	nmod	_	_
 14	36,724	36724	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -408577,7 +408577,7 @@
 12	26,785	26,785	NUM	_	NumForm=Digit|NumType=Card	11	nummod	_	_
 13	frente	frente	NOUN	_	_	11	nmod	_	_
 14	a	a	ADP	_	_	15	case	_	_
-15	$	$	SYM	_	_	13	obl	_	_
+15	$	$	SYM	_	_	13	nmod	_	_
 16	18,939	18,939	NUM	_	NumForm=Digit|NumType=Card	15	nummod	_	_
 17	para	para	ADP	_	_	19	case	_	_
 18	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	19	det	_	_
@@ -419858,7 +419858,7 @@
 16	frente	frente	NOUN	_	_	13	obl	_	_
 17	a	a	ADP	_	_	19	case	_	_
 18	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	_
-19	madridistas	madridista	NOUN	_	Gender=Masc|Number=Plur	16	obl	_	_
+19	madridistas	madridista	NOUN	_	Gender=Masc|Number=Plur	16	nmod	_	_
 20	después	después	ADV	_	_	13	advmod	_	_
 21	de	de	ADP	_	_	23	case	_	_
 22	varios	varios	DET	_	Gender=Masc|Number=Plur|PronType=Ind	23	det	_	_
@@ -430605,7 +430605,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	NOUN	_	_	10	obl	_	_
+13	$	$	NOUN	_	_	10	nmod	_	_
 14	21,250	21250	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -430771,7 +430771,7 @@
 10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
-13	$	$	SYM	_	_	10	obl	_	_
+13	$	$	SYM	_	_	10	nmod	_	_
 14	20,871	20871	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
 15	para	para	ADP	_	_	17	case	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	17	det	_	_
@@ -432251,7 +432251,7 @@
 36-37	al	_	_	_	_	_	_	_	_
 36	a	a	ADP	_	_	38	case	_	_
 37	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
-38	estadio	estadio	NOUN	_	Gender=Masc|Number=Sing	35	obl	_	_
+38	estadio	estadio	NOUN	_	Gender=Masc|Number=Sing	35	nmod	_	_
 39	Morazán	Morazán	PROPN	_	_	38	appos	_	SpaceAfter=No
 40	,	,	PUNCT	_	PunctType=Comm	38	punct	_	_
 41	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	43	expl:pv	_	_
