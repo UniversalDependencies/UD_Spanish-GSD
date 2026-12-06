@@ -108466,7 +108466,7 @@
 11	estación	estación	NOUN	_	Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 13	sin	sin	ADP	_	_	14	case	_	_
-14	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	15	case	_	_
+14	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	15	obl	_	_
 15	hay	haber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
 16	rutas	ruta	NOUN	_	Gender=Fem|Number=Plur	15	obj	_	_
 17	cercanas	cercano	ADJ	_	Gender=Fem|Number=Plur	16	amod	_	SpaceAfter=No
