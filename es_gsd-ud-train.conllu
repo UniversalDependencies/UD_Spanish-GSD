@@ -205645,14 +205645,14 @@
 
 # sent_id = es-train-014-s502
 # text = A causa del clima desértico, los extremos son habituales en los veranos del estado - las máximas fácilmente superan los 40 ° C y las mínimas fácilmente caen por debajo de 10 ° C. La temperatura más alta registrada en Utah fue de 47 ° C, en St. George, el 5 de julio de 1985.
-1	A	a	ADP	_	ExtPos=ADP	5	case	_	_
-2	causa	causa	NOUN	_	Gender=Fem|Number=Sing	1	fixed	_	_
+1	A	a	ADP	_	_	2	case	_	_
+2	causa	causa	NOUN	_	Gender=Fem|Number=Sing	11	obl	_	_
 3-4	del	_	_	_	_	_	_	_	_
 3	de	de	ADP	_	_	5	case	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
-5	clima	clima	NOUN	_	Gender=Masc|Number=Sing	11	nmod	_	_
+5	clima	clima	NOUN	_	Gender=Masc|Number=Sing	2	nmod	_	_
 6	desértico	desértico	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	SpaceAfter=No
-7	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
+7	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 8	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	9	det	_	_
 9	extremos	extremo	NOUN	_	Gender=Masc|Number=Plur	11	nsubj	_	_
 10	son	ser	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	_
