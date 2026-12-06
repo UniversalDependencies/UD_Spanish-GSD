@@ -35983,10 +35983,10 @@
 7	diferentes	diferente	ADJ	_	Number=Plur	8	amod	_	_
 8	grupos	grupo	NOUN	_	Gender=Masc|Number=Plur	9	obl	_	_
 9	había	haber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	csubj	_	_
-10	cerca	cerca	ADV	_	_	13	nummod	_	_
-11	de	de	ADP	_	_	12	case	_	_
-12	20.000	20000	NUM	_	NumForm=Digit|NumType=Card	10	obl	_	_
-13	armas	arma	NOUN	_	Gender=Fem|Number=Plur	9	obl	_	SpaceAfter=No
+10	cerca	cerca	ADV	_	ExtPos=ADP	12	case	_	_
+11	de	de	ADP	_	_	10	fixed	_	_
+12	20.000	20000	NUM	_	NumForm=Digit|NumType=Card	13	nummod	_	_
+13	armas	arma	NOUN	_	Gender=Fem|Number=Plur	9	obj	_	SpaceAfter=No
 14	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
 
 # sent_id = es-train-003-s148
@@ -92559,13 +92559,13 @@
 15	dejando	dejar	VERB	_	VerbForm=Ger	12	advcl	_	_
 16	sin	sin	ADP	_	_	17	case	_	_
 17	clases	clase	NOUN	_	Gender=Fem|Number=Plur	15	obl	_	_
-18	a	a	ADP	_	_	24	case	_	_
-19	cerca	cerca	ADV	_	_	24	nummod	_	_
-20	de	de	ADP	_	_	22	case	_	_
+18	a	a	ADP	_	_	22	case	_	_
+19	cerca	cerca	ADV	_	ExtPos=ADP	21	case	_	_
+20	de	de	ADP	_	_	19	fixed	_	_
 21	un	uno	NUM	_	Gender=Masc|Number=Sing|NumForm=Word|NumType=Card	22	nummod	_	_
-22	millón	millón	NOUN	_	Gender=Masc|Number=Sing	19	obl	_	_
-23	de	de	ADP	_	_	22	case	_	_
-24	escolares	escolar	NOUN	_	Gender=Masc|Number=Plur	15	obj	_	SpaceAfter=No
+22	millón	millón	NOUN	_	Gender=Masc|Number=Sing	15	obj	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	escolares	escolar	NOUN	_	Gender=Masc|Number=Plur	22	nmod	_	SpaceAfter=No
 25	.	.	PUNCT	_	PunctType=Peri	8	punct	_	_
 
 # sent_id = es-train-007-s29
@@ -94335,12 +94335,12 @@
 17	Milan	Milan	PROPN	_	_	15	nmod	_	_
 18	quien	quien	PRON	_	Number=Sing|PronType=Rel	19	nsubj	_	_
 19	ofrecerá	ofrecer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	15	acl:relcl	_	_
-20	cerca	cerca	ADV	_	_	23	nummod	_	_
-21	de	de	ADP	_	_	22	case	_	_
-22	25	25	NUM	_	NumForm=Digit|NumType=Card	20	obl	_	_
-23	millones	millón	NOUN	_	Gender=Masc|Number=Plur	25	nummod	_	_
-24	de	de	ADP	_	_	23	case	_	_
-25	euros	euro	NOUN	_	_	19	obl	_	_
+20	cerca	cerca	ADV	_	ExtPos=ADP	22	case	_	_
+21	de	de	ADP	_	_	20	fixed	_	_
+22	25	25	NUM	_	NumForm=Digit|NumType=Card	23	nummod	_	_
+23	millones	millón	NOUN	_	Gender=Masc|Number=Plur	19	obj	_	_
+24	de	de	ADP	_	_	25	case	_	_
+25	euros	euro	NOUN	_	_	23	nmod	_	_
 26	por	por	ADP	_	_	28	case	_	_
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
 28	delantero	delantero	NOUN	_	Gender=Masc|Number=Sing	19	obl	_	_
@@ -239242,9 +239242,9 @@
 6	que	que	PRON	_	PronType=Rel	7	nsubj	_	_
 7	cuenta	contar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
 8	con	con	ADP	_	_	12	case	_	_
-9	cerca	cerca	ADV	_	_	12	nummod	_	_
-10	de	de	ADP	_	_	11	case	_	_
-11	25.000	25000	NUM	_	NumForm=Digit|NumType=Card	9	obl	_	_
+9	cerca	cerca	ADV	_	ExtPos=ADP	11	case	_	_
+10	de	de	ADP	_	_	9	fixed	_	_
+11	25.000	25000	NUM	_	NumForm=Digit|NumType=Card	12	nummod	_	_
 12	fans	fan	NOUN	_	Number=Plur	7	obl	_	_
 13	en	en	ADP	_	_	14	case	_	_
 14	Facebook	Facebook	PROPN	_	_	12	nmod	_	_
@@ -271893,10 +271893,10 @@
 # text = Anualmente egresan alrededor de 1.000 profesionales del las 49 carreras de grado.
 1	Anualmente	anualmente	ADV	_	_	2	advmod	_	_
 2	egresan	egresar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	alrededor	alrededor	ADV	_	_	6	nummod	_	_
-4	de	de	ADP	_	_	5	case	_	_
-5	1.000	1000	NUM	_	NumForm=Digit|NumType=Card	3	obl	_	_
-6	profesionales	profesional	NOUN	_	Number=Plur	2	nsubj	_	_
+3	alrededor	alrededor	ADV	_	ExtPos=ADP	5	case	_	_
+4	de	de	ADP	_	_	3	fixed	_	_
+5	1.000	1000	NUM	_	NumForm=Digit|NumType=Card	6	nummod	_	_
+6	profesionales	profesional	NOUN	_	Gender=Masc|Number=Plur	2	nsubj	_	_
 7-8	del	_	_	_	_	_	_	_	_
 7	de	de	ADP	_	_	11	case	_	_
 8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
