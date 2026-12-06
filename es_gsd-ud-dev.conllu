@@ -1055,7 +1055,7 @@
 # text = Sin embargo, la aplicación de la ley canónica solía quedar restringida a las áreas bajo control normando.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	aplicación	aplicación	NOUN	_	Gender=Fem|Number=Sing	10	nsubj	_	_
 6	de	de	ADP	_	_	8	case	_	_
@@ -2318,7 +2318,7 @@
 # text = Sin embargo, esta forma de gobierno fue breve, pues el sultán y el gobierno electo mediante un sistema que mantenía el control en manos de la élite árabe fueron derrocados el 12 de enero de 1964 en la Revolución de Zanzíbar, dirigida por John Okello, un revolucionario de origen ugandés.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
 5	forma	forma	NOUN	_	Gender=Fem|Number=Sing	9	nsubj	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -4798,7 +4798,7 @@
 6	7	7	NUM	_	NumForm=Digit|NumType=Card	20	obl	_	_
 7	de	de	ADP	_	_	8	case	_	_
 8	septiembre	septiembre	NOUN	_	_	6	nmod	_	SpaceAfter=No
-9	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
+9	,	,	PUNCT	_	PunctType=Comm	6	punct	_	_
 10	frente	frente	NOUN	_	_	20	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
@@ -6212,7 +6212,7 @@
 5	con	con	ADP	_	_	7	case	_	_
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
 7	que	que	PRON	_	PronType=Rel	16	obl	_	SpaceAfter=No
-8	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
+8	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
 9	igual	igual	ADV	_	_	13	advmod	_	_
 10	dentro	dentro	ADV	_	_	16	advmod	_	_
 11	de	de	ADP	_	_	13	case	_	_
@@ -7228,7 +7228,7 @@
 # text = Sin embargo, varios otros escritores mormones se han referido a Kólob como una estrella, incluyendo B. H. Roberts y el presidente David O. McKay.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	varios	varios	DET	_	Gender=Masc|Number=Plur|PronType=Ind	6	det	_	_
 5	otros	otro	DET	_	Gender=Masc|Number=Plur|PronType=Ind	6	det	_	_
 6	escritores	escritor	NOUN	_	Gender=Masc|Number=Plur	10	nsubj	_	_
@@ -10153,12 +10153,12 @@
 3	endófito	endófito	NOUN	_	Gender=Masc|Number=Sing	2	appos	_	_
 4	quiere	querer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 5	decir	decir	VERB	_	VerbForm=Inf	4	xcomp	_	_
-6	«	«	PUNCT	_	PunctType=Quot	10	punct	_	SpaceAfter=No
+6	«	«	PUNCT	_	PunctType=Quot	7	punct	_	SpaceAfter=No
 7	dentro	dentro	ADV	_	_	5	advmod	_	_
 8	de	de	ADP	_	_	10	case	_	_
 9	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
 10	planta	planta	NOUN	_	Gender=Fem|Number=Sing	7	obl	_	SpaceAfter=No
-11	»	»	PUNCT	_	PunctType=Quot	10	punct	_	_
+11	»	»	PUNCT	_	PunctType=Quot	7	punct	_	_
 12	y	y	CCONJ	_	_	15	cc	_	_
 13	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	15	expl:pv	_	_
 14	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux	_	_
@@ -10739,7 +10739,7 @@
 # text = Sin embargo, una memoria USB o cualquier otro dispositivo puede ser formateado usando cualquier otro sistema de archivos (por ejemplo HFS + en un Apple Macintosh, o ext2 bajo Linux, o UFS bajo Solaris o BSD).
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	memoria	memoria	NOUN	_	Gender=Fem|Number=Sing	13	nsubj:pass	_	_
 6	USB	Usb	PROPN	_	_	5	appos	_	_
@@ -13347,7 +13347,7 @@
 # text = Sin embargo, en otras áreas el impacto fue destructivo, como fue el caso de los ferrocarriles.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	en	en	ADP	_	_	6	case	_	_
 5	otras	otro	DET	_	Gender=Fem|Number=Plur|PronType=Ind	6	det	_	_
 6	áreas	área	NOUN	_	Gender=Fem|Number=Plur	10	nmod	_	_
@@ -17795,7 +17795,7 @@
 # text = Sin embargo, en la Segunda Conferencia de El Cairo en 1943, Franklin D. Roosevelt, Winston Churchill e İsmet İnönü llegaron a un acuerdo sobre las cuestiones relativas a la posible contribución de Turquía a los aliados, y se decidió que Turquía debía mantener su neutralidad y así bloquear el acceso del Eje a las reservas estratégicas de petróleo de Oriente Medio.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	23	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	en	en	ADP	_	_	7	case	_	_
 5	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
 6	Segunda	segundo	ADJ	_	Gender=Fem|Number=Sing|NumType=Ord	7	amod	_	_
@@ -18265,7 +18265,7 @@
 # text = Sin embargo, estas propiedades están presentes en sistemas nerviosos más simples, como en Aplysia, un caracol marino que retrae la branquia cuando se le aplica un estímulo en el sifón o en el lóbulo del manto.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	estas	este	DET	_	Gender=Fem|Number=Plur|PronType=Dem	5	det	_	_
 5	propiedades	propiedad	NOUN	_	Gender=Fem|Number=Plur	7	nsubj	_	_
 6	están	estar	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
@@ -18442,7 +18442,7 @@
 # text = Sin embargo, Molina ha comenzado a desarrollar genuinos sentimientos románticos por Arregui.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	Molina	Molina	PROPN	_	_	6	nsubj	_	_
 5	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	_
 6	comenzado	comenzar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
@@ -18530,7 +18530,7 @@
 27	Orioles	Orioles	PROPN	_	Gender=Masc|Number=Plur	17	obl	_	_
 28	de	de	ADP	_	_	29	case	_	_
 29	Baltimore	Baltimore	PROPN	_	_	27	nmod	_	SpaceAfter=No
-30	,	,	PUNCT	_	PunctType=Comm	34	punct	_	_
+30	,	,	PUNCT	_	PunctType=Comm	31	punct	_	_
 31	frente	frente	NOUN	_	_	17	obl	_	_
 32	a	a	ADP	_	_	34	case	_	_
 33	dos	dos	NUM	_	Number=Plur|NumForm=Word|NumType=Card	34	nummod	_	_
@@ -21895,7 +21895,7 @@
 # text = Sin embargo, Bureau no tiene más remedio que llamarlo.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	Bureau	Bureau	PROPN	_	_	6	nsubj	_	_
 5	no	no	ADV	_	Polarity=Neg	6	advmod	_	_
 6	tiene	tener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -23037,7 +23037,7 @@
 # text = Sin embargo, la noción de causalidad fuerte no elimina la posibilidad de que una pequeña variación el campo gravitatorio pueda dar lugar a una CTC.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	noción	noción	NOUN	_	Gender=Fem|Number=Sing	10	nsubj	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -28774,7 +28774,7 @@
 # text = Sin embargo, para el año 1916 Puccini había terminado la tragedia en un solo acto Il tabarro y, después de considerar varias ideas, empezó a trabajar al año siguiente en la ópera religiosa y solemne, íntegramente femenina Suor Angelica.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	para	para	ADP	_	_	6	case	_	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	año	año	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	_
@@ -28791,7 +28791,7 @@
 17	Il	Il	PROPN	_	Gender=Masc|Number=Sing	12	appos	_	_
 18	tabarro	tabarro	PROPN	_	Gender=Masc|Number=Sing	17	flat	_	_
 19	y	y	CCONJ	_	_	27	cc	_	SpaceAfter=No
-20	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
+20	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
 21	después	después	ADV	_	_	29	advcl	_	_
 22	de	de	ADP	_	_	23	case	_	_
 23	considerar	considerar	VERB	_	VerbForm=Inf	21	obl	_	_
@@ -30905,7 +30905,7 @@
 # text = Sin embargo, para lograr la afiliación, la Asociación le exigió la fusión con el Club Atlético Universitario y con el Club Naútico Universitario.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	para	para	ADP	_	_	5	mark	_	_
 5	lograr	lograr	VERB	_	VerbForm=Inf	12	advcl	_	_
 6	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
@@ -31441,7 +31441,7 @@
 # text = Sin embargo, el Consejo de Seguridad de la ONU aclaró que se realizarán ataques con fuerzas militares en la zona aunque "sin la ocupación del territorio".
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	Consejo	Consejo	PROPN	_	_	11	nsubj	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -33977,7 +33977,7 @@
 # text = Sin embargo, la Comisión recomienda lavar bien las frutas y hortalizas.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	Comisión	comisión	NOUN	_	_	6	nsubj	_	_
 6	recomienda	recomendar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -34660,7 +34660,7 @@
 # text = Sin embargo, las dificultades políticas continuaron en el país y el 13 de enero de 1967, los militares llegaron de nuevo al poder.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	_	_
 5	dificultades	dificultad	NOUN	_	Gender=Fem|Number=Plur	7	nsubj	_	_
 6	políticas	político	ADJ	_	Gender=Fem|Number=Plur	5	amod	_	_
@@ -35255,7 +35255,7 @@
 9	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 10	sin	sin	ADP	_	_	11	case	_	_
 11	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	obl	_	SpaceAfter=No
-12	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
+12	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
 13	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	14	cop	_	_
 14	cauteloso	cauteloso	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
 15	acerca	acerca	ADV	_	_	14	advcl	_	_
@@ -36109,7 +36109,7 @@
 # text = Sin embargo, antes de iniciar el rodaje, sufrió un accidente cerebrovascular y falleció nueve días más tarde, con 45 años de edad.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	antes	antes	ADV	_	_	10	advcl	_	_
 5	de	de	ADP	_	_	6	case	_	_
 6	iniciar	iniciar	VERB	_	VerbForm=Inf	4	obl	_	_
@@ -37026,7 +37026,7 @@
 5	produjo	producir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 6	trece	trece	NUM	_	Number=Plur|NumForm=Word|NumType=Card	7	nummod	_	_
 7	tormentas	tormenta	NOUN	_	Gender=Fem|Number=Plur	5	obj	_	SpaceAfter=No
-8	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
+8	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 9	por	por	ADP	_	_	13	case	_	_
 10	encima	encima	ADV	_	_	5	advmod	_	_
 11	de	de	ADP	_	_	13	case	_	_
@@ -38452,7 +38452,7 @@
 # text = Sin embargo, Rockefeller anunció que no sería candidato a la presidencia después de una gira a nivel nacional que reveló que la gran mayoría de los republicanos estaban a favor de Nixon.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	Rockefeller	Rockefeller	PROPN	_	_	5	nsubj	_	_
 5	anunció	anunciar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 6	que	que	SCONJ	_	_	9	mark	_	_
@@ -39331,7 +39331,7 @@
 # text = Sin embargo, la influencia de Kraepelin fue limitada fuera de Alemania hasta el primer tercio del s.XX, puesto que sólo en este periodo la psiquiatría se incardinó como especialidad médica y abandonó la condición de ciencia especial o de alienismo que había mantenido durante el siglo XIX.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	influencia	influencia	NOUN	_	Gender=Fem|Number=Sing	9	nsubj:pass	_	_
 6	de	de	ADP	_	_	7	case	_	_

@@ -9557,7 +9557,7 @@
 3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	sin	sin	ADP	_	_	5	case	_	_
 5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	SpaceAfter=No
-6	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
+6	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
 7	todos	todo	DET	_	Gender=Masc|Number=Plur|PronType=Tot	9	det	_	_
 8	estos	este	DET	_	Gender=Masc|Number=Plur|PronType=Dem	9	det	_	_
 9	problemas	problema	NOUN	_	Gender=Masc|Number=Plur	11	nsubj	_	_
@@ -10057,7 +10057,7 @@
 # text = Sin embargo, como no será retroactiva al 1 de enero, aquellos empleados que hayan tenidos deducciones en el primer semestre no serán beneficiados con los reintegros.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	26	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	como	como	SCONJ	_	_	7	mark	_	_
 5	no	no	ADV	_	Polarity=Neg	7	advmod	_	_
 6	será	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	7	cop	_	_
@@ -10359,7 +10359,7 @@
 # text = Sin embargo, como ha ocurrido con los cambios de nombres de nuestros pueblos y ciudades, ha prevalecido en el ambiente popular el aborigen o antiguo nombre de ACOYAPA.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	19	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	como	como	SCONJ	_	_	6	mark	_	_
 5	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	_
 6	ocurrido	ocurrir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	19	advcl	_	_
@@ -10587,7 +10587,7 @@
 12	de	de	ADP	_	_	14	case	_	_
 13	este	este	DET	_	Gender=Masc|Number=Sing|PronType=Dem	14	det	_	_
 14	año	año	NOUN	_	Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
-15	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
+15	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 16	podrían	poder	AUX	_	Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	17	aux	_	_
 17	sorprender	sorprender	VERB	_	VerbForm=Inf	2	obl	_	_
 18	otros	otro	DET	_	Gender=Masc|Number=Plur|PronType=Ind	19	det	_	_
@@ -10977,7 +10977,7 @@
 6	ocupar	ocupar	VERB	_	VerbForm=Inf	3	advcl	_	_
 7	dichos	dicho	ADJ	_	Gender=Masc|Number=Plur|VerbForm=Part	8	amod	_	_
 8	cargos	cargo	NOUN	_	Gender=Masc|Number=Plur	6	obj	_	SpaceAfter=No
-9	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
+9	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 10	antes	antes	ADV	_	_	4	advcl	_	_
 11	de	de	ADP	_	_	14	case	_	_
 12	que	que	SCONJ	_	_	14	mark	_	_
@@ -11237,7 +11237,7 @@
 # text = Sin embargo, esa felicidad se interrumpe abruptamente cuando descubre que su esposa, Paula le es infiel.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	esa	ese	DET	_	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
 5	felicidad	felicidad	NOUN	_	Gender=Fem|Number=Sing	7	nsubj	_	_
 6	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
@@ -12971,7 +12971,7 @@
 43	hace	hacer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	40	advcl	_	_
 44	bastantes	bastante	DET	_	Number=Plur|NumType=Card|PronType=Ind	45	det	_	_
 45	meses	mes	NOUN	_	Gender=Masc|Number=Plur	43	obl	_	SpaceAfter=No
-46	,	,	PUNCT	_	PunctType=Comm	50	punct	_	_
+46	,	,	PUNCT	_	PunctType=Comm	47	punct	_	_
 47	después	después	ADV	_	_	40	advmod	_	_
 48	de	de	ADP	_	_	50	case	_	_
 49	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	50	det	_	_
@@ -13807,7 +13807,7 @@
 # text = Sin embargo, existe alguna localidad en la provincia de Badajoz donde aparecen fenómenos como el cierre vocálico postónico (como en la Codosera).
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	existe	existir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 5	alguna	alguno	DET	_	Gender=Fem|Number=Sing|PronType=Ind	6	det	_	_
 6	localidad	localidad	NOUN	_	Gender=Fem|Number=Sing	4	nsubj	_	_
@@ -13875,9 +13875,9 @@
 38	grado	grado	NOUN	_	Gender=Masc|Number=Sing	34	obl	_	_
 39	de	de	ADP	_	_	40	case	_	_
 40	precisión	precisión	NOUN	_	Gender=Fem|Number=Sing	38	nmod	_	_
-41	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	42	punct	_	SpaceAfter=No
+41	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	34	punct	_	SpaceAfter=No
 42	...	...	PUNCT	_	PunctType=Elip	34	punct	_	SpaceAfter=No
-43	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	42	punct	_	_
+43	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	34	punct	_	_
 44	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	45	det	_	_
 45	incertidumbres	incertidumbre	NOUN	_	Gender=Fem|Number=Plur	55	nsubj	_	_
 46	relacionadas	relacionar	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part	45	acl	_	_
@@ -14161,7 +14161,7 @@
 10	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
 11	sin	sin	ADP	_	_	12	case	_	_
 12	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	21	obl	_	SpaceAfter=No
-13	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
+13	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
 14	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
 15	Comisión	Comisión	PROPN	_	_	21	nsubj	_	_
 16	Nacional	Nacional	PROPN	_	Number=Sing	15	amod	_	_
@@ -14311,7 +14311,7 @@
 # text = Sin embargo, cuando Andrea descubre que el Ciudadano V es en secreto el Barón Helmut Zemo, él la mata para evitar que le diga a alguien la verdad.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	21	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	cuando	cuando	SCONJ	_	_	6	mark	_	_
 5	Andrea	Andrea	PROPN	_	_	6	nsubj	_	_
 6	descubre	descubrir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	advcl	_	_
@@ -17103,7 +17103,7 @@
 # text = Sin embargo, a pesar de ser un buen disco, no llegó a alcanzar el volumen de ventas de su anterior trabajo, y tras la edición Azuzena Dorado, la cantante, abandonó la banda.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	a	a	ADP	_	ExtPos=ADP	10	case	_	_
 5	pesar	pesar	VERB	_	VerbForm=Inf	4	fixed	_	_
 6	de	de	ADP	_	_	4	fixed	_	_
@@ -17397,7 +17397,7 @@
 7	12.6927	12.6927	NUM	_	NumForm=Digit|NumType=Card	5	nmod	_	_
 8	por	por	ADP	_	_	9	case	_	_
 9	dólar	dólar	NOUN	_	Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
-10	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
+10	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
 11	frente	frente	NOUN	_	_	3	obl	_	_
 12-13	al	_	_	_	_	_	_	_	_
 12	a	a	ADP	_	_	14	case	_	_
@@ -20359,7 +20359,7 @@
 11	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
 12	1534	1534	NUM	_	NumForm=Digit|NumType=Card	10	appos	_	SpaceAfter=No
 13	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	10	punct	_	SpaceAfter=No
-14	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
+14	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 15	aparte	aparte	ADV	_	_	7	advcl	_	SpaceAfter=No
 16	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 17	claro	claro	ADV	_	_	15	advmod	_	SpaceAfter=No
@@ -22119,7 +22119,7 @@
 13	a	a	ADP	_	_	14	case	_	_
 14	Nora	Nora	PROPN	_	_	12	obj	_	_
 15	y	y	CCONJ	_	_	23	cc	_	SpaceAfter=No
-16	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
+16	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 17	después	después	ADV	_	_	23	advmod	_	_
 18	de	de	ADP	_	_	20	case	_	_
 19	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
@@ -22553,7 +22553,7 @@
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
 14	lago	lago	NOUN	_	Gender=Masc|Number=Sing	7	conj	_	_
 15	Tahoe	Tahoe	PROPN	_	_	14	appos	_	SpaceAfter=No
-16	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
+16	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 17	cerca	cerca	ADV	_	_	1	advmod	_	_
 18	de	de	ADP	_	_	21	case	_	_
 19	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	21	det	_	_
@@ -25461,7 +25461,7 @@
 # text = Sin embargo, no todos comparten este punto de vista y ha grabado con renombrados artistas como Luciano Pavarotti y Ruggiero Ricci.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	no	no	ADV	_	Polarity=Neg	6	advmod	_	_
 5	todos	todo	PRON	_	Gender=Masc|Number=Plur|PronType=Tot	6	nsubj	_	_
 6	comparten	compartir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -28958,7 +28958,7 @@
 20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
 21	año	año	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	_
 22	2009	2009	NUM	_	NumForm=Digit|NumType=Card	21	nummod	_	SpaceAfter=No
-23	,	,	PUNCT	_	PunctType=Comm	28	punct	_	_
+23	,	,	PUNCT	_	PunctType=Comm	24	punct	_	_
 24	frente	frente	NOUN	_	_	9	obl	_	_
 25	a	a	ADP	_	_	28	case	_	_
 26	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	28	det	_	_
@@ -30409,7 +30409,7 @@
 # text = Sin embargo, mientras Duran ha defendido la necesidad de un gobierno de concentración si Europa no mejora, Pujol se desmarcó este miércoles de esta hipótesis, con el argumento de que si un partido gana las elecciones con mayoría absoluta, como puede sucederle al PP el 20 de noviembre, debe asumir sus responsabilidades y no cargarlas sobre otros partidos.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	22	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	mientras	mientras	SCONJ	_	_	7	mark	_	_
 5	Duran	Duran	PROPN	_	_	7	nsubj	_	_
 6	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	_
@@ -33924,7 +33924,7 @@
 31	botánico	botánico	ADJ	_	Gender=Masc|Number=Sing	30	amod	_	_
 32	de	de	ADP	_	_	33	case	_	_
 33	provinicia	provinicia	NOUN	_	Gender=Fem|Number=Sing	30	nmod	_	SpaceAfter=No
-34	,	,	PUNCT	_	PunctType=Comm	38	punct	_	_
+34	,	,	PUNCT	_	PunctType=Comm	35	punct	_	_
 35	cerca	cerca	ADV	_	_	30	nmod	_	_
 36-37	del	_	_	_	_	_	_	_	_
 36	de	de	ADP	_	_	38	case	_	_
@@ -35829,7 +35829,7 @@
 5	a	a	ADP	_	_	6	case	_	_
 6	Racing	Racing	PROPN	_	_	4	obl:arg	_	_
 7	Club	Club	PROPN	_	_	6	flat	_	SpaceAfter=No
-8	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
+8	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
 9	antes	antes	ADV	_	_	4	advcl	_	_
 10	de	de	ADP	_	_	11	case	_	_
 11-12	incorporarse	_	_	_	_	_	_	_	_
@@ -38372,7 +38372,7 @@
 # text = Sin embargo, algunos sobrevivientes declararon que ellos habían oído una orden dada para matar a todos los presos: ¡Macht alle kaputt!
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	algunos	alguno	DET	_	Gender=Masc|Number=Plur|PronType=Ind	5	det	_	_
 5	sobrevivientes	sobreviviente	NOUN	_	Number=Plur	6	nsubj	_	_
 6	declararon	declarar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -39463,7 +39463,7 @@
 # text = Sin embargo, el blanco puede impedir la petrificación bloqueándola con otra emoción más fuerte (como dolor o miedo).
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	blanco	blanco	NOUN	_	Gender=Masc|Number=Sing	7	nsubj	_	_
 6	puede	poder	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	_
@@ -41061,7 +41061,7 @@
 6	meses	mes	NOUN	_	Gender=Masc|Number=Plur	2	obl	_	_
 7	más	más	ADV	_	Degree=Cmp	8	advmod	_	_
 8	tarde	tarde	ADV	_	_	6	advmod	_	SpaceAfter=No
-9	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
+9	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 10	después	después	ADV	_	_	2	advcl	_	_
 11	de	de	ADP	_	_	14	case	_	_
 12	haber	haber	AUX	_	VerbForm=Inf	14	aux	_	_
@@ -41594,7 +41594,7 @@
 19	productividad	productividad	NOUN	_	Gender=Fem|Number=Sing	17	obl	_	SpaceAfter=No
 20	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
 21	indicó	indicar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No
-22	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
+22	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
 23	antes	antes	ADV	_	_	21	advcl	_	_
 24	de	de	ADP	_	_	25	case	_	_
 25	añadir	añadir	VERB	_	VerbForm=Inf	23	obl	_	_
@@ -47707,7 +47707,7 @@
 # text = Sin embargo, se han observado semejanzas con Aeolosaurus y el titanosauriano del Grupo Bauru conocida antes como el "Titanosaurio de Peirópolis", ahora llamado Trigonosaurus.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	6	expl:pv	_	_
 5	han	haber	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux	_	_
 6	observado	observar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
@@ -47857,7 +47857,7 @@
 19	Ministerio	Ministerio	PROPN	_	_	11	appos	_	_
 20	FFAA	Ffaa	PROPN	_	_	19	appos	_	SpaceAfter=No
 21	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	19	punct	_	SpaceAfter=No
-22	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
+22	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
 23	luego	luego	ADV	_	_	7	advcl	_	_
 24	de	de	ADP	_	_	25	case	_	_
 25	permanecer	permanecer	VERB	_	VerbForm=Inf	23	obl	_	_
@@ -48013,7 +48013,7 @@
 2	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
 3	sin	sin	ADP	_	_	4	case	_	_
 4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-5	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
+5	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
 6	han	haber	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	_
 7	propuesto	proponer	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 8	que	que	SCONJ	_	_	14	mark	_	_
@@ -48392,7 +48392,7 @@
 12	por	por	ADP	_	_	14	case	_	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
 14	encuentro	encuentro	NOUN	_	Gender=Masc|Number=Sing	11	obl:agent	_	SpaceAfter=No
-15	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
+15	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 16	frente	frente	NOUN	_	_	7	nmod	_	_
 17	a	a	ADP	_	_	19	case	_	_
 18	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
@@ -48456,7 +48456,7 @@
 # text = Sin embargo, era rencoroso, avaro, cruel, y orgulloso, así Lisandro se hizo impopular en toda Grecia, promocionando los intereses de sus amigos y manifestando afán de venganza contra los que le desagradaban.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	era	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	cop	_	_
 5	rencoroso	rencoroso	ADJ	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
 6	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
@@ -50473,7 +50473,7 @@
 # text = Sin embargo, el álbum fue lanzado en Rusia bajo el título "Huinya" (de ahí la "H" en la portada), que resulta un poco menos ofensivo en comparación con el cirílico.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	álbum	álbum	NOUN	_	Gender=Masc|Number=Sing	7	nsubj:pass	_	_
 6	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	aux:pass	_	_
@@ -50693,7 +50693,7 @@
 # text = Sin embargo, esta operación nunca se llevó a cabo, y RTL Group aumentó su presencia accionarial.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
 5	operación	operación	NOUN	_	Gender=Fem|Number=Sing	8	nsubj	_	_
 6	nunca	nunca	ADV	_	Polarity=Neg	8	advmod	_	_
@@ -51597,7 +51597,7 @@
 # text = Sin embargo, para finales de 1986 cambió de idea y decidió que el nuevo material serviría para un nuevo álbum de Pink Floyd.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	para	para	ADP	_	_	5	case	_	_
 5	finales	final	NOUN	_	Gender=Masc|Number=Plur	8	obl	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -52069,7 +52069,7 @@
 26	tiene	tener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	_
 27	en	en	ADP	_	_	28	case	_	_
 28	cuenta	cuenta	NOUN	_	Gender=Fem|Number=Sing	26	obl	_	SpaceAfter=No
-29	,	,	PUNCT	_	PunctType=Comm	33	punct	_	_
+29	,	,	PUNCT	_	PunctType=Comm	30	punct	_	_
 30	dentro	dentro	ADV	_	_	26	advmod	_	_
 31	de	de	ADP	_	_	33	case	_	_
 32	tal	tal	ADJ	_	Number=Sing	33	amod	_	_
@@ -52660,7 +52660,7 @@
 # text = Sin embargo, la mayoría se quedó en Francia y Bélgica.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	mayoría	mayoría	NOUN	_	Gender=Fem|Number=Sing	7	nsubj	_	_
 6	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
@@ -54822,9 +54822,9 @@
 
 # sent_id = es-train-004-s305
 # text = [...] Algo me hace sospechar que con lo que han hecho hoy aquí y la respuesta de todos en el festival conseguirán que muchos estadounidenses vean la película.
-1	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	2	punct	_	SpaceAfter=No
+1	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	6	punct	_	SpaceAfter=No
 2	...	...	PUNCT	_	PunctType=Elip	6	punct	_	SpaceAfter=No
-3	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	2	punct	_	_
+3	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	6	punct	_	_
 4	Algo	algo	PRON	_	Number=Sing|PronType=Ind	6	nsubj	_	_
 5	me	yo	PRON	_	Case=Acc,Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	6	obj	_	_
 6	hace	hacer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -57444,7 +57444,7 @@
 6	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 7	sin	sin	ADP	_	_	8	case	_	_
 8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
-9	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
+9	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
 10	era	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	12	cop	_	_
 11	mucho	mucho	PRON	_	NumType=Card|PronType=Ind	12	nmod	_	_
 12	más	más	ADV	_	Degree=Cmp	0	root	_	_
@@ -61434,7 +61434,7 @@
 # text = Sin embargo, fue criticado por sus gráficos en el juego, bastantes pobres, y sus largos períodos de dialogo.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	aux:pass	_	_
 5	criticado	criticar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 6	por	por	ADP	_	_	8	case	_	_
@@ -61948,7 +61948,7 @@
 # text = Sin embargo, el club volvió a fundarse en 2005.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	club	club	NOUN	_	Gender=Masc|Number=Sing	6	nsubj	_	_
 6	volvió	volver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -62766,7 +62766,7 @@
 # sent_id = es-train-005-s60
 # text = Primordium, luego de Cryptum, es el segundo libro de tres.
 1	Primordium	Primordium	PROPN	_	_	10	nsubj	_	SpaceAfter=No
-2	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
+2	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
 3	luego	luego	ADV	_	_	10	nmod	_	_
 4	de	de	ADP	_	_	5	case	_	_
 5	Cryptum	Cryptum	PROPN	_	_	3	obl	_	SpaceAfter=No
@@ -64452,7 +64452,7 @@
 38	de	de	ADP	_	_	40	case	_	_
 39	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	40	det	_	_
 40	corona	corona	NOUN	_	Gender=Fem|Number=Sing	37	nmod	_	SpaceAfter=No
-41	,	,	PUNCT	_	PunctType=Comm	45	punct	_	_
+41	,	,	PUNCT	_	PunctType=Comm	43	punct	_	_
 42	por	por	ADP	_	_	45	case	_	_
 43	encima	encima	ADV	_	_	35	advmod	_	_
 44	de	de	ADP	_	_	45	case	_	_
@@ -64546,7 +64546,7 @@
 44	destrucción	destrucción	NOUN	_	Gender=Fem|Number=Sing	40	obl:arg	_	_
 45	de	de	ADP	_	_	46	case	_	_
 46	empleo	empleo	NOUN	_	Gender=Masc|Number=Sing	44	nmod	_	SpaceAfter=No
-47	,	,	PUNCT	_	PunctType=Comm	72	punct	_	_
+47	,	,	PUNCT	_	PunctType=Comm	48	punct	_	_
 48	después	después	ADV	_	_	40	advcl	_	_
 49	de	de	ADP	_	_	72	case	_	_
 50	que	que	SCONJ	_	_	72	mark	_	_
@@ -64749,7 +64749,7 @@
 # text = Sin embargo, en los últimos años han participado en operaciones internacionales de mantenimiento de paz.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	en	en	ADP	_	_	7	case	_	_
 5	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	_
 6	últimos	último	ADJ	_	Gender=Masc|Number=Plur	7	amod	_	_
@@ -66555,7 +66555,7 @@
 # text = Sin embargo, Josef, fiel defensor de los principios de la asimilación, no creyente ni practicante a pesar de mantenerse durante toda su vida apegado a los principios fundamentales del judaísmo, decide tomar el camino de la medicina en la que comenzó a cursar sus primeros estudios en 1859.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	37	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	Josef	Josef	PROPN	_	_	37	nsubj	_	SpaceAfter=No
 5	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
 6	fiel	fiel	ADJ	_	Number=Sing	7	amod	_	_
@@ -68395,13 +68395,13 @@
 16	castillo	castillo	NOUN	_	Gender=Masc|Number=Sing	14	obj	_	_
 17	de	de	ADP	_	_	18	case	_	_
 18	Leguin	Leguin	PROPN	_	_	16	nmod	_	_
-19	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	22	punct	_	SpaceAfter=No
+19	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	20	punct	_	SpaceAfter=No
 20	cerca	cerca	ADV	_	_	14	advmod	_	_
 21	de	de	ADP	_	_	22	case	_	_
 22	Urroz	Urroz	PROPN	_	_	20	obl	_	_
 23	-	-	PUNCT	_	PunctType=Dash	24	punct	_	_
 24	Villa	Villa	PROPN	_	_	22	appos	_	SpaceAfter=No
-25	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	22	punct	_	SpaceAfter=No
+25	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	20	punct	_	SpaceAfter=No
 26	,	,	PUNCT	_	PunctType=Comm	31	punct	_	_
 27	en	en	ADP	_	_	29	case	_	_
 28	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
@@ -69275,7 +69275,7 @@
 # text = Sin embargo, Felipe IV decidió conservar su título de "Rey de todas las Españas", aunque en este tiempo esta expresión incluía a Portugal.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	Felipe	Felipe	PROPN	_	Gender=Masc|Number=Sing	6	nsubj	_	_
 5	IV	iv	NUM	_	NumForm=Roman|NumType=Card	4	nummod	_	_
 6	decidió	decidir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -72192,7 +72192,7 @@
 # text = Sin embargo, la exposición de Piazza se dio a través de varias imágenes que fueron enviadas a las principales redacciones del país.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	exposición	exposición	NOUN	_	Gender=Fem|Number=Sing	9	nsubj	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -78906,7 +78906,7 @@
 # text = Sin embargo, resulta interesante el valor y jerarquía que se brinda a la construcción de vialidades para el rey de la casa, el automóvil ¿Cuantos metros de banqueta podríamos haber construido con el recurso que se contaba para el segundo piso en la avenida Plan de Ayala?
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	resulta	resultar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 5	interesante	interesante	ADJ	_	Number=Sing	4	xcomp	_	_
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
@@ -79341,9 +79341,9 @@
 19	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	14	punct	_	SpaceAfter=No
 20	:	:	PUNCT	_	PunctType=Colo	5	punct	_	_
 21	"	"	PUNCT	_	PunctType=Quot	5	punct	_	SpaceAfter=No
-22	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	23	punct	_	SpaceAfter=No
+22	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	40	punct	_	SpaceAfter=No
 23	...	...	PUNCT	_	PunctType=Elip	40	punct	_	SpaceAfter=No
-24	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	23	punct	_	_
+24	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	40	punct	_	_
 25	a	a	ADP	_	ExtPos=ADP	29	case	_	_
 26	partir	partir	VERB	_	VerbForm=Inf	25	fixed	_	_
 27-28	del	_	_	_	_	_	_	_	_
@@ -79364,9 +79364,9 @@
 41	formando	formar	VERB	_	VerbForm=Ger	40	xcomp	_	_
 42	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	43	det	_	_
 43	pueblo	pueblo	NOUN	_	Gender=Masc|Number=Sing	40	nsubj	_	_
-44	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	45	punct	_	SpaceAfter=No
+44	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	49	punct	_	SpaceAfter=No
 45	...	...	PUNCT	_	PunctType=Elip	49	punct	_	SpaceAfter=No
-46	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	45	punct	_	_
+46	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	49	punct	_	_
 47	con	con	ADP	_	_	49	case	_	_
 48	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	49	det	_	_
 49	cerco	cerco	NOUN	_	Gender=Masc|Number=Sing	41	obl	_	_
@@ -79383,9 +79383,9 @@
 60	y	y	CCONJ	_	_	59	cc	_	_
 61	más	más	ADV	_	Degree=Cmp	62	advmod	_	_
 62	chacras	chacra	NOUN	_	Gender=Fem|Number=Plur	57	conj	_	_
-63	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	64	punct	_	SpaceAfter=No
+63	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	49	punct	_	SpaceAfter=No
 64	...	...	PUNCT	_	PunctType=Elip	49	punct	_	SpaceAfter=No
-65	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	64	punct	_	SpaceAfter=No
+65	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	49	punct	_	SpaceAfter=No
 66	.	.	PUNCT	_	PunctType=Peri	5	punct	_	_
 
 # sent_id = es-train-006-s98
@@ -82989,7 +82989,7 @@
 6	de	de	ADP	_	_	8	case	_	_
 7	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	estación	estación	NOUN	_	Gender=Fem|Number=Sing	5	nmod	_	SpaceAfter=No
-9	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
+9	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 10	cerca	cerca	ADV	_	_	2	advmod	_	_
 11-12	del	_	_	_	_	_	_	_	_
 11	de	de	ADP	_	_	13	case	_	_
@@ -83423,7 +83423,7 @@
 18	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
 19	río	río	NOUN	_	Gender=Masc|Number=Sing	16	nmod	_	_
 20	Bighorn	Bighorn	PROPN	_	_	19	appos	_	SpaceAfter=No
-21	,	,	PUNCT	_	PunctType=Comm	26	punct	_	_
+21	,	,	PUNCT	_	PunctType=Comm	22	punct	_	_
 22	cerca	cerca	ADV	_	_	9	advmod	_	_
 23	de	de	ADP	_	_	26	case	_	_
 24	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
@@ -84279,7 +84279,7 @@
 # text = Sin embargo, vive obsesionado con otro jugador, Larry Elliot (Renaud Verley), mujeriego, pero galante, que con distintas identidades va de ciudad en ciudad y de país en país seduciendo mujeres para después abandonarlas.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	vive	vivir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 5	obsesionado	obsesionar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	4	advcl	_	_
 6	con	con	ADP	_	_	8	case	_	_
@@ -90661,7 +90661,7 @@
 # text = Sin embargo, el reconocimiento internacional del nuevo país fue retrasada por la objeción de Grecia del uso de lo que se consideraba un nombre helénico y símbolo de bandera, así como una cita controvertida de la constitución de la república.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	reconocimiento	reconocimiento	NOUN	_	Gender=Masc|Number=Sing	12	nsubj:pass	_	_
 6	internacional	internacional	ADJ	_	Number=Sing	5	amod	_	_
@@ -92735,7 +92735,7 @@
 # text = Sin embargo, con frialdad y la simulación de humildad que la caracteriza, se enfrentó con Silvana Suárez al cuestionarle la forma en la que se conducía cuando se estaba divorciando de Julio Ramos.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	16	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	con	con	ADP	_	_	5	case	_	_
 5	frialdad	frialdad	NOUN	_	Gender=Fem|Number=Sing	0	root	_	_
 6	y	y	CCONJ	_	_	8	cc	_	_
@@ -94106,7 +94106,7 @@
 5	21	21	NUM	_	NumForm=Digit|NumType=Card	3	obl	_	_
 6	de	de	ADP	_	_	7	case	_	_
 7	febrero	febrero	NOUN	_	_	5	nmod	_	SpaceAfter=No
-8	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
+8	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
 9	luego	luego	ADV	_	_	3	advcl	_	_
 10	de	de	ADP	_	_	11	case	_	_
 11	canjear	canjear	VERB	_	VerbForm=Inf	9	obl	_	_
@@ -100965,7 +100965,7 @@
 # text = Sin embargo, Carlos Menem tiene buenas razones para ayudar a los Kirchner.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	Carlos	Carlos	PROPN	_	_	6	nsubj	_	_
 5	Menem	Menem	PROPN	_	_	4	flat	_	_
 6	tiene	tener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -103131,7 +103131,7 @@
 21	evitando	evitar	VERB	_	VerbForm=Ger	15	advcl	_	_
 22	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	23	det	_	_
 23	llanos	llano	NOUN	_	Gender=Masc|Number=Plur	21	obj	_	SpaceAfter=No
-24	.	.	PUNCT	_	PunctType=Peri	9	punct	_	_
+24	.	.	PUNCT	_	PunctType=Peri	10	punct	_	_
 
 # sent_id = es-train-007-s375
 # text = La repercusión internacional que alcanzó este bombardeo, unido a su utilización propagandística, ha hecho que sea una masacre mundialmente conocida y considerada como un icono antibélico.
@@ -105670,7 +105670,7 @@
 11	durante	durante	ADP	_	_	13	case	_	_
 12	varios	varios	DET	_	Gender=Masc|Number=Plur|PronType=Ind	13	det	_	_
 13	meses	mes	NOUN	_	Gender=Masc|Number=Plur	4	obl	_	SpaceAfter=No
-14	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
+14	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 15	antes	antes	ADV	_	_	4	advcl	_	_
 16	de	de	ADP	_	_	17	case	_	_
 17	regresar	regresar	VERB	_	VerbForm=Inf	15	obl	_	_
@@ -107842,7 +107842,7 @@
 23	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
 24	China	China	PROPN	_	_	21	obl	_	_
 25	continental	continental	ADJ	_	Number=Sing	24	amod	_	SpaceAfter=No
-26	,	,	PUNCT	_	PunctType=Comm	29	punct	_	_
+26	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
 27	después	después	ADV	_	_	16	nmod	_	_
 28	de	de	ADP	_	_	29	case	_	_
 29	los	él	PRON	_	Case=Acc|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs	27	obl	_	_
@@ -115422,7 +115422,7 @@
 15	Castillo	Castillo	PROPN	_	_	7	conj	_	_
 16	de	de	ADP	_	_	17	case	_	_
 17	Grillon	Grillon	PROPN	_	_	15	nmod	_	SpaceAfter=No
-18	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
+18	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
 19	cerca	cerca	ADV	_	_	15	nmod	_	_
 20	de	de	ADP	_	_	21	case	_	_
 21	Dourdan	Dourdan	PROPN	_	_	19	obl	_	SpaceAfter=No
@@ -119254,9 +119254,9 @@
 9	anexión	anexión	NOUN	_	Gender=Fem|Number=Sing	17	nsubj	_	_
 10	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	17	cop	_	_
 11	«	«	PUNCT	_	PunctType=Quot	17	punct	_	SpaceAfter=No
-12	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	13	punct	_	SpaceAfter=No
+12	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	17	punct	_	SpaceAfter=No
 13	...	...	PUNCT	_	PunctType=Elip	17	punct	_	SpaceAfter=No
-14	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	13	punct	_	_
+14	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	17	punct	_	_
 15	no	no	ADV	_	Polarity=Neg	16	advmod	_	_
 16	solo	sólo	ADV	_	_	17	advmod	_	_
 17	indefendible	indefendible	ADJ	_	Number=Sing	6	ccomp	_	_
@@ -119613,7 +119613,7 @@
 19	a	a	ADP	_	_	20	case	_	_
 20	Tonka	Tonka	PROPN	_	_	14	obl:arg	_	_
 21	Tomicic	Tomicic	PROPN	_	_	20	flat	_	SpaceAfter=No
-22	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
+22	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
 23	luego	luego	ADV	_	_	14	advmod	_	_
 24	de	de	ADP	_	_	27	case	_	_
 25	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	27	det	_	_
@@ -119920,7 +119920,7 @@
 8	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
 9	sin	sin	ADP	_	_	10	case	_	_
 10	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	15	obl	_	SpaceAfter=No
-11	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
+11	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
 13	orador	orador	NOUN	_	Gender=Masc|Number=Sing	15	nsubj	_	_
 14	puede	poder	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux	_	_
@@ -121450,7 +121450,7 @@
 # text = Sin embargo, cuando posteriormente un investigador encontró los ejemplares de los Diarios Oficiales del Ministerio de Defensa del 3 y 4 de marzo de 1939 en el Archivo del Ministerio de Asuntos Exteriores de España se demostró que las afirmaciones de Casado eran completamente falsas.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	41	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	cuando	cuando	SCONJ	_	_	8	mark	_	_
 5	posteriormente	posteriormente	ADV	_	_	8	advmod	_	_
 6	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
@@ -121753,7 +121753,7 @@
 # text = Sin embargo, ambos fueron derrotados en las internas del 9 de julio de 1988 por la dupla Menem – Duhalde, rodeada de figuras ortodoxas como el bonaerense Herminio Iglesias, marcando el ocaso del peronismo renovador.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	ambos	ambos	PRON	_	Gender=Masc|Number=Plur|NumType=Card|PronType=Tot	6	nsubj:pass	_	_
 5	fueron	ser	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	6	aux:pass	_	_
 6	derrotados	derrotar	VERB	_	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	0	root	_	_
@@ -125545,7 +125545,7 @@
 # sent_id = es-train-009-s135
 # text = Tirúa, dentro de la antigua organización social y territorial del pueblo mapuche, era la designación de un lof o clan de varias familias emparentadas, circunscrito al aillarehue de Licanievu y el butalmapu (confederación guerrera) de Lafquenmapu (tierra de la costa).
 1	Tirúa	Tirúa	PROPN	_	_	18	nsubj	_	SpaceAfter=No
-2	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
+2	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
 3	dentro	dentro	ADV	_	_	18	advmod	_	_
 4	de	de	ADP	_	_	7	case	_	_
 5	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
@@ -128983,7 +128983,7 @@
 # text = Sin embargo, ambas versiones fueron canceladas.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	ambas	ambos	DET	_	Gender=Fem|Number=Plur|NumType=Card|PronType=Tot	5	det	_	_
 5	versiones	versión	NOUN	_	Gender=Fem|Number=Plur	7	nsubj:pass	_	_
 6	fueron	ser	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	aux:pass	_	_
@@ -131163,7 +131163,7 @@
 # text = Sin embargo, el jeep de Jerry choca contra un muro haciendo que un saco de harina caiga.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	jeep	jeep	NOUN	_	Gender=Masc|Number=Sing	8	nsubj	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -132214,7 +132214,7 @@
 12	1	1	NUM	_	NumForm=Digit|NumType=Card	9	obl	_	_
 13	de	de	ADP	_	_	14	case	_	_
 14	abril	abril	NOUN	_	_	12	nmod	_	SpaceAfter=No
-15	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
+15	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 16	después	después	ADV	_	_	4	advcl	_	_
 17	de	de	ADP	_	_	23	case	_	_
 18	que	que	SCONJ	_	_	23	mark	_	_
@@ -134585,7 +134585,7 @@
 # text = Sin embargo, algunas corrientes del PRD como Nueva Izquierda y Alternativa Democrática Nacional estaban indecisos con su candidatura que consideraban una imposición de Andrés Manuel López Obrador y continuaron impulsando una amplia alianza con el Partido Acción Nacional.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	17	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	algunas	alguno	DET	_	Gender=Fem|Number=Plur|PronType=Ind	5	det	_	_
 5	corrientes	corriente	NOUN	_	Gender=Fem|Number=Plur	17	nsubj	_	_
 6-7	del	_	_	_	_	_	_	_	_
@@ -134735,7 +134735,7 @@
 # sent_id = es-train-009-s454
 # text = Chagas, luego de avanzar y tomar la capilla de San Alonso, se dirigió el 30 de enero hacia el pueblo misionero de San Carlos;
 1	Chagas	Chagas	PROPN	_	_	15	nsubj	_	SpaceAfter=No
-2	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
+2	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
 3	luego	luego	ADV	_	_	15	advcl	_	_
 4	de	de	ADP	_	_	5	case	_	_
 5	avanzar	avanzar	VERB	_	VerbForm=Inf	3	obl	_	_
@@ -141457,7 +141457,7 @@
 # text = Sin embargo, la memoria que perdurará será la misma que ocurrió en abril, cuando hubo cuatro partidos en 18 días y que generaron más espectáculo fuera de las canchas que dentro de ellas.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	ADV	_	_	10	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	memoria	memoria	NOUN	_	Gender=Fem|Number=Sing	10	nsubj	_	_
 6	que	que	PRON	_	PronType=Rel	7	nsubj	_	_
@@ -141941,7 +141941,7 @@
 17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
 18	río	río	NOUN	_	Gender=Masc|Number=Sing	14	nmod	_	_
 19	Beisug	Beisug	PROPN	_	_	18	appos	_	SpaceAfter=No
-20	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
+20	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
 21	frente	frente	NOUN	_	_	2	obl	_	_
 22	a	a	ADP	_	_	23	case	_	_
 23	Zozova	Zozova	PROPN	_	_	21	nmod	_	_
@@ -148061,11 +148061,11 @@
 22	segundo	segundo	ADJ	_	Gender=Masc|Number=Sing|NumType=Ord	18	xcomp	_	_
 23	más	más	ADV	_	Degree=Cmp	24	advmod	_	_
 24	visitado	visitar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	22	acl	_	_
-25	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	28	punct	_	SpaceAfter=No
+25	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	26	punct	_	SpaceAfter=No
 26	detrás	detrás	ADV	_	_	24	advmod	_	_
 27	de	de	ADP	_	_	28	case	_	_
 28	Montserrat	Montserrat	PROPN	_	_	26	obl	_	SpaceAfter=No
-29	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	28	punct	_	_
+29	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	26	punct	_	_
 30	durante	durante	ADP	_	_	32	case	_	_
 31	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	32	det	_	_
 32	época	época	NOUN	_	Gender=Fem|Number=Sing	24	obl	_	_
@@ -148996,7 +148996,7 @@
 4	ubicación	ubicación	NOUN	_	Gender=Fem|Number=Sing	6	nsubj	_	_
 5	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
 6	buena	buen	ADJ	_	Gender=Fem|Number=Sing	1	parataxis	_	SpaceAfter=No
-7	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
+7	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
 8	delante	delante	ADV	_	_	6	nmod	_	_
 9	de	de	ADP	_	_	11	case	_	_
 10	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
@@ -151589,7 +151589,7 @@
 12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
 13	mar	mar	NOUN	_	Number=Sing	5	nmod	_	_
 14	Caribe	Caribe	PROPN	_	_	13	appos	_	_
-15	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	19	punct	_	SpaceAfter=No
+15	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	16	punct	_	SpaceAfter=No
 16	frente	frente	NOUN	_	_	5	nmod	_	_
 17	a	a	ADP	_	_	19	case	_	_
 18	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
@@ -151597,7 +151597,7 @@
 20	oriental	oriental	ADJ	_	Number=Sing	19	amod	_	_
 21	de	de	ADP	_	_	22	case	_	_
 22	Nicaragua	Nicaragua	PROPN	_	_	19	nmod	_	SpaceAfter=No
-23	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	19	punct	_	SpaceAfter=No
+23	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	16	punct	_	SpaceAfter=No
 24	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
 # sent_id = es-train-011-s8
@@ -153454,7 +153454,7 @@
 # text = Sin embargo, en algunas operaciones de soldadura no es raro tener espacios comunes en torno a 0,6 mm.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	en	en	ADP	_	_	6	case	_	_
 5	algunas	alguno	DET	_	Gender=Fem|Number=Plur|PronType=Ind	6	det	_	_
 6	operaciones	operación	NOUN	_	Gender=Fem|Number=Plur	11	nmod	_	_
@@ -155000,7 +155000,7 @@
 11	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
 12	indulto	indulto	NOUN	_	Gender=Masc|Number=Sing	9	nmod	_	_
 13	presidencial	presidencial	ADJ	_	Number=Sing	12	amod	_	SpaceAfter=No
-14	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
+14	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
 15	antes	antes	ADV	_	_	6	advcl	_	_
 16	de	de	ADP	_	_	20	case	_	_
 17	que	que	SCONJ	_	_	20	mark	_	_
@@ -161128,7 +161128,7 @@
 14	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
 15	primer	primero	ADJ	_	Gender=Masc|Number=Sing|NumType=Ord	16	amod	_	_
 16	piso	piso	NOUN	_	Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
-17	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
+17	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
 18	encima	encima	ADV	_	_	10	nmod	_	_
 19	de	de	ADP	_	_	21	case	_	_
 20	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	21	det	_	_
@@ -163418,7 +163418,7 @@
 # text = Sin embargo, después de cerrar en 2008 el traslado no se realizó como estaba previsto y se ha anunciado que el traslado previsto a Londres no será completado hasta el año 2012 o posterior.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	después	después	ADV	_	_	13	advcl	_	_
 5	de	de	ADP	_	_	6	case	_	_
 6	cerrar	cerrar	VERB	_	VerbForm=Inf	4	obl	_	_
@@ -170726,7 +170726,7 @@
 2	urbanización	urbanización	NOUN	_	Gender=Fem|Number=Sing	4	nsubj:pass	_	_
 3	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	aux:pass	_	_
 4	promovida	promover	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No
-5	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
+5	,	,	PUNCT	_	PunctType=Comm	6	punct	_	_
 6	aparte	aparte	ADV	_	_	4	advmod	_	_
 7	de	de	ADP	_	_	8	case	_	_
 8	propietarios	propietario	NOUN	_	Gender=Masc|Number=Plur	6	obl	_	_
@@ -178036,7 +178036,7 @@
 # text = Sin embargo, como el origen de los poemas en la poesía oral tradicional ha sido universalmente admitido, la cuestión homérica ha retrocedido en importancia o, en menor medida, ha sido drásticamente reformulada.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	24	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	como	como	SCONJ	_	_	18	mark	_	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	origen	origen	NOUN	_	Gender=Masc|Number=Sing	18	nsubj:pass	_	_
@@ -179463,7 +179463,7 @@
 9	Venta	Venta	PROPN	_	Gender=Fem|Number=Sing	7	obl	_	_
 10	de	de	ADP	_	_	11	case	_	_
 11	Fresnedo	Fresnedo	PROPN	_	_	9	nmod	_	SpaceAfter=No
-12	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
+12	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
 13	dentro	dentro	ADV	_	_	7	advmod	_	_
 14-15	del	_	_	_	_	_	_	_	_
 14	de	de	ADP	_	_	16	case	_	_
@@ -179723,7 +179723,7 @@
 13	como	como	SCONJ	_	_	14	case	_	_
 14	goleador	goleador	NOUN	_	Gender=Masc|Number=Sing	12	nmod	_	_
 15	internacional	internacional	ADJ	_	Number=Sing	14	amod	_	_
-16	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	20	punct	_	SpaceAfter=No
+16	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	17	punct	_	SpaceAfter=No
 17	frente	frente	NOUN	_	_	7	obl	_	_
 18	a	a	ADP	_	_	20	case	_	_
 19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
@@ -179732,7 +179732,7 @@
 22	diciembre	diciembre	NOUN	_	_	20	nmod	_	_
 23	de	de	ADP	_	_	24	case	_	_
 24	1986	1986	NUM	_	NumForm=Digit|NumType=Card	22	nmod	_	SpaceAfter=No
-25	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	20	punct	_	SpaceAfter=No
+25	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	17	punct	_	SpaceAfter=No
 26	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
 
 # sent_id = es-train-012-s427
@@ -181494,7 +181494,7 @@
 # text = Sin embargo, el principal ocupante del edificio, UnionBank, también tiene algunas oficinas ejecutivas en el SSS Building de Makati City.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 5	principal	principal	ADJ	_	Gender=Masc|Number=Sing	6	amod	_	_
 6	ocupante	ocupante	NOUN	_	Number=Sing	14	nsubj	_	_
@@ -183282,7 +183282,7 @@
 # text = Sin embargo, desechar un sistema informático y reemplazarlo con hardware y software moderno conduce a riesgos de negocio significativos.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	16	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	desechar	desechar	VERB	_	VerbForm=Inf	16	csubj	_	_
 5	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	sistema	sistema	NOUN	_	Gender=Masc|Number=Sing	4	obj	_	_
@@ -191263,9 +191263,9 @@
 
 # sent_id = es-train-013-s307
 # text = [...] Esto no es un premio francés: ha sido otorgado por un jurado internacional dominado por estadounidenses".
-1	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	2	punct	_	SpaceAfter=No
+1	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	8	punct	_	SpaceAfter=No
 2	...	...	PUNCT	_	PunctType=Elip	8	punct	_	SpaceAfter=No
-3	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	2	punct	_	_
+3	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	8	punct	_	_
 4	Esto	este	PRON	_	Number=Sing|PronType=Dem	8	nsubj	_	_
 5	no	no	ADV	_	Polarity=Neg	8	advmod	_	_
 6	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
@@ -192807,7 +192807,7 @@
 9	a	a	ADP	_	_	11	case	_	_
 10	457	457	NUM	_	NumForm=Digit|NumType=Card	11	nummod	_	_
 11	nm	nm	NOUN	_	_	7	obl	_	SpaceAfter=No
-12	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
+12	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
 13	bien	bien	ADV	_	_	17	advmod	_	_
 14	dentro	dentro	ADV	_	_	7	advmod	_	_
 15-16	del	_	_	_	_	_	_	_	_
@@ -193473,7 +193473,7 @@
 16	batalla	batalla	NOUN	_	Gender=Fem|Number=Sing	9	nmod	_	_
 17	de	de	ADP	_	_	18	case	_	_
 18	Fatk	Fatk	PROPN	_	_	16	nmod	_	SpaceAfter=No
-19	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
+19	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 20	cerca	cerca	ADV	_	_	16	nmod	_	_
 21	de	de	ADP	_	_	23	case	_	_
 22	La	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
@@ -199898,7 +199898,7 @@
 4	1983	1983	NUM	_	NumForm=Digit|NumType=Card	3	nummod	_	SpaceAfter=No
 5	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
 6	Rangers	Rangers	PROPN	_	_	15	nsubj	_	SpaceAfter=No
-7	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
+7	,	,	PUNCT	_	PunctType=Comm	6	punct	_	_
 8	después	después	ADV	_	_	15	advmod	_	_
 9	de	de	ADP	_	_	11	case	_	_
 10	muchos	mucho	DET	_	Gender=Masc|Number=Plur|NumType=Card|PronType=Ind	11	det	_	_
@@ -201304,7 +201304,7 @@
 # text = Sin embargo, es raro que se construyan inductores dentro de los circuitos integrados;
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
 5	raro	raro	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
 6	que	que	SCONJ	_	_	8	mark	_	_
@@ -206675,7 +206675,7 @@
 20	de	de	ADP	_	_	21	case	_	_
 21	Allied	Allied	PROPN	_	_	19	nmod	_	_
 22	Domeq	Domeq	PROPN	_	_	21	flat	_	SpaceAfter=No
-23	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
+23	,	,	PUNCT	_	PunctType=Comm	24	punct	_	_
 24	antes	antes	ADV	_	_	16	advcl	_	_
 25	de	de	ADP	_	_	27	case	_	_
 26	ser	ser	AUX	_	VerbForm=Inf	27	aux:pass	_	_
@@ -208505,7 +208505,7 @@
 # text = Sin embargo, Garang muere el 31 de julio de 2005, con 13 otras personas, en un accidente de helicóptero volviendo de un encuentro en Kampala con el Presidente ugandés Yoweri Museveni.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	Garang	Garang	PROPN	_	_	5	nsubj	_	_
 5	muere	morir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
@@ -209456,7 +209456,7 @@
 43	en	en	ADP	_	_	45	case	_	_
 44	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	45	det	_	_
 45	campos	campo	NOUN	_	Gender=Masc|Number=Plur	42	obl	_	SpaceAfter=No
-46	,	,	PUNCT	_	PunctType=Comm	50	punct	_	_
+46	,	,	PUNCT	_	PunctType=Comm	47	punct	_	_
 47	después	después	ADV	_	_	42	advmod	_	_
 48	de	de	ADP	_	_	50	case	_	_
 49	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	50	det	_	_
@@ -213453,7 +213453,7 @@
 17	footy	footy	X	_	Gender=Masc|Number=Sing	16	appos	_	_
 18	-	-	PUNCT	_	PunctType=Dash	19	punct	_	_
 19	boots.com	boots.com	SYM	_	_	17	dep	_	SpaceAfter=No
-20	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
+20	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
 21	luego	luego	ADV	_	_	10	advmod	_	_
 22	de	de	ADP	_	_	25	case	_	_
 23	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
@@ -217698,7 +217698,7 @@
 # text = Sin embargo, Marge está más interesada en Artie Ziff, un buen estudiante, que había conseguido triunfar en los negocios.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	Marge	Marge	PROPN	_	_	7	nsubj	_	_
 5	está	estar	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
 6	más	más	ADV	_	Degree=Cmp	7	advmod	_	_
@@ -218960,7 +218960,7 @@
 2	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	3	det	_	_
 3	años	año	NOUN	_	Gender=Masc|Number=Plur	12	obl	_	_
 4	sesenta	sesenta	NUM	_	Gender=Masc|Number=Sing|NumForm=Word|NumType=Card	3	appos	_	SpaceAfter=No
-5	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
+5	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
 6	aparte	aparte	ADV	_	_	12	advmod	_	_
 7	de	de	ADP	_	_	10	case	_	_
 8	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	10	det	_	_
@@ -223838,7 +223838,7 @@
 6	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 7	sin	sin	ADP	_	_	8	case	_	_
 8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-9	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
+9	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
 10	diferían	diferir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	SpaceAfter=No
 11	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
 12	prefiriendo	preferir	VERB	_	VerbForm=Ger	10	advcl	_	_
@@ -223878,7 +223878,7 @@
 6	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 7	sin	sin	ADP	_	_	8	case	_	_
 8	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-9	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
+9	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
 10	está	estar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 11	a	a	ADP	_	_	14	case	_	_
 12	sólo	sólo	ADV	_	_	13	advmod	_	_
@@ -229982,7 +229982,7 @@
 7	vivió	vivir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	acl:relcl	_	_
 8	seis	seis	NUM	_	Number=Plur|NumForm=Word|NumType=Card	9	nummod	_	_
 9	años	año	NOUN	_	Gender=Masc|Number=Plur	7	obl	_	SpaceAfter=No
-10	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
+10	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
 11	antes	antes	ADV	_	_	7	advmod	_	_
 12	de	de	ADP	_	_	13	case	_	_
 13	regresar	regresar	NOUN	_	VerbForm=Inf	11	obl	_	_
@@ -233956,7 +233956,7 @@
 3	Birken	Birken	PROPN	_	_	1	flat	_	_
 4	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	5	punct	_	SpaceAfter=No
 5	Wildstein	Wildstein	PROPN	_	_	1	appos	_	SpaceAfter=No
-6	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
+6	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
 7	cerca	cerca	ADV	_	_	5	nmod	_	_
 8	de	de	ADP	_	_	9	case	_	_
 9	Eger	Eger	PROPN	_	_	7	obl	_	SpaceAfter=No
@@ -237194,7 +237194,7 @@
 52	República	República	PROPN	_	_	51	appos	_	_
 53	de	de	ADP	_	_	54	case	_	_
 54	Honduras	Honduras	PROPN	_	_	52	nmod	_	SpaceAfter=No
-55	,	,	PUNCT	_	PunctType=Comm	59	punct	_	_
+55	,	,	PUNCT	_	PunctType=Comm	56	punct	_	_
 56	cerca	cerca	ADV	_	_	47	advmod	_	_
 57	de	de	ADP	_	_	59	case	_	_
 58	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	59	det	_	_
@@ -237857,7 +237857,7 @@
 # text = Sin embargo, comentó que se siente "muy mal" por la familia de Dan, "Susie y sus hijos".
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	comentó	comentar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 5	que	que	SCONJ	_	_	7	mark	_	_
 6	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
@@ -240601,7 +240601,7 @@
 # text = Sin embargo, sigue habiendo polémica sobre la muy poco ortodoxa retractación de la revista.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	sigue	seguir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 5	habiendo	haber	VERB	_	VerbForm=Ger	4	xcomp	_	_
 6	polémica	polémica	NOUN	_	Gender=Fem|Number=Sing	5	obj	_	_
@@ -250657,7 +250657,7 @@
 10	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 11	sin	sin	ADP	_	_	12	case	_	_
 12	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	15	obl	_	SpaceAfter=No
-13	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
+13	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
 14	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	15	expl:pv	_	_
 15	mantuvo	mantener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	6	conj	_	_
 16	activo	activo	ADJ	_	Gender=Masc|Number=Sing	15	xcomp	_	_
@@ -257303,7 +257303,7 @@
 # text = Sin embargo, desde el 2004, Goldwave ha evolucionado en una nueva era, cambiando de versión 4 a 5, actualizando su aspecto visual e introduciendo más efectos enriquecidos y características, con el contraefecto de dejar compatibilidad de antiguos sistemas operativos obsoleta y dejar inutilizable el uso del programa en estos.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	desde	desde	ADP	_	_	6	case	_	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	2004	2004	NUM	_	NumForm=Digit|NumType=Card	10	obl	_	SpaceAfter=No
@@ -259701,7 +259701,7 @@
 # text = Sin embargo, tal y como expresa el propio Rafael Gavilán, son muchos los que opinan que comienza a percibirse un cierto optimismo entre los profesionales del sector, remontando poco a poco la situación y esperando mejorar para el año que viene.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	14	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	tal	tal	ADV	_	ExtPos=SCONJ	7	mark	_	_
 5	y	y	CCONJ	_	_	4	fixed	_	_
 6	como	como	SCONJ	_	_	4	fixed	_	_
@@ -266797,7 +266797,7 @@
 17	marcha	marcha	NOUN	_	Gender=Fem|Number=Sing	12	obl	_	_
 18	a	a	ADP	_	_	19	case	_	_
 19	Göss	Göss	PROPN	_	_	17	nmod	_	SpaceAfter=No
-20	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
+20	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
 21	cerca	cerca	ADV	_	_	19	nmod	_	_
 22	de	de	ADP	_	_	23	case	_	_
 23	Leoben	Leoben	PROPN	_	_	21	obl	_	SpaceAfter=No
@@ -268785,7 +268785,7 @@
 18	Barrera	Barrera	PROPN	_	_	14	nmod	_	_
 19	de	de	ADP	_	_	20	case	_	_
 20	Coral	Coral	PROPN	_	_	18	nmod	_	_
-21	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	25	punct	_	SpaceAfter=No
+21	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	22	punct	_	SpaceAfter=No
 22	cerca	cerca	ADV	_	_	11	advmod	_	_
 23-24	del	_	_	_	_	_	_	_	_
 23	de	de	ADP	_	_	25	case	_	_
@@ -268794,7 +268794,7 @@
 26	actual	actual	ADJ	_	Number=Sing	25	amod	_	_
 27	de	de	ADP	_	_	28	case	_	_
 28	Cooktown	Cooktown	PROPN	_	_	25	nmod	_	SpaceAfter=No
-29	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	25	punct	_	SpaceAfter=No
+29	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	22	punct	_	SpaceAfter=No
 30	,	,	PUNCT	_	PunctType=Comm	32	punct	_	_
 31	y	y	CCONJ	_	_	32	cc	_	_
 32	tuvo	tener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	11	conj	_	_
@@ -272183,7 +272183,7 @@
 5	dice	decir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 6	muchas	mucho	DET	_	Gender=Fem|Number=Plur|NumType=Card|PronType=Ind	7	det	_	_
 7	palabras	palabra	NOUN	_	Gender=Fem|Number=Plur	5	obj	_	SpaceAfter=No
-8	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
+8	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
 9	aparte	aparte	ADV	_	_	5	advcl	_	_
 10	de	de	ADP	_	_	12	case	_	_
 11	'	'	PUNCT	_	PunctType=Quot	12	punct	_	SpaceAfter=No
@@ -273374,7 +273374,7 @@
 # text = Sin embargo, esto limitaba el área de cobertura principalmente al hemisferio trasero, y la incapacidad para coordinar de manera efectiva las maniobras del piloto con el apuntamiento del artillero, lo que reducía la precisión y eficacia del armamento además de añadir el peso del segundo hombre.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	esto	este	PRON	_	Number=Sing|PronType=Dem	5	nsubj	_	_
 5	limitaba	limitar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
@@ -274100,7 +274100,7 @@
 16	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	_	_
 17	21	21	NUM	_	NumForm=Digit|NumType=Card	18	nummod	_	_
 18	nudos	nudo	NOUN	_	Gender=Masc|Number=Plur|VerbForm=Part	15	obj	_	SpaceAfter=No
-19	,	,	PUNCT	_	PunctType=Comm	24	punct	_	_
+19	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 20	frente	frente	ADV	_	_	18	nmod	_	_
 21	a	a	ADP	_	_	24	case	_	_
 22	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	24	det	_	_
@@ -274568,7 +274568,7 @@
 12	cambiar	cambiar	VERB	_	VerbForm=Inf	6	advcl	_	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
 14	escenario	escenario	NOUN	_	Gender=Masc|Number=Sing	12	obj	_	SpaceAfter=No
-15	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
+15	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 16	fuera	fuera	ADV	_	_	12	advmod	_	_
 17	de	de	ADP	_	_	19	case	_	_
 18	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
@@ -274866,7 +274866,7 @@
 # text = Sin embargo, se los elogió bastante por su narración de cuentos.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	6	expl:pv	_	_
 5	los	él	PRON	_	Case=Acc|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs	6	obj	_	_
 6	elogió	elogiar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -275906,7 +275906,7 @@
 # text = Sin embargo, ciertos materiales tienen un índice de refracción excepcionalmente alto: en particular, la densidad óptica del condensado de Bose - Einstein puede ser muy alta.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	ciertos	cierto	DET	_	Gender=Masc|Number=Plur|PronType=Ind	5	det	_	_
 5	materiales	material	NOUN	_	Gender=Masc|Number=Plur	6	nsubj	_	_
 6	tienen	tener	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -279210,7 +279210,7 @@
 # text = Sin embargo, embarcaciones más recientes, optimizadas para la navegación, tenían ratios más bajos, a menudo de 1 a 7 o incluso de 1 a 5.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	embarcaciones	embarcación	NOUN	_	Gender=Fem|Number=Plur	13	nsubj	_	_
 5	más	más	ADV	_	Degree=Cmp	6	advmod	_	_
 6	recientes	reciente	ADJ	_	Number=Plur	4	amod	_	SpaceAfter=No
@@ -281613,7 +281613,7 @@
 # text = Sin embargo, una complicada jugada del arquero piducano Ezequiel Cacace terminó en un penal para Everton, que nuevamente fue transformado en gol por el cafetero Perea, y en la expulsión del portero.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 5	complicada	complicado	ADJ	_	Gender=Fem|Number=Sing|VerbForm=Part	6	amod	_	_
 6	jugada	jugada	NOUN	_	Gender=Fem|Number=Sing	13	nsubj	_	_
@@ -284609,7 +284609,7 @@
 # text = Sin embargo, utilizando en Greene sólo sirve para crear un ser monstruoso, el cazador supremo, que mata Alex.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	utilizando	utilizar	VERB	_	VerbForm=Ger	8	advcl	_	_
 5	en	en	ADP	_	_	6	case	_	_
 6	Greene	Greene	PROPN	_	_	4	obl	_	_
@@ -287097,7 +287097,7 @@
 # text = Sin embargo, la implantación del cristianismo se vio amenazada por las invasiones bárbaras y, en lo religioso, por la expansión de las doctrinas priscilianistas y maniqueístas, contra las cuales lucharon más tarde Hidacio o Santo Toribio.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	implantación	implantación	NOUN	_	Gender=Fem|Number=Sing	10	nsubj	_	_
 6-7	del	_	_	_	_	_	_	_	_
@@ -288933,7 +288933,7 @@
 # text = Sin embargo, muchos investigadores consideran que este censo no representa el verdadero tamaño de la población de tinkers.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	muchos	mucho	DET	_	Gender=Masc|Number=Plur|NumType=Card|PronType=Ind	5	det	_	_
 5	investigadores	investigador	NOUN	_	Gender=Masc|Number=Plur	6	nsubj	_	_
 6	consideran	considerar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -290755,7 +290755,7 @@
 # text = Sin embargo, emitieron una declaración el 6 de noviembre, una vez que el embargo y el aumento del precio ya habían comenzado;
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	emitieron	emitir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 5	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 6	declaración	declaración	NOUN	_	Gender=Fem|Number=Sing	4	obj	_	_
@@ -292848,7 +292848,7 @@
 12	a	a	ADP	_	_	14	case	_	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
 14	banquillo	banquillo	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	SpaceAfter=No
-15	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
+15	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 16	antes	antes	ADV	_	_	1	advcl	_	_
 17	de	de	ADP	_	_	18	case	_	_
 18-19	retirarse	_	_	_	_	_	_	_	_
@@ -294397,7 +294397,7 @@
 # text = Sin embargo, al comenzar esta huelga la grabación se movió a marzo de 2008 en Burnaby, British Columbia.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4-5	al	_	_	_	_	_	_	_	_
 4	a	a	ADP	_	_	6	mark	_	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
@@ -296451,7 +296451,7 @@
 3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	sin	sin	ADP	_	_	5	case	_	_
 5	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-6	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
+6	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
 7	consideran	considerar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 8	que	que	SCONJ	_	_	12	mark	_	_
 9	esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	10	det	_	_
@@ -301491,7 +301491,7 @@
 # text = Sin embargo, aunque utilizó mazurcas tradicionales como modelo, fue capaz de transformar sus mazurcas en un género nuevo por completo, que llegó a ser conocido como un «género de Chopin».
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	aunque	aunque	SCONJ	_	_	5	mark	_	_
 5	utilizó	utilizar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	12	advcl	_	_
 6	mazurcas	mazurco	NOUN	_	Gender=Masc|Number=Plur	5	obj	_	_
@@ -305876,7 +305876,7 @@
 1	El	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
 2	año	año	NOUN	_	Gender=Masc|Number=Sing	12	nsubj	_	_
 3	2005	2005	NUM	_	NumForm=Digit|NumType=Card	2	nummod	_	SpaceAfter=No
-4	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
+4	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
 5	luego	luego	ADV	_	_	2	nmod	_	_
 6	de	de	ADP	_	_	8	case	_	_
 7	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
@@ -306359,7 +306359,7 @@
 5	noviembre	noviembre	NOUN	_	_	3	nmod	_	_
 6	de	de	ADP	_	_	7	case	_	_
 7	2011	2011	NUM	_	NumForm=Digit|NumType=Card	5	nmod	_	SpaceAfter=No
-8	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
+8	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 9	poco	poco	PRON	_	NumType=Card|PronType=Ind	12	nmod	_	_
 10	antes	antes	ADV	_	_	1	advcl	_	_
 11	de	de	ADP	_	_	12	case	_	_
@@ -309359,7 +309359,7 @@
 56	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	58	det	_	_
 57	Gran	Gran	PROPN	_	_	58	amod	_	_
 58	Muralla	Muralla	PROPN	_	_	53	nmod	_	SpaceAfter=No
-59	,	,	PUNCT	_	PunctType=Comm	62	punct	_	_
+59	,	,	PUNCT	_	PunctType=Comm	60	punct	_	_
 60	cerca	cerca	ADV	_	_	53	nmod	_	_
 61	de	de	ADP	_	_	62	case	_	_
 62	Qinhuangdao	Qinhuangdao	PROPN	_	_	60	obl	_	SpaceAfter=No
@@ -311139,7 +311139,7 @@
 # text = Sin embargo, a pesar de tratarse uno de los templos medievales más importantes del Principado de Asturias, no ha sido declarada como monumento histórico - artístico, aunque en la actualidad se está trabajando para ello.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	25	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	a	a	ADP	_	ExtPos=SCONJ	7	mark	_	_
 5	pesar	pesar	VERB	_	VerbForm=Inf	4	fixed	_	_
 6	de	de	ADP	_	_	4	fixed	_	_
@@ -313554,7 +313554,7 @@
 # text = Sin embargo, a pesar de su planitud es muy suave en comparación con otros Vocaloids anteriores.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	a	a	ADP	_	ExtPos=ADP	8	case	_	_
 5	pesar	pesar	VERB	_	VerbForm=Inf	4	fixed	_	_
 6	de	de	ADP	_	_	4	fixed	_	_
@@ -315507,7 +315507,7 @@
 3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	idolopeya	idolopeya	NOUN	_	Gender=Fem|Number=Sing	14	nsubj	_	SpaceAfter=No
-6	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
+6	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
 7	dentro	dentro	ADV	_	_	14	nmod	_	_
 8	de	de	ADP	_	_	10	case	_	_
 9	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	10	det	_	_
@@ -315815,7 +315815,7 @@
 # text = Sin embargo, el gran complejo de almacenes en régimen de servidumbre al Este d ela ciudad y el embotellado del complejo Noroeste fueron detenidos.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	27	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 5	gran	gran	ADJ	_	Number=Sing	6	amod	_	_
 6	complejo	complejo	NOUN	_	Gender=Masc|Number=Sing	27	nsubj:pass	_	_
@@ -315894,7 +315894,7 @@
 # text = Sin embargo, en las columnas y zapatas del otro extremo de la estructura encontramos la influencia del arquitecto francés Eugène Viollet - le - Duc.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	16	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	en	en	ADP	_	_	6	case	_	_
 5	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	_	_
 6	columnas	columna	NOUN	_	Gender=Fem|Number=Plur	16	obl	_	_
@@ -317483,7 +317483,7 @@
 # text = Sin embargo, con el tiempo se decidión restringir cada simbolo a una pronunciación única.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	con	con	ADP	_	_	6	case	_	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	tiempo	tiempo	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	_
@@ -324431,7 +324431,7 @@
 # text = Sin embargo, las cifras de pérdidas soviéticas en 1945 era de 1,18 a 1, lo cual nos sugiere que la balanza se estaba equilibrando mucho después de un 7 a 1 en 1941.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	_	_
 5	cifras	cifra	NOUN	_	Gender=Fem|Number=Plur	11	nsubj	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -330346,7 +330346,7 @@
 # text = Sin embago, la comisión de investigación afirmó que no se podía atribuir negligencia alguna y que no debían tomarse medidas contra nadie.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embago	embago	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	comisión	comisión	NOUN	_	Gender=Fem|Number=Sing	8	nsubj	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -332313,7 +332313,7 @@
 11	segunda	segundo	ADJ	_	Gender=Fem|Number=Sing|NumType=Ord	0	root	_	_
 12	en	en	ADP	_	_	13	case	_	_
 13	tamaño	tamaño	NOUN	_	Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
-14	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
+14	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 15	después	después	ADV	_	_	11	nmod	_	_
 16	de	de	ADP	_	_	17	case	_	_
 17	Sant'Antioco	Sant'antioco	PROPN	_	_	15	obl	_	SpaceAfter=No
@@ -333100,7 +333100,7 @@
 4	Pedro	Pedro	PROPN	_	_	1	obl	_	_
 5	de	de	ADP	_	_	6	case	_	_
 6	Macorís	Macorís	PROPN	_	_	4	nmod	_	SpaceAfter=No
-7	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
+7	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
 8	dentro	dentro	ADV	_	_	1	advmod	_	_
 9	de	de	ADP	_	_	11	case	_	_
 10	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
@@ -335166,7 +335166,7 @@
 # sent_id = es-train-022-s468
 # text = Brudzew, cerca de Kalisz, 1445 – 1497, Vilna) fue un astrónomo polaco, matemático y profesor de la Universidad Jagellónica en Cracovia, dónde residió durante veinte años.
 1	Brudzew	Brudzew	PROPN	_	_	15	nsubj	_	SpaceAfter=No
-2	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
+2	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
 3	cerca	cerca	ADV	_	_	1	nmod	_	_
 4	de	de	ADP	_	_	5	case	_	_
 5	Kalisz	Kalisz	PROPN	_	_	3	obl	_	SpaceAfter=No
@@ -340306,7 +340306,7 @@
 10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
 11	Dauphiné	Dauphiné	PROPN	_	Gender=Masc|Number=Sing	8	obl	_	_
 12	Libéré	Libéré	PROPN	_	_	11	amod	_	SpaceAfter=No
-13	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
+13	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 14	por	por	ADP	_	_	17	case	_	_
 15	delante	delante	ADV	_	_	8	advmod	_	_
 16	de	de	ADP	_	_	17	case	_	_
@@ -355593,7 +355593,7 @@
 8	más	más	ADV	_	Degree=Cmp|ExtPos=ADV	10	advmod	_	_
 9	que	que	SCONJ	_	_	8	fixed	_	_
 10	enamorado	enamorado	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	3	xcomp	_	SpaceAfter=No
-11	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
+11	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 12	ya	ya	ADV	_	ExtPos=SCONJ	21	mark	_	_
 13	que	que	SCONJ	_	_	12	fixed	_	_
 14	desde	desde	ADP	_	_	15	case	_	_
@@ -360701,9 +360701,9 @@
 21	quiero	querer	VERB	_	Mood=Ind|VerbForm=Fin	5	conj	_	_
 22	para	para	ADP	_	_	23	case	_	_
 23	que	que	CCONJ	_	_	21	dep	_	_
-24	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	25	punct	_	SpaceAfter=No
+24	[	[	PUNCT	_	PunctSide=Ini|PunctType=Brck	23	punct	_	SpaceAfter=No
 25	...	...	PUNCT	_	PunctType=Elip	23	punct	_	SpaceAfter=No
-26	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	25	punct	_	_
+26	]	]	PUNCT	_	PunctSide=Fin|PunctType=Brck	23	punct	_	_
 27	El	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
 28	vídeo	vídeo	NOUN	_	Gender=Masc|Number=Sing	30	nsubj	_	_
 29	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	30	cop	_	_
@@ -362041,7 +362041,7 @@
 # text = Sin embargo, la llegada creciente de refugiados, la mayoría de ideología contrarrevolucionaria, hizo que poco a poco la política local quedase en manos de los ultraderechistas.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	16	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	llegada	llegada	NOUN	_	Gender=Fem|Number=Sing	16	nsubj	_	_
 6	creciente	creciente	ADJ	_	Number=Sing	5	amod	_	_
@@ -363660,7 +363660,7 @@
 63	internamiento	internamiento	NOUN	_	Gender=Masc|Number=Sing	61	nmod	_	_
 64	en	en	ADP	_	_	65	case	_	_
 65	Huyton	Huyton	PROPN	_	Number=Sing	61	nmod	_	SpaceAfter=No
-66	,	,	PUNCT	_	PunctType=Comm	69	punct	_	_
+66	,	,	PUNCT	_	PunctType=Comm	67	punct	_	_
 67	cerca	cerca	ADV	_	_	61	nmod	_	_
 68	de	de	ADP	_	_	69	case	_	_
 69	Liverpool	Liverpool	PROPN	_	Number=Sing	67	obl	_	SpaceAfter=No
@@ -366211,7 +366211,7 @@
 10	agosto	agosto	NOUN	_	_	8	nmod	_	_
 11	de	de	ADP	_	_	12	case	_	_
 12	1530	1530	NUM	_	NumForm=Digit|NumType=Card	10	nmod	_	SpaceAfter=No
-13	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
+13	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
 14	dentro	dentro	ADV	_	_	6	advmod	_	_
 15-16	del	_	_	_	_	_	_	_	_
 15	de	de	ADP	_	_	18	case	_	_
@@ -367805,7 +367805,7 @@
 19	Adán	Adán	PROPN	_	Gender=Masc|Number=Sing	17	appos	_	_
 20	Méndez	Méndez	PROPN	_	_	19	flat	_	SpaceAfter=No
 21	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	17	punct	_	SpaceAfter=No
-22	,	,	PUNCT	_	PunctType=Comm	28	punct	_	_
+22	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
 23	hasta	hasta	ADP	_	_	28	case	_	_
 24	poco	poco	ADV	_	_	28	advmod	_	_
 25	antes	antes	ADV	_	_	3	advmod	_	_
@@ -372052,7 +372052,7 @@
 26	Plaza	Plaza	PROPN	_	_	22	obl	_	_
 27	de	de	ADP	_	_	28	case	_	_
 28	Neptuno	Neptuno	PROPN	_	_	26	nmod	_	SpaceAfter=No
-29	,	,	PUNCT	_	PunctType=Comm	33	punct	_	_
+29	,	,	PUNCT	_	PunctType=Comm	30	punct	_	_
 30	frente	frente	NOUN	_	_	22	obl	_	_
 31-32	al	_	_	_	_	_	_	_	_
 31	a	a	ADP	_	_	33	case	_	_
@@ -372739,7 +372739,7 @@
 12	Astra	Astra	PROPN	_	_	11	appos	_	_
 13	e	e	CCONJ	_	_	14	cc	_	_
 14	Hispasat	Hispasat	PROPN	_	_	12	conj	_	SpaceAfter=No
-15	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
+15	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 16	dentro	dentro	ADV	_	_	3	advmod	_	_
 17	de	de	ADP	_	_	19	case	_	_
 18	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
@@ -378952,7 +378952,7 @@
 # text = Sin embargo, aunque la parte principal del trabajo está completada, todavía quedan muchas cosas por hacer, por lo que la apertura completa de la estación, prevista para la primavera de 2007, podría retrasarse.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	15	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	aunque	aunque	SCONJ	_	_	12	mark	_	_
 5	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 6	parte	parte	NOUN	_	Gender=Fem|Number=Sing	12	nsubj:pass	_	_
@@ -382728,7 +382728,7 @@
 # text = Sin embargo, no hay una referencia directa a la falta de voluntad política como la motivación de lo que ocurre.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	no	no	ADV	_	Polarity=Neg	5	advmod	_	_
 5	hay	haber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 6	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
@@ -382944,7 +382944,7 @@
 28	yugal	yugal	NOUN	_	_	21	conj	_	_
 29	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
 30	hueso	hueso	NOUN	_	Gender=Masc|Number=Sing	28	appos	_	SpaceAfter=No
-31	,	,	PUNCT	_	PunctType=Comm	37	punct	_	_
+31	,	,	PUNCT	_	PunctType=Comm	32	punct	_	_
 32	debajo	debajo	ADV	_	_	28	conj	_	_
 33	y	y	CCONJ	_	_	34	cc	_	_
 34	detrás	detrás	ADV	_	_	32	conj	_	_
@@ -389154,7 +389154,7 @@
 23	II	ii	NUM	_	NumForm=Roman|NumType=Card	22	nummod	_	_
 24	de	de	ADP	_	_	25	case	_	_
 25	Aragón	Aragón	PROPN	_	_	22	nmod	_	SpaceAfter=No
-26	,	,	PUNCT	_	PunctType=Comm	30	punct	_	_
+26	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
 27	luego	luego	ADV	_	_	7	advcl	_	_
 28	de	de	ADP	_	_	30	case	_	_
 29	que	que	SCONJ	_	_	30	mark	_	_
@@ -389602,7 +389602,7 @@
 16	Paulo	Paulo	PROPN	_	_	13	nmod	_	SpaceAfter=No
 17	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
 18	Brasil	Brasil	PROPN	_	_	16	appos	_	SpaceAfter=No
-19	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
+19	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 20	cerca	cerca	ADV	_	_	10	advmod	_	_
 21	de	de	ADP	_	_	23	case	_	_
 22	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
@@ -390104,7 +390104,7 @@
 # text = Sin embargo, tanto paseíto arriba y abajo es de agradecer, porque la chica está de muy buen ver y también es un motivo para ir.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	tanto	tanto	DET	_	Gender=Masc|Number=Sing|NumType=Card|PronType=Dem	5	det	_	_
 5	paseíto	paseíto	NOUN	_	Gender=Masc|Number=Sing	9	nsubj	_	_
 6	arriba	arriba	ADV	_	_	5	advmod	_	_
@@ -390210,7 +390210,7 @@
 # text = Sin embargo, Asmund los pasó por la espada o murieron quemados en vida dentro del salón de festejos.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	Asmund	Asmund	PROPN	_	_	6	nsubj	_	_
 5	los	él	PRON	_	Case=Acc|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs	6	obj	_	_
 6	pasó	pasar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -395375,7 +395375,7 @@
 33	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	35	det	_	_
 34	Primera	primero	ADJ	_	Gender=Fem|Number=Sing|NumType=Ord	35	amod	_	_
 35	División	división	NOUN	_	_	31	obl	_	SpaceAfter=No
-36	,	,	PUNCT	_	PunctType=Comm	39	punct	_	_
+36	,	,	PUNCT	_	PunctType=Comm	37	punct	_	_
 37	luego	luego	ADV	_	_	26	advcl	_	_
 38	de	de	ADP	_	_	39	case	_	_
 39	descender	descender	VERB	_	VerbForm=Inf	37	obl	_	_
@@ -396746,7 +396746,7 @@
 2	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
 3	sin	sin	ADP	_	_	4	case	_	_
 4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	1	obl	_	SpaceAfter=No
-5	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
+5	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
 6	que	que	SCONJ	_	_	9	mark	_	_
 7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
 8	trabajo	trabajo	NOUN	_	Gender=Masc|Number=Sing	9	nsubj	_	_
@@ -399999,7 +399999,7 @@
 12	Juan	Juan	PROPN	_	_	9	nmod	_	_
 13	en	en	ADP	_	_	14	case	_	_
 14	Argentina	Argentina	PROPN	_	_	9	nmod	_	SpaceAfter=No
-15	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
+15	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 16	dentro	dentro	ADV	_	_	9	nmod	_	_
 17-18	del	_	_	_	_	_	_	_	_
 17	de	de	ADP	_	_	19	case	_	_
@@ -405167,7 +405167,7 @@
 # text = Sin embargo, su estancia en el convento de Jaén sería breve, ya que a raíz de la desamortización y la ley de extinción de conventos tuvo que dejar el mismo el 8 de marzo de 1836.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	det	_	_
 5	estancia	estancia	NOUN	_	Gender=Fem|Number=Sing	12	nsubj	_	_
 6	en	en	ADP	_	_	8	case	_	_
@@ -407883,7 +407883,7 @@
 # text = Sin embargo, los emires de Catar no se hicieron esperar en la explotación de la riqueza recién descubierta, y los barrios pobres fueron arrasadas rápidamente para ser reemplazados por edificios más modernos.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	_
 5	emires	emire	NOUN	_	Gender=Masc|Number=Plur	10	nsubj	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -408859,7 +408859,7 @@
 # text = Sin embargo, desde el año 2000, el puerto de New Beford, Massachusetts, le ha superado en esa categoría.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	19	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	desde	desde	ADP	_	_	6	case	_	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	año	año	NOUN	_	Gender=Masc|Number=Sing	19	obl	_	_
@@ -410378,7 +410378,7 @@
 4	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 5	sin	sin	ADP	_	_	6	case	_	_
 6	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
-7	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
+7	,	,	PUNCT	_	PunctType=Comm	6	punct	_	_
 8	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	9	expl:pv	_	_
 9	desperdigaba	desperdigar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
 10	por	por	ADP	_	_	12	case	_	_
@@ -410592,7 +410592,7 @@
 15	sustituto	sustituto	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	_
 16	de	de	ADP	_	_	17	case	_	_
 17	Kenny	Kenny	PROPN	_	_	15	nmod	_	SpaceAfter=No
-18	,	,	PUNCT	_	PunctType=Comm	24	punct	_	_
+18	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
 19	después	después	ADV	_	_	8	advcl	_	_
 20	de	de	ADP	_	_	24	case	_	_
 21	que	que	SCONJ	_	_	24	mark	_	_
@@ -413742,7 +413742,7 @@
 # text = Sin embargo, el capitán Willis fue nombrado sheriff y enviado a Fermanagh al frente de un grupo de cien hombres.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	capitán	capitán	NOUN	_	Gender=Masc|Number=Sing	8	nsubj:pass	_	_
 6	Willis	Willis	PROPN	_	_	5	appos	_	_
@@ -415729,7 +415729,7 @@
 2	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
 3	sin	sin	ADP	_	_	4	case	_	_
 4	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
-5	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
+5	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
 6	expulsó	expulsar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 7	a	a	ADP	_	_	8	case	_	_
 8	Yaroslav	Yaroslav	PROPN	_	_	6	obj	_	_
@@ -417194,7 +417194,7 @@
 # text = Sin embargo, estas y otras obras suyas de música de cámara fueron muy demandadas, por su originalidad y nobleza.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	estas	este	DET	_	Gender=Fem|Number=Plur|PronType=Dem	7	det	_	_
 5	y	y	CCONJ	_	_	6	cc	_	_
 6	otras	otro	DET	_	Gender=Fem|Number=Plur|PronType=Ind	4	conj	_	_
@@ -417586,7 +417586,7 @@
 # text = Sin embargo, el proyecto fue desestimado por el ayuntamiento al considerarlo «utópico» por su alto coste.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	proyecto	proyecto	NOUN	_	Gender=Masc|Number=Sing	7	nsubj:pass	_	_
 6	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	aux:pass	_	_
@@ -420819,7 +420819,7 @@
 # text = Sin embargo, propició una temprana cristianización, que a arraigó fuertemente en las costas andaluzas y que fue marcando un nuevo desarrollo cultural en toda la Península Ibérica.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	propició	propiciar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 5	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
 6	temprana	temprano	ADJ	_	Gender=Fem|Number=Sing	7	amod	_	_
@@ -422614,7 +422614,7 @@
 # text = Sin embargo, la situación se vuelve dura cuando le informan que han transcurrido casi 5 años desde el accidente y su novia se ha casado con otro hombre.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
 5	situación	situación	NOUN	_	Gender=Fem|Number=Sing	7	nsubj	_	_
 6	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
@@ -425146,7 +425146,7 @@
 # text = Sin embargo, dicho tema fue el más vendido de todos los que participaron en aquella edición del Festival, sobre todo en Bélgica, Dinamarca y Suecia.
 1	Sin	sin	ADP	_	_	2	case	_	_
 2	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 4	dicho	dicho	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	5	amod	_	_
 5	tema	tema	NOUN	_	Gender=Masc|Number=Sing	9	nsubj	_	_
 6	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	cop	_	_
@@ -432246,7 +432246,7 @@
 31	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
 32	Banco	Banco	PROPN	_	_	29	obl	_	_
 33	Continental	Continental	PROPN	_	_	32	amod	_	SpaceAfter=No
-34	,	,	PUNCT	_	PunctType=Comm	38	punct	_	_
+34	,	,	PUNCT	_	PunctType=Comm	35	punct	_	_
 35	frente	frente	NOUN	_	_	32	nmod	_	_
 36-37	al	_	_	_	_	_	_	_	_
 36	a	a	ADP	_	_	38	case	_	_
