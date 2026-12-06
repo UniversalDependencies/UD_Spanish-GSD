@@ -108920,7 +108920,7 @@
 
 # sent_id = es-train-008-s73
 # text = Después de un detenido análisis pienso que el problema está en la imagen que tenemos del sindicalista: hombre rudo, más bien desaliñado, que se echa a la calle con una pancarta y pega "gritos".
-1	Después	después	ADP	_	_	6	advmod	_	_
+1	Después	después	ADV	_	_	6	advmod	_	_
 2	de	de	ADP	_	_	5	case	_	_
 3	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 4	detenido	detenido	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	5	amod	_	_
@@ -330594,7 +330594,7 @@
 22	de	de	ADP	_	_	24	case	_	_
 23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
 24	Partido	partido	NOUN	_	Gender=Masc|Number=Sing	21	nmod	_	_
-25	acerca	acerca	ADP	_	_	13	advmod	_	_
+25	acerca	acerca	ADV	_	_	13	advmod	_	_
 26	de	de	ADP	_	_	28	case	_	_
 27	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	28	det	_	_
 28	crímenes	crimen	NOUN	_	Gender=Masc|Number=Plur	25	obl	_	_
