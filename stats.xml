@@ -115,12 +115,12 @@
     <dep name="acl">2862</dep>
     <dep name="acl:relcl">5293</dep>
     <dep name="advcl">7118</dep>
-    <dep name="advmod">11401</dep>
+    <dep name="advmod">11360</dep>
     <dep name="amod">24068</dep>
     <dep name="appos">8763</dep>
     <dep name="aux">3233</dep>
     <dep name="aux:pass">1906</dep>
-    <dep name="case">67551</dep>
+    <dep name="case">67550</dep>
     <dep name="cc">13212</dep>
     <dep name="ccomp">1617</dep>
     <dep name="compound">392</dep>
@@ -147,7 +147,7 @@
     <dep name="nsubj:pass">1253</dep>
     <dep name="nummod">6239</dep>
     <dep name="obj">13981</dep>
-    <dep name="obl">24287</dep>
+    <dep name="obl">24329</dep>
     <dep name="obl:agent">1542</dep>
     <dep name="obl:arg">2059</dep>
     <dep name="orphan">7</dep>

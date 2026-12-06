@@ -1025,7 +1025,7 @@
 26	ofrece	ofrecer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	acl:relcl	_	_
 27	valores	valor	NOUN	_	Gender=Masc|Number=Plur	26	obj	_	_
 28	añadidos	añadido	ADJ	_	Gender=Masc|Number=Plur|VerbForm=Part	27	amod	_	_
-29	frente	frente	NOUN	_	_	26	advmod	_	_
+29	frente	frente	NOUN	_	_	26	obl	_	_
 30	a	a	ADP	_	_	31	case	_	_
 31	competidores	competidor	NOUN	_	Gender=Masc|Number=Plur	29	obl	_	_
 32	como	como	SCONJ	_	_	33	case	_	_
@@ -4799,7 +4799,7 @@
 7	de	de	ADP	_	_	8	case	_	_
 8	septiembre	septiembre	NOUN	_	_	6	nmod	_	SpaceAfter=No
 9	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
-10	frente	frente	NOUN	_	_	20	advmod	_	_
+10	frente	frente	NOUN	_	_	20	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
 13	Medias	Medias	PROPN	_	_	10	obl	_	_
@@ -18531,7 +18531,7 @@
 28	de	de	ADP	_	_	29	case	_	_
 29	Baltimore	Baltimore	PROPN	_	_	27	nmod	_	SpaceAfter=No
 30	,	,	PUNCT	_	PunctType=Comm	34	punct	_	_
-31	frente	frente	NOUN	_	_	17	advmod	_	_
+31	frente	frente	NOUN	_	_	17	obl	_	_
 32	a	a	ADP	_	_	34	case	_	_
 33	dos	dos	NUM	_	Number=Plur|NumForm=Word|NumType=Card	34	nummod	_	_
 34	bateadores	bateador	NOUN	_	Gender=Masc|Number=Plur	31	obl	_	_
@@ -34520,7 +34520,7 @@
 7	de	de	ADP	_	_	8	case	_	_
 8	$	$	SYM	_	Gender=Fem|Number=Sing	5	nmod	_	_
 9	40.000	40000	NUM	_	NumForm=Digit|NumType=Card	8	nummod	_	_
-10	frente	frente	NOUN	_	_	3	advmod	_	_
+10	frente	frente	NOUN	_	_	3	obl	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
 13	$	$	SYM	_	_	10	obl	_	_
