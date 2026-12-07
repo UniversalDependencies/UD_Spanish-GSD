@@ -200784,7 +200784,7 @@
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	etmoides	etmoid	NOUN	_	_	2	obl	_	_
 6	y	y	CCONJ	_	_	7	cc	_	_
-7	maxilar	maxilar	PROPN	_	_	5	conj	_	_
+7	maxilar	maxilar	NOUN	_	Gender=Masc|Number=Sing	5	conj	_	_
 8	superior	superior	ADJ	_	Number=Sing	7	amod	_	_
 9	por	por	ADP	_	_	10	case	_	_
 10	arriba	arriba	ADV	_	_	5	advmod	_	SpaceAfter=No
