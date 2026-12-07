@@ -19840,7 +19840,7 @@
 8	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
 9	compra	compra	NOUN	_	Gender=Fem|Number=Sing	6	nmod	_	_
 10	colectiva	colectivo	ADJ	_	Gender=Fem|Number=Sing	9	amod	_	_
-11	online	online	X	_	Number=Sing	9	appos	_	SpaceAfter=No
+11	online	online	ADJ	_	_	9	amod	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
 13	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux	_	_
 14	puesto	poner	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
@@ -52528,7 +52528,7 @@
 5	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	_	_
 6	torneos	torneo	NOUN	_	Gender=Masc|Number=Plur	3	nmod	_	_
 7	fuesen	ser	AUX	_	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	8	cop	_	_
-8	online	online	X	_	_	11	advcl	_	_
+8	online	online	ADJ	_	_	11	advcl	_	_
 9	otro	otro	DET	_	Gender=Masc|Number=Sing|PronType=Ind	10	det	_	_
 10	gallo	gallo	NOUN	_	Gender=Masc|Number=Sing	11	nsubj	_	_
 11	cantaría	cantar	VERB	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No
@@ -133097,7 +133097,7 @@
 20	de	de	ADP	_	_	19	case	_	_
 21	30.000	30000	NUM	_	NumForm=Digit|NumType=Card	22	nummod	_	_
 22	preguntas	pregunta	NOUN	_	Gender=Fem|Number=Plur	17	obj	_	_
-23	online	online	X	_	Gender=Fem|Number=Plur	22	nmod	_	SpaceAfter=No
+23	online	online	ADJ	_	_	22	amod	_	SpaceAfter=No
 24	,	,	PUNCT	_	PunctType=Comm	26	punct	_	_
 25	que	que	PRON	_	PronType=Rel	26	nsubj	_	_
 26	resuelven	resolver	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	acl:relcl	_	_
@@ -258411,7 +258411,7 @@
 5	agencia	agencia	NOUN	_	Gender=Fem|Number=Sing	2	appos	_	_
 6	de	de	ADP	_	_	7	case	_	_
 7	viajes	viaje	NOUN	_	Gender=Masc|Number=Plur	5	nmod	_	_
-8	online	online	X	_	Number=Sing	5	appos	_	_
+8	online	online	ADJ	_	_	5	amod	_	_
 9	participada	participar	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part	5	acl	_	_
 10-11	al	_	_	_	_	_	_	_	_
 10	a	a	ADP	_	_	13	case	_	_
@@ -363217,7 +363217,7 @@
 15	agentes	agente	NOUN	_	Number=Plur	13	nmod	_	_
 16	de	de	ADP	_	_	17	case	_	_
 17	viajes	viaje	NOUN	_	Gender=Masc|Number=Plur	15	nmod	_	_
-18	online	online	X	_	Gender=Masc|Number=Plur	17	amod	_	SpaceAfter=No
+18	online	online	ADJ	_	_	17	amod	_	SpaceAfter=No
 19	,	,	PUNCT	_	PunctType=Comm	22	punct	_	_
 20	y	y	CCONJ	_	_	22	cc	_	_
 21	más	más	ADV	_	Degree=Cmp	22	advmod	_	_
@@ -407085,7 +407085,7 @@
 3	seguro	seguro	NOUN	_	Gender=Masc|Number=Sing	1	obj	_	_
 4	de	de	ADP	_	_	5	case	_	_
 5	viaje	viaje	NOUN	_	Gender=Masc|Number=Sing	3	nmod	_	_
-6	online	online	X	_	Gender=Masc|Number=Sing	3	appos	_	_
+6	online	online	ADJ	_	_	3	amod	_	_
 7	y	y	CCONJ	_	_	11	cc	_	_
 8	estando	estar	VERB	_	VerbForm=Ger	11	advcl	_	_
 9	en	en	ADP	_	_	10	case	_	_
