@@ -12240,13 +12240,13 @@
 4	centro	centro	NOUN	_	Gender=Masc|Number=Sing	1	obl	_	SpaceAfter=No
 5	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
 6	no	no	ADV	_	Polarity=Neg	7	advmod	_	_
-7	echarás	echarás	NOUN	_	VerbForm=Inf	1	parataxis	_	_
+7	echarás	echar	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Fut|VerbForm=Fin	1	parataxis	_	_
 8	nada	nada	PRON	_	Number=Sing|PronType=Neg	7	obj	_	_
-9	d	d	X	_	_	10	case	_	_
+9	d	de	ADP	_	Abbr=Yes	10	case	_	_
 10	menos	menos	ADV	_	Degree=Cmp	7	advmod	_	_
 11	no	no	ADV	_	Polarity=Neg	12	advmod	_	_
 12	es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	parataxis	_	_
-13	d	d	X	_	Number=Sing	14	case	_	_
+13	d	de	ADP	_	Abbr=Yes	14	case	_	_
 14	lujo	lujo	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	_
 15	pero	pero	CCONJ	_	_	16	cc	_	_
 16	tiene	tener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	conj	_	_
