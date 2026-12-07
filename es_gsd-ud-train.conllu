@@ -51055,7 +51055,7 @@
 3	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:pv	_	_
 4	nos	yo	PRON	_	Case=Dat|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs	5	obl:arg	_	_
 5	pedirá	pedir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
-6	seleccionar	seleccionar	PROPN	_	VerbForm=Inf	5	xcomp	_	_
+6	seleccionar	seleccionar	VERB	_	VerbForm=Inf	5	xcomp	_	_
 7	Driver	Driver	PROPN	_	_	6	obj	_	_
 8	de	de	ADP	_	_	10	case	_	_
 9	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
@@ -59667,7 +59667,7 @@
 26	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
 27	hecho	hecho	NOUN	_	Gender=Masc|Number=Sing	24	obl	_	_
 28	de	de	ADP	_	_	29	mark	_	_
-29	devenir	devenir	NOUN	_	VerbForm=Inf	27	nmod	_	SpaceAfter=No
+29	devenir	devenir	VERB	_	VerbForm=Inf	27	acl	_	SpaceAfter=No
 30	,	,	PUNCT	_	PunctType=Comm	32	punct	_	_
 31	como	como	SCONJ	_	_	32	case	_	_
 32	sugiere	sugerir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	nmod	_	SpaceAfter=No
@@ -104082,7 +104082,7 @@
 8	mejor	mejor	ADJ	_	Degree=Cmp|Number=Sing	9	amod	_	_
 9	opción	opción	NOUN	_	Gender=Fem|Number=Sing	0	root	_	_
 10	para	para	ADP	_	_	11	mark	_	_
-11	comprar	comprar	NOUN	_	VerbForm=Inf	9	nmod	_	_
+11	comprar	comprar	VERB	_	VerbForm=Inf	9	acl	_	_
 12	buenos	buen	ADJ	_	Gender=Masc|Number=Plur	13	amod	_	_
 13	vinos	vino	NOUN	_	Gender=Masc|Number=Plur	11	obj	_	_
 14	en	en	ADP	_	_	15	case	_	_
@@ -177167,8 +177167,8 @@
 27	"	"	PUNCT	_	PunctType=Quot	30	punct	_	SpaceAfter=No
 28	Si	si	SCONJ	_	_	30	mark	_	_
 29	me	yo	PRON	_	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	30	obl:arg	_	_
-30	permiten	permitir	PROPN	_	Number=Plur	26	parataxis	_	_
-31	hablar	hablar	PROPN	_	VerbForm=Inf	30	xcomp	_	SpaceAfter=No
+30	permiten	permitir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	26	parataxis	_	_
+31	hablar	hablar	VERB	_	VerbForm=Inf	30	xcomp	_	SpaceAfter=No
 32	...	...	PUNCT	_	PunctType=Elip	30	punct	_	SpaceAfter=No
 33	"	"	PUNCT	_	PunctType=Quot	30	punct	_	_
 34	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	35	det	_	_
@@ -180133,7 +180133,7 @@
 6	efectivo	efectivo	ADJ	_	Gender=Masc|Number=Sing	1	ccomp	_	_
 7	como	como	SCONJ	_	_	9	mark	_	_
 8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
-9	mostrar	mostrar	NOUN	_	VerbForm=Inf	6	nmod	_	_
+9	mostrar	mostrar	VERB	_	VerbForm=Inf	6	advcl	_	_
 10	a	a	ADP	_	_	11	case	_	_
 11	alguien	alguien	PRON	_	Number=Sing|PronType=Ind	9	nmod	_	_
 12	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	_	_
@@ -207682,10 +207682,10 @@
 9	"	"	PUNCT	_	PunctType=Quot	13	punct	_	SpaceAfter=No
 10	Que	que	SCONJ	_	_	13	mark	_	_
 11	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
-12	noche	noche	PROPN	_	Gender=Fem|Number=Sing	13	nsubj	_	_
-13	es	ser	PROPN	_	Number=Sing	6	nmod	_	_
+12	noche	noche	NOUN	_	Gender=Fem|Number=Sing	13	nsubj	_	_
+13	es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	nmod	_	_
 14	de	de	ADP	_	_	15	mark	_	_
-15	huir	huir	PROPN	_	VerbForm=Inf	13	nmod	_	SpaceAfter=No
+15	huir	huir	VERB	_	VerbForm=Inf	13	advcl	_	SpaceAfter=No
 16	"	"	PUNCT	_	PunctType=Quot	13	punct	_	SpaceAfter=No
 17	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 18	"	"	PUNCT	_	PunctType=Quot	20	punct	_	SpaceAfter=No
@@ -229605,7 +229605,7 @@
 # text = Antes de formar Molotov era parte de un grupo de rock llamado La Candelaria del cual también formaba parte Micky Huidobro.
 1	Antes	antes	ADV	_	_	6	nmod	_	_
 2	de	de	ADP	_	_	3	case	_	_
-3	formar	formar	PROPN	_	VerbForm=Inf	1	obl	_	_
+3	formar	formar	VERB	_	VerbForm=Inf	1	obl	_	_
 4	Molotov	Molotov	PROPN	_	_	3	obj	_	_
 5	era	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	cop	_	_
 6	parte	parte	NOUN	_	Gender=Fem|Number=Sing	0	root	_	_
@@ -229987,7 +229987,7 @@
 10	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
 11	antes	antes	ADV	_	_	7	advmod	_	_
 12	de	de	ADP	_	_	13	case	_	_
-13	regresar	regresar	NOUN	_	VerbForm=Inf	11	obl	_	_
+13	regresar	regresar	VERB	_	VerbForm=Inf	11	obl	_	_
 14	a	a	ADP	_	_	16	case	_	_
 15	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	16	det	_	_
 16	país	país	NOUN	_	Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
@@ -234542,7 +234542,7 @@
 5	batido	batir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 6	récords	récord	NOUN	_	Gender=Masc|Number=Plur	5	obj	_	_
 7	para	para	ADP	_	_	8	mark	_	_
-8	enviar	enviar	NOUN	_	VerbForm=Inf	5	obl	_	_
+8	enviar	enviar	VERB	_	VerbForm=Inf	5	advcl	_	_
 9	ánimos	ánimo	NOUN	_	Gender=Masc|Number=Plur	8	obj	_	_
 10-11	al	_	_	_	_	_	_	_	_
 10	a	a	ADP	_	_	12	case	_	_
@@ -236707,7 +236707,7 @@
 # sent_id = es-train-016-s299
 # text = El mantener esta norma resultó difícil.
 1	El	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
-2	mantener	mantener	NOUN	_	VerbForm=Inf	5	nsubj	_	_
+2	mantener	mantener	VERB	_	VerbForm=Inf	5	csubj	_	_
 3	esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	4	det	_	_
 4	norma	norma	NOUN	_	Gender=Fem|Number=Sing	2	obj	_	_
 5	resultó	resultar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -370805,15 +370805,15 @@
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
 7	ferrocarril	ferrocarril	NOUN	_	Gender=Masc|Number=Sing	4	nmod	_	_
 8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
-9	desaparecer	desaparecer	NOUN	_	VerbForm=Inf	28	nsubj	_	_
-10	dentro	dentro	ADV	_	_	9	nmod	_	_
+9	desaparecer	desaparecer	VERB	_	VerbForm=Inf	28	csubj	_	_
+10	dentro	dentro	ADV	_	_	9	advmod	_	_
 11	de	de	ADP	_	_	13	case	_	_
 12	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	_	_
 13	entrañas	entraña	NOUN	_	Gender=Fem|Number=Plur	10	obl	_	_
 14	de	de	ADP	_	_	16	case	_	_
 15	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
 16	tierra	tierra	NOUN	_	Gender=Fem|Number=Sing	13	nmod	_	_
-17	metidos	meter	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part	9	acl	_	_
+17	metidos	meter	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part	9	advcl	_	_
 18	en	en	ADP	_	_	23	case	_	_
 19	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
 20	ruidoso	ruidoso	ADJ	_	Gender=Masc|Number=Sing	23	amod	_	_
@@ -400536,13 +400536,13 @@
 6	tuvo	tener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 7	como	como	SCONJ	_	_	8	case	_	_
 8	recompensa	recompensa	NOUN	_	Gender=Fem|Number=Sing	6	obl	_	_
-9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
-10	ser	ser	NOUN	_	VerbForm=Inf	6	obj	_	_
-11	elevado	elevado	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	10	amod	_	_
+9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+10	ser	ser	AUX	_	VerbForm=Inf	11	aux:pass	_	_
+11	elevado	elevado	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	6	ccomp	_	_
 12-13	al	_	_	_	_	_	_	_	_
 12	a	a	ADP	_	_	14	case	_	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
-14	grado	grado	NOUN	_	Gender=Masc|Number=Sing	11	nmod	_	_
+14	grado	grado	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	_
 15	de	de	ADP	_	_	16	case	_	_
 16	brigadier	brigadier	NOUN	_	Gender=Masc|Number=Sing	14	nmod	_	_
 17	general	general	ADJ	_	Number=Sing	16	amod	_	_
