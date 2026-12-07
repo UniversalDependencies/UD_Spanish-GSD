@@ -143864,9 +143864,9 @@
 14	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
 15	en	en	ADP	_	_	16	case	_	_
 16	donde	donde	ADV	_	PronType=Rel	21	advmod	_	_
-17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
-18	kit	kit	NOUN	_	Gender=Masc|Number=Sing	21	nsubj	_	_
-19	car	car	PROPN	_	_	18	appos	_	_
+17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+18	kit	kit	NOUN	_	Gender=Masc|Number=Sing	19	compound	_	_
+19	car	car	NOUN	_	Gender=Masc|Number=Sing	21	nsubj	_	_
 20	era	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	21	cop	_	_
 21	atractivo	atractivo	ADJ	_	Gender=Masc|Number=Sing	12	acl:relcl	_	_
 22	para	para	ADP	_	_	24	case	_	_
