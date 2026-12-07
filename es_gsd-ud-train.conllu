@@ -2943,7 +2943,7 @@
 
 # sent_id = es-train-001-s89
 # text = Aparece en la literatura con la denominación aceitera de hoja de lata por ser frecuente que se elabore con este material.
-1	Aparece	aparecer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Aparece	aparecer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	en	en	ADP	_	_	4	case	_	_
 3	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
 4	literatura	literatura	NOUN	_	Gender=Fem|Number=Sing	1	obl	_	_
@@ -11406,7 +11406,7 @@
 41	tiempo	tiempo	NOUN	_	Gender=Masc|Number=Sing	39	nmod	_	_
 42	venideros	venidero	ADJ	_	Gender=Masc|Number=Plur	41	amod	_	SpaceAfter=No
 43	,	,	PUNCT	_	PunctType=Comm	45	punct	_	_
-44	podamos	poder	AUX	_	VerbForm=Inf	45	aux	_	_
+44	podamos	poder	AUX	_	Mood=Sub|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	45	aux	_	_
 45	intercalar	intercalar	VERB	_	VerbForm=Inf	33	conj	_	_
 46	los	él	PRON	_	Case=Acc|Gender=Masc|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs	45	xcomp	_	_
 47	que	que	PRON	_	PronType=Rel	49	nsubj	_	_
@@ -20520,7 +20520,7 @@
 
 # sent_id = es-train-002-s144
 # text = Dispone de 116 aparatos de vía, 1,4 millones de traviesas bibloque, 3,3 millones de toneladas de balasto y 102.000 toneladas de raíles.
-1	Dispone	disponer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Dispone	disponer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	de	de	ADP	_	_	4	case	_	_
 3	116	116	NUM	_	NumForm=Digit|NumType=Card	4	nummod	_	_
 4	aparatos	aparato	NOUN	_	Gender=Masc|Number=Plur	1	obl	_	_
@@ -34918,7 +34918,7 @@
 14	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 15	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	17	expl:pv	_	_
 16	a	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|Typo=Yes|VerbForm=Fin	17	aux	_	CorrectForm=ha
-17	estropeado	estropear	VERB	_	VerbForm=Inf	4	conj	_	_
+17	estropeado	estropear	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	4	conj	_	_
 18	y	y	CCONJ	_	_	22	cc	_	_
 19	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
 20	central	central	NOUN	_	Gender=Fem|Number=Sing	22	nsubj	_	_
@@ -40212,7 +40212,7 @@
 20	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	21	expl:pv	_	_
 21	autoriza	autorizar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	advcl	_	_
 22	según	según	ADP	_	_	23	mark	_	_
-23	estipula	estipular	VERB	_	VerbForm=Inf	21	advcl	_	_
+23	estipula	estipular	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	advcl	_	_
 24	cada	cada	DET	_	Number=Sing|PronType=Tot	25	det	_	_
 25	reglamentación	reglamentación	NOUN	_	Gender=Fem|Number=Sing	23	obj	_	_
 26	nacional	nacional	ADJ	_	Number=Sing	25	amod	_	SpaceAfter=No
@@ -43952,7 +43952,7 @@
 
 # sent_id = es-train-003-s433
 # text = Produjo varias óperas más – Tetide de Cini y Adone de Cicognini –, que nunca se representaron.
-1	Produjo	producir	VERB	_	VerbForm=Inf	0	root	_	_
+1	Produjo	producir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	varias	varios	DET	_	Gender=Fem|Number=Plur|PronType=Ind	3	det	_	_
 3	óperas	ópera	NOUN	_	Gender=Fem|Number=Plur	1	obj	_	_
 4	más	más	ADV	_	Degree=Cmp	3	advmod	_	_
@@ -45644,7 +45644,7 @@
 13	pertenencias	pertenencia	NOUN	_	Gender=Fem|Number=Plur	5	obj	_	SpaceAfter=No
 14	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 15	y	y	CCONJ	_	_	16	cc	_	_
-16	volvió	volver	VERB	_	VerbForm=Inf	3	conj	_	_
+16	volvió	volver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	conj	_	_
 17	a	a	ADP	_	_	18	case	_	_
 18	Madrid	Madrid	PROPN	_	_	16	obl	_	_
 19	atravesando	atravesar	VERB	_	VerbForm=Ger	16	advcl	_	_
@@ -45902,7 +45902,7 @@
 8	en	en	ADP	_	_	9	mark	_	_
 9	vigilar	vigilar	VERB	_	VerbForm=Inf	6	conj	_	_
 10	cómo	cómo	ADV	_	PronType=Int	11	advmod	_	_
-11	íbamos	ir	VERB	_	VerbForm=Inf	9	ccomp	_	_
+11	íbamos	ir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Imp|VerbForm=Fin	9	ccomp	_	_
 12	para	para	SCONJ	_	_	13	mark	_	_
 13	ir	ir	VERB	_	VerbForm=Inf	9	advcl	_	_
 14	sirviendo	servir	VERB	_	VerbForm=Ger	13	xcomp	_	_
@@ -45968,7 +45968,7 @@
 14	escuchamos	escuchar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	conj	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 16	pero	pero	CCONJ	_	_	17	cc	_	_
-17	entendemos	entender	VERB	_	VerbForm=Inf	2	conj	_	_
+17	entendemos	entender	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	_
 18	que	que	SCONJ	_	_	30	mark	_	_
 19	para	para	ADP	_	_	20	case	_	_
 20	alguien	alguien	PRON	_	Number=Sing|PronType=Ind	30	obl	_	_
@@ -63976,7 +63976,7 @@
 
 # sent_id = es-train-005-s102
 # text = Conozco esta residencia desde hace años, puesto que un familiar reside allí, y todo lo que tengo son buenas palabras.
-1	Conozco	conocer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Conozco	conocer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	3	det	_	_
 3	residencia	residencia	NOUN	_	Gender=Fem|Number=Sing	1	obj	_	_
 4	desde	desde	ADP	_	_	5	mark	_	_
@@ -69144,7 +69144,7 @@
 55	algunas	alguno	DET	_	Gender=Fem|Number=Plur|PronType=Ind	56	det	_	_
 56	excepciones	excepción	NOUN	_	Gender=Fem|Number=Plur	54	nsubj	_	_
 57	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	59	punct	_	SpaceAfter=No
-58	Podemos	poder	AUX	_	VerbForm=Inf	59	aux	_	_
+58	Podemos	poder	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	59	aux	_	_
 59-60	verlas	_	_	_	_	_	_	_	_
 59	ver	ver	VERB	_	VerbForm=Inf	54	parataxis	_	_
 60	las	él	PRON	_	Case=Acc|Gender=Fem|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs	59	obj	_	_
@@ -83269,9 +83269,9 @@
 28	ella	él	PRON	_	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	29	nsubj	_	_
 29	intentaba	intentar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	24	acl:relcl	_	_
 30	encender	encender	VERB	_	VerbForm=Inf	29	xcomp	_	_
-31	falló	fallar	VERB	_	VerbForm=Inf	1	advcl	_	_
+31	falló	fallar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	1	advcl	_	_
 32	y	y	CCONJ	_	_	33	cc	_	_
-33	estalló	estallar	VERB	_	VerbForm=Inf	31	conj	_	_
+33	estalló	estallar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	31	conj	_	_
 34	en	en	ADP	_	_	35	case	_	_
 35	llamas	llama	NOUN	_	Gender=Fem|Number=Plur	33	obl	_	SpaceAfter=No
 36	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
@@ -86282,7 +86282,7 @@
 15	Gaeta	Gaeta	PROPN	_	_	13	nmod	_	SpaceAfter=No
 16	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
 17	y	y	CCONJ	_	_	18	cc	_	_
-18	entregó	entregar	VERB	_	VerbForm=Inf	13	conj	_	_
+18	entregó	entregar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	13	conj	_	_
 19	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	20	det	_	_
 20	fuentes	fuente	NOUN	_	Gender=Fem|Number=Plur	18	obj	_	_
 21	a	a	ADP	_	_	23	case	_	_
@@ -87829,7 +87829,7 @@
 
 # sent_id = es-train-006-s375
 # text = Contiene la mayor colección de obras (desde cuadros hasta esculturas, de orfebrería a tejidos) de artistas, desde el siglo XIII al XIX, ligados, por nacimiento o por tradición de trabajo, con Umbría.
-1	Contiene	contener	VERB	_	VerbForm=Inf	0	root	_	_
+1	Contiene	contener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
 3	mayor	mayor	ADJ	_	Degree=Cmp|Number=Sing	4	amod	_	_
 4	colección	colección	NOUN	_	Gender=Fem|Number=Sing	1	obj	_	_
@@ -107878,7 +107878,7 @@
 
 # sent_id = es-train-008-s35
 # text = Aprovechó para estrenar allí tres de sus obras de teatro con la actriz Lola Membrives y Antonio Martelo tituladas "La Casa", "El Río se entró en Sevilla" y "Toda la Verdad".
-1	Aprovechó	aprovechar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Aprovechó	aprovechar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	para	para	CCONJ	_	_	3	mark	_	_
 3	estrenar	estrenar	VERB	_	VerbForm=Inf	1	advcl	_	_
 4	allí	allí	ADV	_	_	3	advmod	_	_
@@ -111138,7 +111138,7 @@
 
 # sent_id = es-train-008-s151
 # text = Sabemos que llegará a Japón, por lo que no tardará mucho en llegar a Europa.
-1	Sabemos	saber	VERB	_	VerbForm=Inf	0	root	_	_
+1	Sabemos	saber	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	que	que	SCONJ	_	_	3	mark	_	_
 3	llegará	llegar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	1	ccomp	_	_
 4	a	a	ADP	_	_	5	case	_	_
@@ -118579,7 +118579,7 @@
 4	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	det	_	_
 5	infidelidad	infidelidad	NOUN	_	Gender=Fem|Number=Sing	6	nsubj	_	_
 6	de	de	X	_	_	2	csubj	_	_
-7	debe	deber	VERB	_	VerbForm=Inf	6	fixed	_	_
+7	debe	deber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	fixed	_	_
 8	a	a	ADP	_	_	10	case	_	_
 9	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
 10	incapacidad	incapacidad	NOUN	_	Gender=Fem|Number=Sing	6	nmod	_	_
@@ -131539,7 +131539,7 @@
 11	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	12	expl:pv	_	_
 12	diga	decir	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	ccomp	_	_
 13	que	que	SCONJ	_	_	14	mark	_	_
-14	recibí	recibir	VERB	_	VerbForm=Inf	12	csubj	_	_
+14	recibí	recibir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	12	csubj	_	_
 15	presines	presín	NOUN	_	Gender=Masc|Number=Plur	14	obj	_	_
 16	o	o	CCONJ	_	_	18	cc	_	_
 17	que	que	SCONJ	_	_	18	mark	_	_
@@ -142311,7 +142311,7 @@
 2	mes	mes	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	_
 3	que	que	PRON	_	PronType=Rel	4	nsubj	_	_
 4	viene	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
-5	pienso	pensar	VERB	_	VerbForm=Inf	0	root	_	_
+5	pienso	pensar	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 6	hacer	hacer	VERB	_	VerbForm=Inf	5	xcomp	_	_
 7	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	planta	planta	NOUN	_	Gender=Fem|Number=Sing	6	obj	_	_
@@ -143946,7 +143946,7 @@
 
 # sent_id = es-train-010-s248
 # text = Entendemos que hay pacientes que no pueden hacer algunos ejercicios, pero la mayoría puede caminar sin ningún problema.
-1	Entendemos	entender	VERB	_	VerbForm=Inf	0	root	_	_
+1	Entendemos	entender	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	que	que	SCONJ	_	_	3	mark	_	_
 3	hay	haber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	ccomp	_	_
 4	pacientes	paciente	NOUN	_	Number=Plur	3	obj	_	_
@@ -177584,7 +177584,7 @@
 
 # sent_id = es-train-012-s362
 # text = Compartió que se sintió honrada por que le hubieran concedido tener un personaje de esa envergadura en sus manos y someterse a ese desafío, sobre todo por ese rigor que Ripstein imprime a su trabajo.
-1	Compartió	compartir	VERB	_	VerbForm=Inf	0	root	_	_
+1	Compartió	compartir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	que	que	SCONJ	_	_	4	mark	_	_
 3	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
 4	sintió	sentir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	1	ccomp	_	_
@@ -193335,7 +193335,7 @@
 
 # sent_id = es-train-013-s373
 # text = Conoció a su marido, el también actor Bodhi Elfman, en un casting para un anuncio de Sprite en febrero de 1991, cuatro años más tarde, en 1995, contrajeron matrimonio.
-1	Conoció	conocer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Conoció	conocer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	a	a	ADP	_	_	4	case	_	_
 3	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	det	_	_
 4	marido	marido	NOUN	_	Gender=Masc|Number=Sing	1	obj	_	SpaceAfter=No
@@ -199409,7 +199409,7 @@
 
 # sent_id = es-train-014-s64
 # text = Compara a los gobiernos con la mafia, y a los gobernantes los califica de planificadores parásitos.
-1	Compara	comparar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Compara	comparar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	a	a	ADP	_	_	4	case	_	_
 3	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	_	_
 4	gobiernos	gobierno	NOUN	_	Gender=Masc|Number=Plur	1	obj	_	_
@@ -200156,7 +200156,7 @@
 
 # sent_id = es-train-014-s94
 # text = Comenzó estudios de latín, griego y humanidades, pero debió abandonar por una afección pulmonar que tendría a lo largo de su vida.
-1	Comenzó	comenzar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Comenzó	comenzar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	estudios	estudio	NOUN	_	Gender=Masc|Number=Plur	1	obj	_	_
 3	de	de	ADP	_	_	4	case	_	_
 4	latín	latín	NOUN	_	Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
@@ -204026,7 +204026,7 @@
 
 # sent_id = es-train-014-s213
 # text = Compramos una cocina dica en esta tienda, con electrodomesticos incluidos y el trato fue excelente desde el primer momento.
-1	Compramos	comprar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Compramos	comprar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
 2	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
 3	cocina	cocina	NOUN	_	Gender=Fem|Number=Sing	1	obj	_	_
 4	dica	dico	PROPN	_	Gender=Fem|Number=Sing	3	appos	_	_
@@ -212116,7 +212116,7 @@
 
 # sent_id = es-train-014-s479
 # text = Llevamos más de una semana esperando un envío que tendría que llegar desde la delegación de Fuengirola y no solo no llega, sino que ni siquiera atienden el teléfono.
-1	Llevamos	llevar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Llevamos	llevar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	más	más	ADV	_	Degree=Cmp	4	advmod	_	_
 3	de	de	ADP	_	_	2	case	_	_
 4	una	uno	NUM	_	Gender=Fem|Number=Sing|NumForm=Word|NumType=Card	5	nummod	_	_
@@ -226447,7 +226447,7 @@
 
 # sent_id = es-train-015-s459
 # text = Queríamos ir un grupo de 8 personas - por lo que cabríamos en la casa grande - pero la dueña de la casa nos dijo que para hacer uso de la piscina teníamos que alquilar las dos casas.
-1	Queríamos	querer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Queríamos	querer	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
 2	ir	ir	VERB	_	VerbForm=Inf	1	xcomp	_	_
 3	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
 4	grupo	grupo	NOUN	_	Gender=Masc|Number=Sing	1	nsubj	_	_
@@ -234230,7 +234230,7 @@
 
 # sent_id = es-train-016-s216
 # text = Contribuyó al desarrollo de la electricidad con el descubrimiento del sistema trifásico para la generación y distribución de la corriente eléctrica, sistema que patentó en 1882.
-1	Contribuyó	contribuir	VERB	_	VerbForm=Inf	0	root	_	_
+1	Contribuyó	contribuir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2-3	al	_	_	_	_	_	_	_	_
 2	a	a	ADP	_	_	4	case	_	_
 3	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
@@ -244089,7 +244089,7 @@
 24	si	si	SCONJ	_	_	25	mark	_	_
 25	es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	advcl	_	_
 26	que	que	SCONJ	_	_	27	mark	_	_
-27	intentamos	intentar	VERB	_	VerbForm=Inf	25	csubj	_	_
+27	intentamos	intentar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	25	csubj	_	_
 28-29	retenerlo	_	_	_	_	_	_	_	SpaceAfter=No
 28	retener	retener	VERB	_	VerbForm=Inf	27	xcomp	_	_
 29	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	28	obj	_	_
@@ -252440,7 +252440,7 @@
 
 # sent_id = es-train-017-s315
 # text = Contiene ocho especies, de las cuales seis crecen en la isla de Madagascar, y de las otras dos, la más conocida, Adansonia digitata, crece en África continental, y la menos conocida y más pequeña, Adansonia gibbosa, en Australia.
-1	Contiene	contener	VERB	_	VerbForm=Inf	0	root	_	_
+1	Contiene	contener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	ocho	ocho	NUM	_	Number=Plur|NumForm=Word|NumType=Card	3	nummod	_	_
 3	especies	especie	NOUN	_	Gender=Fem|Number=Plur	1	obj	_	SpaceAfter=No
 4	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
@@ -257502,7 +257502,7 @@
 
 # sent_id = es-train-017-s476
 # text = Consiste en apelar a prejuicios, emociones, miedos y esperanzas del público para ganar apoyo popular, frecuentemente mediante el uso de la retórica y la propaganda.
-1	Consiste	consistir	VERB	_	VerbForm=Inf	0	root	_	_
+1	Consiste	consistir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	en	en	ADP	_	_	3	mark	_	_
 3	apelar	apelar	VERB	_	VerbForm=Inf	1	advcl	_	_
 4	a	a	ADP	_	_	5	case	_	_
@@ -277421,7 +277421,7 @@
 
 # sent_id = es-train-019-s110
 # text = Sobrevive en la actualidad entre los nahuas y los totonacos de la Sierra Norte de Puebla y el Totonacapan veracruzano.
-1	Sobrevive	sobrevivir	VERB	_	VerbForm=Inf	0	root	_	_
+1	Sobrevive	sobrevivir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	en	en	ADP	_	_	4	case	_	_
 3	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
 4	actualidad	actualidad	NOUN	_	Gender=Fem|Number=Sing	1	obl	_	_
@@ -283256,7 +283256,7 @@
 
 # sent_id = es-train-019-s298
 # text = Ayudó a fundar lo que ahora es el Colegio Universitario del Estado Libre de Orange y el Seminario Stellenbosch.
-1	Ayudó	ayudar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Ayudó	ayudar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	a	a	ADP	_	_	3	mark	_	_
 3	fundar	fundar	VERB	_	VerbForm=Inf	1	advcl	_	_
 4	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	3	obj	_	_
@@ -283339,7 +283339,7 @@
 
 # sent_id = es-train-019-s301
 # text = Dispone además de muchas ofertas que siempre vienen muy bien en hoteles de esta categoria, en definitiva, perfecto.
-1	Dispone	disponer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Dispone	disponer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	además	además	ADV	_	_	1	advmod	_	_
 3	de	de	ADP	_	_	5	case	_	_
 4	muchas	mucho	DET	_	Gender=Fem|Number=Plur|NumType=Card|PronType=Ind	5	det	_	_
@@ -288496,7 +288496,7 @@
 
 # sent_id = es-train-019-s460
 # text = Llevamos a nuestra hija desde hace poco, estamos bastante contentos.
-1	Llevamos	llevar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Llevamos	llevar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	a	a	ADP	_	_	4	case	_	_
 3	nuestra	nuestro	DET	_	Gender=Fem|Number=Sing|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs	4	det	_	_
 4	hija	hija	NOUN	_	Gender=Fem|Number=Sing	1	obj	_	_
@@ -299239,7 +299239,7 @@
 16	ocurrir	ocurrir	VERB	_	VerbForm=Inf	13	acl:relcl	_	SpaceAfter=No
 17	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
 18	ni	ni	CCONJ	_	_	19	cc	_	_
-19	quisimos	querer	VERB	_	VerbForm=Inf	4	conj	_	_
+19	quisimos	querer	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	4	conj	_	_
 20	ver	ver	VERB	_	VerbForm=Inf	19	xcomp	_	_
 21	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
 22	herida	herida	NOUN	_	Gender=Fem|Number=Sing	20	obj	_	_
@@ -304624,7 +304624,7 @@
 
 # sent_id = es-train-020-s490
 # text = Destruyó a Johnson peroBrown sobrevivió a las protestas y Halliburton continua en las mismas el dia de hoy.
-1	Destruyó	destruir	VERB	_	VerbForm=Inf	0	root	_	_
+1	Destruyó	destruir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	a	a	ADP	_	_	3	case	_	_
 3	Johnson	johnson	DET	_	PronType=Ind	1	det	_	_
 4	peroBrown	perobrown	X	_	Gender=Masc|Number=Sing	5	cc	_	_
@@ -308435,7 +308435,7 @@
 
 # sent_id = es-train-021-s104
 # text = Quedé encantada y volveré a llamar a ésta empresa siempre que tenga una avería en casa, y ya los recomendé a mi vecina.
-1	Quedé	quedar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Quedé	quedar	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
 2	encantada	encantado	ADJ	_	Gender=Fem|Number=Sing|VerbForm=Part	1	xcomp	_	_
 3	y	y	CCONJ	_	_	4	cc	_	_
 4	volveré	volver	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	1	conj	_	_
@@ -325722,7 +325722,7 @@
 
 # sent_id = es-train-022-s165
 # text = Dispone de 3 habitaciones con capacidad para 6 personas, salón, cocina, baño y parcela con barbacoa.
-1	Dispone	disponer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Dispone	disponer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	de	de	ADP	_	_	4	case	_	_
 3	3	3	NUM	_	NumForm=Digit|NumType=Card	4	nummod	_	_
 4	habitaciones	habitación	NOUN	_	Gender=Fem|Number=Plur	1	obl	_	_
@@ -330014,7 +330014,7 @@
 
 # sent_id = es-train-022-s309
 # text = Introdujo medidas que dieron como resultado la abolición de la esclavitud, con la emisión de su Proclamación de Emancipación en 1863 y la promoción de la aprobación de la Decimotercera Enmienda a la Constitución en 1865.
-1	Introdujo	introducir	VERB	_	VerbForm=Inf	0	root	_	_
+1	Introdujo	introducir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	medidas	medida	NOUN	_	Gender=Fem|Number=Plur	1	obj	_	_
 3	que	que	PRON	_	PronType=Rel	4	nsubj	_	_
 4	dieron	dar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	2	acl:relcl	_	_
@@ -342242,7 +342242,7 @@
 14	Münster	Münster	PROPN	_	_	12	nmod	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 16	y	y	CCONJ	_	_	17	cc	_	_
-17	acepté	aceptar	VERB	_	VerbForm=Inf	3	conj	_	SpaceAfter=No
+17	acepté	aceptar	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	3	conj	_	SpaceAfter=No
 18	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
 
 # sent_id = es-train-023-s200
@@ -344935,7 +344935,7 @@
 
 # sent_id = es-train-023-s280
 # text = Compuso unas Observaciones sobre el arte del poema que fueron comentadas favorablemente por Theodor W. Adorno.
-1	Compuso	componer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Compuso	componer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	unas	uno	DET	_	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	3	det	_	_
 3	Observaciones	observaciones	NOUN	_	Gender=Fem|Number=Plur	1	obj	_	_
 4	sobre	sobre	ADP	_	_	6	case	_	_
@@ -364708,7 +364708,7 @@
 
 # sent_id = es-train-024-s422
 # text = Volvieron a salir y, además de tener el detallazo de repartir varias botellas de agua entre los asistentes, regalaron un bis de lujo.
-1	Volvieron	volver	VERB	_	VerbForm=Inf	0	root	_	_
+1	Volvieron	volver	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	a	a	ADP	_	_	3	mark	_	_
 3	salir	salir	VERB	_	VerbForm=Inf	1	xcomp	_	_
 4	y	y	CCONJ	_	_	21	cc	_	SpaceAfter=No
@@ -365193,7 +365193,7 @@
 
 # sent_id = es-train-024-s438
 # text = Conozco el funcionamiento del hotel desde adentro.
-1	Conozco	conocer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Conozco	conocer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
 3	funcionamiento	funcionamiento	NOUN	_	Gender=Masc|Number=Sing	1	obj	_	_
 4-5	del	_	_	_	_	_	_	_	_
@@ -373307,7 +373307,7 @@
 
 # sent_id = es-train-025-s199
 # text = Conviene definirlo como la falla circulatoria que se presenta abruptamente después de la penetración en el organismo, generalmente por vía parenteral, de un alérgeno al cual el sujeto está sensibilizado.
-1	Conviene	convenir	VERB	_	VerbForm=Inf	0	root	_	_
+1	Conviene	convenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2-3	definirlo	_	_	_	_	_	_	_	_
 2	definir	definir	VERB	_	VerbForm=Inf	1	csubj	_	_
 3	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	2	obj	_	_
@@ -374330,7 +374330,7 @@
 28	cómics	cómic	NOUN	_	Gender=Masc|Number=Plur	25	nmod	_	SpaceAfter=No
 29	,	,	PUNCT	_	PunctType=Comm	31	punct	_	_
 30	pero	pero	CCONJ	_	_	31	cc	_	_
-31	consigue	conseguir	VERB	_	VerbForm=Inf	11	conj	_	_
+31	consigue	conseguir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	conj	_	_
 32	salir	salir	VERB	_	VerbForm=Inf	31	xcomp	_	_
 33	de	de	ADP	_	_	35	case	_	_
 34	esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	35	det	_	_

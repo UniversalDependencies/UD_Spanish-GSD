@@ -508,7 +508,7 @@
 
 # sent_id = es-dev-003-s432
 # text = Podríamos decantarnos por la primera interpretación, ya que probablemente es la que más se ajusta, tanto a la funcionalidad de la sala, como a la composición de la obra.
-1	Podríamos	poder	AUX	_	VerbForm=Inf	2	aux	_	_
+1	Podríamos	poder	AUX	_	Mood=Cnd|Number=Plur|Person=1|VerbForm=Fin	2	aux	_	_
 2-3	decantarnos	_	_	_	_	_	_	_	_
 2	decantar	decantar	VERB	_	VerbForm=Inf	0	root	_	_
 3	nos	yo	PRON	_	Case=Dat|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs	2	obl:arg	_	_
@@ -4836,7 +4836,7 @@
 
 # sent_id = es-test-001-s8
 # text = Empezamos a hablar más de compartir música que de piratearla, y comenzamos a decir que descargamos música gratuita en vez de manera ilegal.
-1	Empezamos	empezar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Empezamos	empezar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	a	a	ADP	_	_	3	mark	_	_
 3	hablar	hablar	VERB	_	VerbForm=Inf	1	xcomp	_	_
 4	más	más	ADV	_	Degree=Cmp	1	advmod	_	_
@@ -13012,7 +13012,7 @@
 
 # sent_id = es-test-001-s252
 # text = Quedé muy gratamente satisfecha y ahora que se acercan las Navidades, pienso hacer otra visita para tener las uñas apunto!
-1	Quedé	quedar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Quedé	quedar	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
 2	muy	mucho	ADV	_	_	3	advmod	_	_
 3	gratamente	gratamente	ADV	_	_	4	advmod	_	_
 4	satisfecha	satisfecho	ADJ	_	Gender=Fem|Number=Sing|VerbForm=Part	1	xcomp	_	_
@@ -13222,7 +13222,7 @@
 13	experiencia	experiencia	NOUN	_	Gender=Fem|Number=Sing	2	conj	_	_
 14	genial	genial	ADJ	_	Number=Sing	13	amod	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
-16	volveremos	volver	VERB	_	VerbForm=Inf	2	parataxis	_	SpaceAfter=No
+16	volveremos	volver	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin	2	parataxis	_	SpaceAfter=No
 17	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
 # sent_id = es-test-001-s275

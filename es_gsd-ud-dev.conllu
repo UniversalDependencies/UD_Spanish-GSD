@@ -19208,7 +19208,7 @@
 
 # sent_id = es-dev-002-s155
 # text = Lamentamos decirte que tras el supuesto rumor de la desaparición definitiva de la PSP Go, hoy llega un comunicado oficial de Sony que deja claro el futuro de la portátil.
-1	Lamentamos	lamentar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Lamentamos	lamentar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2-3	decirte	_	_	_	_	_	_	_	_
 2	decir	decir	VERB	_	VerbForm=Inf	1	xcomp	_	_
 3	te	tú	PRON	_	Case=Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	2	obl:arg	_	_
@@ -41629,7 +41629,7 @@
 20	Fuenlabrada	Fuenlabrada	PROPN	_	_	18	obl	_	_
 21	y	y	CCONJ	_	_	23	cc	_	_
 22	no	no	ADV	_	Polarity=Neg	23	advmod	_	_
-23	conozco	conocer	VERB	_	VerbForm=Inf	18	conj	_	_
+23	conozco	conocer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	18	conj	_	_
 24	veterinarios	veterinario	NOUN	_	Gender=Masc|Number=Plur	23	obj	_	_
 25	aquí	aquí	ADV	_	_	23	advmod	_	_
 26	en	en	ADP	_	_	27	case	_	_
