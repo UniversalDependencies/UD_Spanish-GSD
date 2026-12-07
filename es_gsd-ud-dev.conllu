@@ -24547,7 +24547,7 @@
 # text = Desde que cuento con sus servicios, estoy mucho más seguro en cuanto a las obligaciones laborales y tributarias de mi empresa.
 1	Desde	desde	ADP	_	_	3	mark	_	_
 2	que	que	SCONJ	_	_	3	mark	_	_
-3	cuento	contar	VERB	_	VerbForm=Inf	11	advcl	_	_
+3	cuento	contar	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	11	advcl	_	_
 4	con	con	ADP	_	_	6	case	_	_
 5	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	det	_	_
 6	servicios	servicio	NOUN	_	Gender=Masc|Number=Plur	3	obl	_	SpaceAfter=No
@@ -31212,7 +31212,7 @@
 
 # sent_id = es-dev-003-s42
 # text = Volveré a Valle Gran Rey pero no a este complejo de apartamentos.
-1	Volveré	volver	VERB	_	VerbForm=Inf	0	root	_	_
+1	Volveré	volver	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	0	root	_	_
 2	a	a	ADP	_	_	3	case	_	_
 3	Valle	Valle	PROPN	_	_	1	obl	_	_
 4	Gran	Gran	PROPN	_	Number=Sing	5	amod	_	_

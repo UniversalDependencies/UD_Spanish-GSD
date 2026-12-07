@@ -30862,7 +30862,7 @@
 8	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
 9	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
 10	que	que	SCONJ	_	_	11	mark	_	_
-11	tengo	tener	VERB	_	VerbForm=Inf	9	ccomp	_	_
+11	tengo	tener	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	ccomp	_	_
 12	mucho	mucho	PRON	_	NumType=Card|PronType=Ind	11	obj	_	_
 13	para	para	ADP	_	_	18	case	_	_
 14	ser	ser	AUX	_	VerbForm=Inf	18	cop	_	_
@@ -58803,7 +58803,7 @@
 
 # sent_id = es-train-004-s436
 # text = Quiero agradecerles el buen trabajo que han hecho con mi casa.
-1	Quiero	querer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Quiero	querer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2-3	agradecerles	_	_	_	_	_	_	_	_
 2	agradecer	agradecer	VERB	_	VerbForm=Inf	1	xcomp	_	_
 3	les	él	PRON	_	Case=Dat|Number=Plur|Person=3|PronType=Prs	2	obl:arg	_	_
@@ -60704,7 +60704,7 @@
 67	no	no	ADV	_	Polarity=Neg	69	advmod	_	_
 68	la	él	PRON	_	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	69	obj	_	_
 69	hace	hacer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	65	acl:relcl	_	_
-70	vuelve	volver	VERB	_	VerbForm=Inf	47	advcl	_	_
+70	vuelve	volver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	47	advcl	_	_
 71	a	a	ADP	_	_	73	case	_	_
 72	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	73	det	_	_
 73	casa	casa	NOUN	_	Gender=Fem|Number=Sing	70	obl	_	_
@@ -62740,7 +62740,7 @@
 7	cliente	cliente	NOUN	_	Number=Sing	3	ccomp	_	_
 8	incómodo	incómodo	ADJ	_	Gender=Masc|Number=Sing	7	amod	_	_
 9	porque	porque	SCONJ	_	_	10	mark	_	_
-10	suelo	soler	VERB	_	VerbForm=Inf	7	advcl	_	_
+10	suelo	soler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	advcl	_	_
 11	hacer	hacer	VERB	_	VerbForm=Inf	10	xcomp	_	_
 12	muchas	mucho	DET	_	Gender=Fem|Number=Plur|NumType=Card|PronType=Ind	13	det	_	_
 13	preguntas	pregunta	NOUN	_	Gender=Fem|Number=Plur	11	obj	_	_
@@ -76975,7 +76975,7 @@
 4	delantero	delantero	NOUN	_	Gender=Masc|Number=Sing	0	root	_	_
 5	centro	centro	NOUN	_	Gender=Masc|Number=Sing	4	appos	_	_
 6	y	y	CCONJ	_	_	7	cc	_	_
-7	jugó	jugar	VERB	_	VerbForm=Inf	4	conj	_	_
+7	jugó	jugar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	conj	_	_
 8	en	en	ADP	_	_	11	case	_	_
 9	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
 10	Primera	primero	ADJ	_	Gender=Fem|Number=Sing|NumType=Ord	11	amod	_	_
@@ -155037,7 +155037,7 @@
 
 # sent_id = es-train-011-s120
 # text = Trabajamos junto a la ONG "Acceso Ya" en el tema de accesibilidad para discapacitados, el 85 % de las escuelas de la Ciudad de Buenos Aires no son accesibles para discapacitados.
-1	Trabajamos	trabajar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Trabajamos	trabajar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	junto	junto	ADP	_	_	5	case	_	_
 3	a	a	ADP	_	_	5	case	_	_
 4	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
@@ -172220,12 +172220,12 @@
 # text = ﻿Desde que cuento con sus servicios, estoy mucho más seguro en cuanto a las obligaciones laborales y tributarias de mi empresa.
 1	﻿Desde	﻿desde	ADP	_	_	3	mark	_	_
 2	que	que	SCONJ	_	_	3	mark	_	_
-3	cuento	contar	VERB	_	VerbForm=Inf	11	advcl	_	_
+3	cuento	contar	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	11	advcl	_	_
 4	con	con	ADP	_	_	6	case	_	_
 5	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	det	_	_
 6	servicios	servicio	NOUN	_	Gender=Masc|Number=Plur	3	obl	_	SpaceAfter=No
 7	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
-8	estoy	estar	AUX	_	VerbForm=Inf	11	cop	_	_
+8	estoy	estar	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	11	cop	_	_
 9	mucho	mucho	PRON	_	NumType=Card|PronType=Ind	10	nmod	_	_
 10	más	más	ADV	_	Degree=Cmp	11	advmod	_	_
 11	seguro	seguro	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
@@ -202968,7 +202968,7 @@
 # sent_id = es-train-014-s177
 # text = No puedes dejar de ir si estás por Salou.
 1	No	no	ADV	_	Polarity=Neg	3	advmod	_	_
-2	puedes	poder	AUX	_	VerbForm=Inf	3	aux	_	_
+2	puedes	poder	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	aux	_	_
 3	dejar	dejar	VERB	_	VerbForm=Inf	0	root	_	_
 4	de	de	ADP	_	_	5	mark	_	_
 5	ir	ir	VERB	_	VerbForm=Inf	3	xcomp	_	_
@@ -211292,7 +211292,7 @@
 44	por	por	ADP	_	_	45	case	_	_
 45	allí	allí	ADV	_	_	42	advmod	_	SpaceAfter=No
 46	...	...	PUNCT	_	PunctType=Elip	49	punct	_	_
-47	Son	ser	AUX	_	VerbForm=Inf	49	cop	_	_
+47	Son	ser	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	49	cop	_	_
 48	muy	mucho	ADV	_	_	49	advmod	_	_
 49	majos	majo	ADJ	_	Gender=Masc|Number=Plur	2	parataxis	_	SpaceAfter=No
 50	,	,	PUNCT	_	PunctType=Comm	54	punct	_	_
@@ -226540,7 +226540,7 @@
 11	,	,	PUNCT	_	PunctType=Comm	22	punct	_	_
 12	desde	desde	ADP	_	_	14	mark	_	_
 13	que	que	SCONJ	_	_	14	mark	_	_
-14	llevo	llevar	VERB	_	VerbForm=Inf	22	advcl	_	_
+14	llevo	llevar	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	22	advcl	_	_
 15	a	a	ADP	_	_	17	case	_	_
 16	mis	mi	DET	_	Number=Plur|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	17	det	_	_
 17	perros	perro	NOUN	_	Gender=Masc|Number=Plur	14	obj	_	_
@@ -230057,7 +230057,7 @@
 
 # sent_id = es-train-016-s87
 # text = Quiero responder al comentario que acabo de ver sobre el Hotel Puerta del Camino y en concreto sobre su director, yo he estado en varias ocasiones en ese restaurante y de hecho acompañe a una amiga para que se informara sobre su boda yy su director nos atendió con mucha amabilidad y poniendo todo su cariño e interés por lo que le comentamos.
-1	Quiero	querer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Quiero	querer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	responder	responder	VERB	_	VerbForm=Inf	1	xcomp	_	_
 3-4	al	_	_	_	_	_	_	_	_
 3	a	a	ADP	_	_	5	case	_	_
@@ -238074,7 +238074,7 @@
 
 # sent_id = es-train-016-s344
 # text = Considerado como un "director de cine deliberadamente transgresor y espectacular cuyo trabajo es agasajado por una parte sustancial de la joven generación de críticos de Internet y fans del cine de horror, mientras que rutinariamente rechazado como repulsivo sádico por gran parte de los medios de comunicación" ", Miike hizo Imprint" basado en una historia japonesa de terror, "Bokkee Kyotee", de Shimako Iwai."
-1	Considerado	considerar	VERB	_	VerbForm=Inf	54	acl	_	_
+1	Considerado	considerar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	54	acl	_	_
 2	como	como	SCONJ	_	_	5	case	_	_
 3	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 4	"	"	PUNCT	_	PunctType=Quot	5	punct	_	SpaceAfter=No
@@ -250598,7 +250598,7 @@
 6	desaparece	desaparecer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
 7	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
 8	pero	pero	CCONJ	_	_	9	cc	_	_
-9	vuelve	volver	VERB	_	VerbForm=Inf	6	conj	_	_
+9	vuelve	volver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	_
 10	luego	luego	ADV	_	_	9	advmod	_	_
 11	de	de	ADP	_	_	13	case	_	_
 12	tres	tres	NUM	_	Number=Plur|NumForm=Word|NumType=Card	13	nummod	_	_
@@ -260813,7 +260813,7 @@
 13	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	14	det	_	_
 14	llegada	llegada	NOUN	_	Gender=Fem|Number=Sing	9	obl	_	_
 15	según	según	ADP	_	_	16	mark	_	_
-16	consta	constar	VERB	_	VerbForm=Inf	2	advcl	_	_
+16	consta	constar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	advcl	_	_
 17	en	en	ADP	_	_	19	case	_	_
 18	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
 19	Vicario	Vicario	PROPN	_	Gender=Masc|Number=Sing	16	obl	_	_
@@ -267736,7 +267736,7 @@
 
 # sent_id = es-train-018-s314
 # text = Quería daros las gracias por la maravillosa despedida que nos habéis organizado el pasado fin de semana en Sanxenxo.
-1	Quería	querer	VERB	_	VerbForm=Inf	0	root	_	_
+1	Quería	querer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
 2-3	daros	_	_	_	_	_	_	_	_
 2	dar	dar	VERB	_	VerbForm=Inf	1	xcomp	_	_
 3	os	tú	PRON	_	Case=Dat|Number=Plur|Person=2|PrepCase=Npr|PronType=Prs	2	obl:arg	_	_
@@ -290032,7 +290032,7 @@
 9	con	con	ADP	_	_	10	case	_	_
 10	ellos	él	PRON	_	Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs	6	obl	_	_
 11	y	y	CCONJ	_	_	13	cc	_	_
-12	hemos	haber	AUX	_	VerbForm=Inf	13	aux	_	_
+12	hemos	haber	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	13	aux	_	_
 13	quedado	quedar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	2	conj	_	_
 14	encantados	encantado	ADJ	_	Gender=Masc|Number=Plur|VerbForm=Part	13	xcomp	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
@@ -309732,7 +309732,7 @@
 11	de	de	ADP	_	_	12	mark	_	_
 12	comer	comer	VERB	_	VerbForm=Inf	10	advcl	_	_
 13	y	y	CCONJ	_	_	15	cc	_	_
-14	puedes	poder	AUX	_	VerbForm=Inf	15	aux	_	_
+14	puedes	poder	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	15	aux	_	_
 15	estar	estar	VERB	_	VerbForm=Inf	3	conj	_	_
 16	horas	hora	NOUN	_	Gender=Fem|Number=Plur	15	obl	_	_
 17	y	y	CCONJ	_	_	18	cc	_	_
@@ -312066,7 +312066,7 @@
 5	nada	nada	PRON	_	Number=Sing|PronType=Neg	4	obj	_	_
 6	nuevo	nuevo	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	_
 7	si	si	SCONJ	_	_	8	mark	_	_
-8	digo	decir	VERB	_	VerbForm=Inf	2	advcl	_	_
+8	digo	decir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	advcl	_	_
 9	que	que	SCONJ	_	_	15	mark	_	_
 10	entrar	entrar	VERB	_	VerbForm=Inf	15	csubj	_	_
 11	en	en	ADP	_	_	13	case	_	_
@@ -346305,7 +346305,7 @@
 
 # sent_id = es-train-023-s322
 # text = Incluye géneros del Nuevo Mundo antes incluidos en la tribu Thrinacinae, que se dividió después de estudios filogenéticos moleculares que demostraron que los miembros de la tribu del Viejo Mundo y el Nuevo Mundo no estaban estrechamente relacionados.
-1	Incluye	incluir	VERB	_	VerbForm=Inf	0	root	_	_
+1	Incluye	incluir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	géneros	género	NOUN	_	Gender=Masc|Number=Plur	1	obj	_	_
 3-4	del	_	_	_	_	_	_	_	_
 3	de	de	ADP	_	_	6	case	_	_
@@ -353043,7 +353043,7 @@
 14	armadas	armado	ADJ	_	Gender=Fem|Number=Plur|VerbForm=Part	13	amod	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 16	y	y	CCONJ	_	_	17	cc	_	_
-17	entra	entrar	VERB	_	VerbForm=Inf	10	conj	_	_
+17	entra	entrar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	conj	_	_
 18-19	al	_	_	_	_	_	_	_	_
 18	a	a	ADP	_	_	20	case	_	_
 19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
@@ -370920,7 +370920,7 @@
 12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
 13	no	no	ADV	_	Polarity=Neg	14	advmod	_	_
 14	poder	poder	VERB	_	VerbForm=Inf	17	advcl	_	_
-15	vuelve	volver	VERB	_	VerbForm=Inf	4	conj	_	_
+15	vuelve	volver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
 16	a	a	ADP	_	_	17	mark	_	_
 17-18	aliarse	_	_	_	_	_	_	_	_
 17	aliar	aliar	VERB	_	VerbForm=Inf	15	xcomp	_	_
@@ -373436,7 +373436,7 @@
 19	:	:	PUNCT	_	PunctType=Colo	23	punct	_	_
 20	"	"	PUNCT	_	PunctType=Quot	23	punct	_	SpaceAfter=No
 21	Si	si	SCONJ	_	_	23	mark	_	_
-22	puedes	poder	AUX	_	VerbForm=Inf	23	aux	_	_
+22	puedes	poder	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	23	aux	_	_
 23	sobrevivir	sobrevivir	VERB	_	VerbForm=Inf	5	parataxis	_	_
 24	a	a	ADP	_	_	26	case	_	_
 25	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
@@ -381413,7 +381413,7 @@
 7	datos	dato	NOUN	_	Gender=Masc|Number=Plur	5	nmod	_	SpaceAfter=No
 8	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 9	y	y	CCONJ	_	_	10	cc	_	_
-10	encuentra	encontrar	VERB	_	VerbForm=Inf	2	conj	_	_
+10	encuentra	encontrar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	_
 11	información	información	NOUN	_	Gender=Fem|Number=Sing	10	obj	_	_
 12	sobre	sobre	ADP	_	_	13	case	_	_
 13	Jacob	Jacob	PROPN	_	_	11	nmod	_	_
@@ -391843,7 +391843,7 @@
 15	cultura	cultura	PROPN	_	Gender=Fem|Number=Sing	4	obl	_	_
 16	viajes	viaje	NOUN	_	Gender=Masc|Number=Plur	15	appos	_	_
 17	y	y	CCONJ	_	_	18	cc	_	_
-18	termine	terminar	VERB	_	VerbForm=Inf	4	conj	_	_
+18	termine	terminar	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|Typo=Yes|VerbForm=Fin	4	conj	_	CorrectForm=terminé
 19	realmente	realmente	ADV	_	_	20	advmod	_	_
 20	satisfecho	satisfecho	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	18	xcomp	_	_
 21	y	y	CCONJ	_	_	22	cc	_	_
@@ -392467,7 +392467,7 @@
 18	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	_
 19	resultados	resultado	NOUN	_	Gender=Masc|Number=Plur	17	obj	_	SpaceAfter=No
 20	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
-21	tengo	tener	VERB	_	VerbForm=Inf	3	parataxis	_	_
+21	tengo	tener	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	parataxis	_	_
 22	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
 23	cocina	cocina	NOUN	_	Gender=Fem|Number=Sing	21	obj	_	_
 24	muy	mucho	ADV	_	_	25	advmod	_	_
@@ -397211,7 +397211,7 @@
 1	Carlos	Carlos	PROPN	_	_	2	nsubj	_	_
 2	dice	decir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	que	que	SCONJ	_	_	4	mark	_	_
-4	busca	buscar	VERB	_	VerbForm=Inf	2	ccomp	_	_
+4	busca	buscar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
 5	posicionar	posicionar	VERB	_	VerbForm=Inf	4	xcomp	_	_
 6	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	_
 7	temas	tema	NOUN	_	Gender=Masc|Number=Plur	5	obj	_	_
@@ -423988,7 +423988,7 @@
 
 # sent_id = es-train-028-s359
 # text = Ayudemos a esta intrépida empresaria, tan sobrada de clientes que incluso le molestan y perturban su paz.
-1	Ayudemos	ayudar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Ayudemos	ayudar	VERB	_	Mood=Imp|Number=Plur|Person=1|VerbForm=Fin	0	root	_	_
 2	a	a	ADP	_	_	5	case	_	_
 3	esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
 4	intrépida	intrépido	ADJ	_	Gender=Fem|Number=Sing	5	amod	_	_
