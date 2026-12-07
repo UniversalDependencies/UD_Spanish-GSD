@@ -16615,7 +16615,7 @@
 
 # sent_id = es-train-002-s9
 # text = Sé de buena tinta que esta empresa ha desaparecido.
-1	Sé	saber	VERB	_	Mood=Ind|VerbForm=Fin	0	root	_	_
+1	Sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	de	de	ADP	_	_	4	case	_	_
 3	buena	buen	ADJ	_	Gender=Fem|Number=Sing	4	amod	_	_
 4	tinta	tinta	NOUN	_	Gender=Fem|Number=Sing	1	obl	_	_
@@ -25854,7 +25854,7 @@
 1	Por	por	ADP	_	_	2	case	_	_
 2	favor	favor	NOUN	_	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
 3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
-4	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 5	que	que	SCONJ	_	_	13	mark	_	_
 6	si	si	SCONJ	_	_	8	mark	_	_
 7	Jorge	Jorge	PROPN	_	_	8	nsubj	_	_
@@ -30858,7 +30858,7 @@
 6	estoy	estar	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	cop	_	_
 7	tranquilo	tranquilo	ADJ	_	Gender=Masc|Number=Sing	4	parataxis	_	SpaceAfter=No
 8	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
-9	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
+9	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
 10	que	que	SCONJ	_	_	11	mark	_	_
 11	tengo	tener	VERB	_	VerbForm=Inf	9	ccomp	_	_
 12	mucho	mucho	PRON	_	NumType=Card|PronType=Ind	11	obj	_	_
@@ -45953,7 +45953,7 @@
 # sent_id = es-train-004-s2
 # text = No sé a quién se le ocurrió ni en que tertulia nocturna lo escuchamos, pero entendemos que para alguien que nunca haya visto u oído a Mercyless podría servir como punto de partida para saber por donde van los tiros.
 1	No	no	ADV	_	Polarity=Neg	2	advmod	_	_
-2	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+2	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	a	a	ADP	_	_	4	case	_	_
 4	quién	quién	PRON	_	Number=Sing|PronType=Int	7	obl:arg	_	_
 5	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
@@ -45965,7 +45965,7 @@
 11	tertulia	tertulia	NOUN	_	Gender=Fem|Number=Sing	14	obl	_	_
 12	nocturna	nocturno	ADJ	_	Gender=Fem|Number=Sing	11	amod	_	_
 13	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	14	obj	_	_
-14	escuchamos	escuchar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	conj	_	SpaceAfter=No
+14	escuchamos	escuchar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	7	conj	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 16	pero	pero	CCONJ	_	_	17	cc	_	_
 17	entendemos	entender	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	_
@@ -58246,7 +58246,7 @@
 1	Lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	0	root	_	_
 2	que	que	PRON	_	PronType=Rel	4	obj	_	_
 3	no	no	ADV	_	Polarity=Neg	4	advmod	_	_
-4	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	1	acl:relcl	_	SpaceAfter=No
+4	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	SpaceAfter=No
 5	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
 6	tras	tras	ADP	_	_	8	case	_	_
 7	este	este	DET	_	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	_
@@ -229791,7 +229791,7 @@
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	cine	cine	NOUN	_	Gender=Masc|Number=Sing	3	obl	_	_
 7	en	en	ADP	_	_	8	case	_	_
-8	Sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	obl	_	_
+8	Sé	ser	VERB	_	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	3	obl	_	_
 9	infiel	infiel	ADJ	_	Number=Sing	8	xcomp	_	_
 10	y	y	CCONJ	_	_	12	cc	_	_
 11	no	no	ADV	_	Polarity=Neg	12	advmod	_	_
@@ -250979,7 +250979,7 @@
 
 # sent_id = es-train-017-s271
 # text = Sé que tuvieron hasta un cierre de las autoridades francesas por cuestiones de higiene.
-1	Sé	saber	VERB	_	Mood=Ind|Number=Sing|VerbForm=Fin	0	root	_	_
+1	Sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	que	que	SCONJ	_	_	3	mark	_	_
 3	tuvieron	tener	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	1	ccomp	_	_
 4	hasta	hasta	ADV	_	_	6	advmod	_	_
@@ -336441,7 +336441,7 @@
 # sent_id = es-train-023-s8
 # text = No sé sí es caro porque no he pagado todavía;)
 1	No	no	ADV	_	Polarity=Neg	2	advmod	_	_
-2	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+2	sé	saber	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	sí	si	SCONJ	_	Typo=Yes	5	mark	_	CorrectForm=si
 4	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
 5	caro	caro	ADJ	_	Gender=Masc|Number=Sing	2	ccomp	_	_
