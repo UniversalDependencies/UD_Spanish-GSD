@@ -104979,8 +104979,8 @@
 13	y	y	CCONJ	_	_	16	cc	_	_
 14	solo	sólo	ADV	_	_	16	advmod	_	_
 15	puedo	poder	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	16	aux	_	_
-16-17	agradéceles	_	_	_	_	_	_	_	_
-16	agradéce	agradecer	VERB	_	Typo=Yes|VerbForm=Inf	3	conj	_	CorrectForm=agradecer
+16-17	agradéceles	_	_	_	Typo=Yes	_	_	_	CorrectForm=agradecerles
+16	agradecer	agradecer	VERB	_	VerbForm=Inf	3	conj	_	_
 17	les	él	PRON	_	Case=Dat|Number=Plur|Person=3|PronType=Prs	16	obl:arg	_	_
 18	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	19	det	_	_
 19	servicios	servicio	NOUN	_	Gender=Masc|Number=Plur	16	obj	_	SpaceAfter=No
