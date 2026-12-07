@@ -9610,7 +9610,7 @@
 38	Now	Now	PROPN	_	_	36	amod	_	SpaceAfter=No
 39	»	»	PUNCT	_	PunctType=Quot	36	punct	_	SpaceAfter=No
 40	,	,	PUNCT	_	PunctType=Comm	41	punct	_	_
-41	cover	cover	NOUN	_	VerbForm=Inf	36	appos	_	_
+41	cover	cover	NOUN	_	Gender=Masc|Number=Sing	36	appos	_	_
 42-43	del	_	_	_	_	_	_	_	_
 42	de	de	ADP	_	_	44	case	_	_
 43	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	44	det	_	_
@@ -10767,7 +10767,7 @@
 28	Macintosh	Macintosh	PROPN	_	_	27	flat	_	SpaceAfter=No
 29	,	,	PUNCT	_	PunctType=Comm	31	punct	_	_
 30	o	o	CCONJ	_	_	31	cc	_	_
-31	ext2	ext2	PROPN	_	VerbForm=Inf	23	conj	_	_
+31	ext2	ext2	PROPN	_	_	23	conj	_	_
 32	bajo	bajo	ADP	_	_	33	case	_	_
 33	Linux	Linux	PROPN	_	_	31	nmod	_	SpaceAfter=No
 34	,	,	PUNCT	_	PunctType=Comm	36	punct	_	_
@@ -14857,7 +14857,7 @@
 6	"	"	PUNCT	_	PunctType=Quot	7	punct	_	SpaceAfter=No
 7	Les	él	PRON	_	Case=Dat|Number=Plur|Person=3|PronType=Prs	5	appos	_	_
 8	yeux	yeux	PROPN	_	_	7	flat	_	_
-9	revolver	revolver	PROPN	_	VerbForm=Inf	7	flat	_	SpaceAfter=No
+9	revolver	revolver	PROPN	_	_	7	flat	_	SpaceAfter=No
 10	"	"	PUNCT	_	PunctType=Quot	7	punct	_	_
 11	le	él	PRON	_	Case=Dat|Number=Sing|Person=3|PronType=Prs	12	obl:arg	_	_
 12	eleva	elevar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -17758,7 +17758,7 @@
 # text = Fue ordenado sacerdote el 1 de octubre de 1893.
 1	Fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	aux:pass	_	_
 2	ordenado	ordenar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	0	root	_	_
-3	sacerdote	sacerdote	NOUN	_	VerbForm=Inf	2	xcomp	_	_
+3	sacerdote	sacerdote	NOUN	_	Gender=Masc|Number=Sing	2	xcomp	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	1	1	NUM	_	NumForm=Digit|NumType=Card	3	nmod	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -20440,7 +20440,7 @@
 7	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	línea	línea	NOUN	_	Gender=Fem|Number=Sing	0	root	_	_
 9	de	de	ADP	_	_	10	mark	_	_
-10	bajamar	bajamar	NOUN	_	VerbForm=Inf	8	nmod	_	_
+10	bajamar	bajamar	NOUN	_	Gender=Fem|Number=Sing	8	nmod	_	_
 11	a	a	ADP	_	_	13	case	_	_
 12	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	13	det	_	_
 13	largo	largo	NOUN	_	Gender=Masc|Number=Sing	8	nmod	_	_
@@ -22315,7 +22315,7 @@
 20	pedidos	pedido	NOUN	_	Gender=Masc|Number=Plur	18	nmod	_	_
 21	de	de	ADP	_	_	24	case	_	_
 22	"	"	PUNCT	_	PunctType=Quot	24	punct	_	SpaceAfter=No
-23	per	per	X	_	VerbForm=Inf	24	case	_	_
+23	per	per	X	_	_	24	case	_	_
 24	saltum	saltum	X	_	Gender=Masc|Number=Sing	20	nmod	_	SpaceAfter=No
 25	"	"	PUNCT	_	PunctType=Quot	24	punct	_	_
 26	y	y	CCONJ	_	_	27	cc	_	_
@@ -23317,7 +23317,7 @@
 93	llevan	llevar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	75	advcl	_	_
 94	cañas	caña	NOUN	_	Gender=Fem|Number=Plur	93	obj	_	_
 95	de	de	ADP	_	_	96	mark	_	_
-96	azúcar	azúcar	NOUN	_	VerbForm=Inf	94	nmod	_	_
+96	azúcar	azúcar	NOUN	_	Number=Sing	94	nmod	_	_
 97	con	con	ADP	_	_	98	case	_	_
 98	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	93	obl	_	_
 99	y	y	CCONJ	_	_	100	cc	_	_
@@ -24193,7 +24193,7 @@
 10	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	11	det	_	_
 11	necesario	necesario	NOUN	_	Gender=Masc|Number=Sing	7	nmod	_	_
 12	para	para	ADP	_	_	13	mark	_	_
-13	bebe	bebe	NOUN	_	Typo=Yes|VerbForm=Inf	11	nmod	_	CorrectForm=bebé
+13	bebe	bebe	NOUN	_	Gender=Masc|Number=Sing|Typo=Yes	11	nmod	_	CorrectForm=bebé
 14	y	y	CCONJ	_	_	18	cc	_	_
 15	todo	todo	PRON	_	Gender=Masc|Number=Sing|PronType=Tot	18	nsubj	_	_
 16	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	18	expl:pv	_	_
@@ -25855,7 +25855,7 @@
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
 28	argentino	argentino	NOUN	_	Gender=Masc|Number=Sing	25	obl	_	_
 29	Pablo	Pablo	PROPN	_	_	28	appos	_	_
-30	Aimar	Aimar	PROPN	_	VerbForm=Inf	29	flat	_	_
+30	Aimar	Aimar	PROPN	_	_	29	flat	_	_
 31	como	como	SCONJ	_	_	33	case	_	_
 32	posible	posible	ADJ	_	Number=Sing	33	amod	_	_
 33	pieza	pieza	NOUN	_	Gender=Fem|Number=Sing	25	obl	_	_
@@ -34446,7 +34446,7 @@
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
 28	mejor	mejor	ADJ	_	Degree=Cmp	30	amod	_	_
 29	general	general	ADJ	_	Number=Sing	30	amod	_	_
-30	manager	manager	NOUN	_	VerbForm=Inf	21	obl	_	_
+30	manager	manager	NOUN	_	Gender=Masc|Number=Sing	21	obl	_	_
 31	de	de	ADP	_	_	33	case	_	_
 32	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
 33	NBA	Nba	PROPN	_	_	30	nmod	_	SpaceAfter=No
@@ -35185,7 +35185,7 @@
 
 # sent_id = es-dev-003-s185
 # text = Gondar es una freguesia portuguesa del concelho de Guimarães, con 2,31 km² de superficie y 2.868 habitantes (2001).
-1	Gondar	Gondar	PROPN	_	VerbForm=Inf	4	nsubj	_	_
+1	Gondar	Gondar	PROPN	_	_	4	nsubj	_	_
 2	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
 3	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
 4	freguesia	freguesia	NOUN	_	Gender=Fem|Number=Sing	0	root	_	_
@@ -36151,7 +36151,7 @@
 
 # sent_id = es-dev-003-s220
 # text = Þorgnýr le dijo a Erico de juntar el ganado y atarlos con lanzas y espadas.
-1	Þorgnýr	Þorgnýr	PROPN	_	VerbForm=Inf	3	nsubj	_	_
+1	Þorgnýr	Þorgnýr	PROPN	_	_	3	nsubj	_	_
 2	le	él	PRON	_	Case=Dat|Number=Sing|Person=3|PronType=Prs	3	expl	_	_
 3	dijo	decir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	a	a	ADP	_	_	5	case	_	_

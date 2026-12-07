@@ -14723,7 +14723,7 @@
 12	de	de	ADP	_	_	13	case	_	_
 13	Canadá	Canadá	PROPN	_	_	10	nmod	_	_
 14	ofrecen	ofrecer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-15	lobster	lobster	PROPN	_	VerbForm=Inf	14	obj	_	_
+15	lobster	lobster	PROPN	_	_	14	obj	_	_
 16	rolls	rolls	PROPN	_	Gender=Masc|Number=Sing	15	flat	_	_
 17	en	en	ADP	_	_	19	case	_	_
 18	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	19	det	_	_
@@ -17467,7 +17467,7 @@
 31	lema	lema	NOUN	_	Gender=Masc|Number=Sing	28	nmod	_	_
 32	"	"	PUNCT	_	PunctType=Quot	33	punct	_	SpaceAfter=No
 33	I	I	PROPN	_	_	31	appos	_	_
-34	belong	belong	PROPN	_	VerbForm=Inf	33	flat	_	_
+34	belong	belong	PROPN	_	_	33	flat	_	_
 35	to	to	PROPN	_	_	33	flat	_	_
 36	Jesus	Jesus	PROPN	_	_	33	flat	_	SpaceAfter=No
 37	"	"	PUNCT	_	PunctType=Quot	33	punct	_	_
@@ -19176,7 +19176,7 @@
 
 # sent_id = es-train-002-s100
 # text = Oecomys speciosus es una especie de roedor de la familia Cricetidae.
-1	Oecomys	Oecomy	PROPN	_	VerbForm=Inf	5	nsubj	_	_
+1	Oecomys	Oecomy	PROPN	_	_	5	nsubj	_	_
 2	speciosus	speciosu	PROPN	_	Number=Plur	1	appos	_	_
 3	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
 4	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
@@ -20115,7 +20115,7 @@
 22	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	23	expl:pv	_	_
 23	llevaban	llevar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	14	acl:relcl	_	_
 24	a	a	ADP	_	_	25	mark	_	_
-25	cabo	cabo	NOUN	_	VerbForm=Inf	23	obl	_	_
+25	cabo	cabo	NOUN	_	Gender=Masc|Number=Sing	23	obl	_	_
 26	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	27	det	_	_
 27	postulados	postulado	NOUN	_	Gender=Masc|Number=Plur	23	nsubj	_	_
 28	educativos	educativo	ADJ	_	Gender=Masc|Number=Plur	27	amod	_	_
@@ -28473,7 +28473,7 @@
 40	a	a	ADP	_	_	43	case	_	_
 41	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	43	det	_	_
 42	santo	santo	ADJ	_	Gender=Masc|Number=Sing	43	amod	_	_
-43	fakir	fakir	NOUN	_	VerbForm=Inf	39	obl:arg	_	_
+43	fakir	fakir	NOUN	_	Gender=Masc|Number=Sing	39	obl:arg	_	_
 44	en	en	ADP	_	_	45	case	_	_
 45	honor	honor	NOUN	_	Gender=Masc|Number=Sing	39	obl	_	_
 46	a	a	ADP	_	_	48	case	_	_
@@ -33032,7 +33032,7 @@
 2	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
 3	All	All	PROPN	_	_	0	root	_	_
 4	-	-	PUNCT	_	PunctType=Dash	5	punct	_	_
-5	Star	Star	PROPN	_	VerbForm=Inf	3	appos	_	_
+5	Star	Star	PROPN	_	_	3	appos	_	_
 6	en	en	ADP	_	_	8	case	_	_
 7	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	California	California	PROPN	_	_	3	nmod	_	_
@@ -43821,7 +43821,7 @@
 29	inventor	inventor	NOUN	_	Gender=Masc|Number=Sing	24	nmod	_	_
 30	de	de	ADP	_	_	31	case	_	_
 31	Manchester	Manchester	PROPN	_	_	29	nmod	_	_
-32	Sir	Sir	PROPN	_	VerbForm=Inf	29	appos	_	_
+32	Sir	Sir	PROPN	_	_	29	appos	_	_
 33	Joseph	Joseph	PROPN	_	_	32	flat	_	_
 34	Whitworth	Whitworth	PROPN	_	_	32	flat	_	SpaceAfter=No
 35	.	.	PUNCT	_	PunctType=Peri	18	punct	_	_
@@ -45027,7 +45027,7 @@
 
 # sent_id = es-train-003-s473
 # text = Corpse paint o corpsepaint es un estilo de maquillaje usado más que todo por los músicos de black metal en el que se emplean maquillaje principalmente con los colores blanco y negro.
-1	Corpse	Corpse	PROPN	_	VerbForm=Inf	7	nsubj	_	_
+1	Corpse	Corpse	PROPN	_	_	7	nsubj	_	_
 2	paint	paint	PROPN	_	Gender=Masc|Number=Sing	1	flat	_	_
 3	o	o	CCONJ	_	_	4	cc	_	_
 4	corpsepaint	corpsepaint	PROPN	_	Gender=Masc|Number=Sing	1	conj	_	_
@@ -46392,7 +46392,7 @@
 
 # sent_id = es-train-004-s15
 # text = Valverde de Valdelacasa es un municipio de la comarca de la Sierra de Béjar, en la provincia de Salamanca, Castilla y León, España.
-1	Valverde	Valverde	PROPN	_	VerbForm=Inf	6	nsubj	_	_
+1	Valverde	Valverde	PROPN	_	_	6	nsubj	_	_
 2	de	de	ADP	_	_	3	case	_	_
 3	Valdelacasa	Valdelacasa	PROPN	_	_	1	nmod	_	_
 4	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
@@ -50061,7 +50061,7 @@
 28	,	,	PUNCT	_	PunctType=Comm	30	punct	_	_
 29	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	30	det	_	_
 30	ceviche	ceviche	NOUN	_	Gender=Fem|Number=Sing	27	conj	_	_
-31	ohmar	ohmar	PROPN	_	VerbForm=Inf	30	appos	_	SpaceAfter=No
+31	ohmar	ohmar	PROPN	_	_	30	appos	_	SpaceAfter=No
 32	,	,	PUNCT	_	PunctType=Comm	35	punct	_	_
 33	y	y	CCONJ	_	_	35	cc	_	_
 34	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	36	det	_	_
@@ -52528,7 +52528,7 @@
 5	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	_	_
 6	torneos	torneo	NOUN	_	Gender=Masc|Number=Plur	3	nmod	_	_
 7	fuesen	ser	AUX	_	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	8	cop	_	_
-8	online	online	X	_	VerbForm=Inf	11	advcl	_	_
+8	online	online	X	_	_	11	advcl	_	_
 9	otro	otro	DET	_	Gender=Masc|Number=Sing|PronType=Ind	10	det	_	_
 10	gallo	gallo	NOUN	_	Gender=Masc|Number=Sing	11	nsubj	_	_
 11	cantaría	cantar	VERB	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No
@@ -53936,7 +53936,7 @@
 17	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
 18	stan	star	PROPN	_	Number=Plur	15	conj	_	_
 19	&	&	PROPN	_	_	18	flat	_	_
-20	oliver	oliver	PROPN	_	VerbForm=Inf	18	flat	_	SpaceAfter=No
+20	oliver	oliver	PROPN	_	_	18	flat	_	SpaceAfter=No
 21	,	,	PUNCT	_	PunctType=Comm	22	punct	_	_
 22	Huesito	Huesito	PROPN	_	Gender=Masc|Number=Sing	15	conj	_	_
 23	Caracú	Caracú	PROPN	_	_	22	flat	_	SpaceAfter=No
@@ -55070,7 +55070,7 @@
 35	cuáles	cuál	PRON	_	Number=Plur|PronType=Int	38	nsubj	_	_
 36	no	no	ADV	_	Polarity=Neg	38	advmod	_	_
 37	son	ser	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	38	cop	_	_
-38	casher	casher	PROPN	_	VerbForm=Inf	27	conj	_	_
+38	casher	casher	PROPN	_	_	27	conj	_	_
 39	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	43	punct	_	SpaceAfter=No
 40	estos	este	DET	_	Gender=Masc|Number=Plur|PronType=Dem	41	det	_	_
 41	últimos	último	ADJ	_	Gender=Masc|Number=Plur	43	nsubj	_	_
@@ -56612,7 +56612,7 @@
 48	,	,	PUNCT	_	PunctType=Comm	49	punct	_	_
 49	caseros	casero	ADJ	_	Gender=Masc|Number=Plur	44	appos	_	_
 50	y	y	CCONJ	_	_	52	cc	_	_
-51	super	super	X	_	VerbForm=Inf	52	dep	_	_
+51	super	super	X	_	_	52	dep	_	_
 52	baratos	barato	ADJ	_	Gender=Masc|Number=Plur	49	conj	_	SpaceAfter=No
 53	!	!	PUNCT	_	PunctSide=Fin|PunctType=Excl	49	punct	_	_
 
@@ -61848,7 +61848,7 @@
 25	que	que	PRON	_	PronType=Rel	26	obj	_	_
 26	llevaron	llevar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	24	acl:relcl	_	_
 27	a	a	ADP	_	_	28	mark	_	_
-28	cabo	cabo	NOUN	_	VerbForm=Inf	26	obl	_	_
+28	cabo	cabo	NOUN	_	Gender=Masc|Number=Sing	26	obl	_	_
 29	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	30	det	_	_
 30	hermanos	hermano	NOUN	_	Gender=Masc|Number=Plur	26	nsubj	_	_
 31	Jakob	Jakob	PROPN	_	_	30	appos	_	_
@@ -66221,7 +66221,7 @@
 3	de	de	ADP	_	_	6	mark	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 5	dicho	dicho	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	6	amod	_	_
-6	logar	logar	NOUN	_	VerbForm=Inf	2	nmod	_	_
+6	logar	logar	NOUN	_	Gender=Masc|Number=Sing	2	nmod	_	_
 7	vale	valer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 8	en	en	ADP	_	_	10	case	_	_
 9	todas	todo	DET	_	Gender=Fem|Number=Plur|PronType=Tot	10	det	_	_
@@ -67681,7 +67681,7 @@
 18	resulta	resultar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
 19	que	que	SCONJ	_	_	22	mark	_	_
 20	son	ser	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	_
-21	super	super	X	_	VerbForm=Inf	22	dep	_	_
+21	super	super	X	_	_	22	dep	_	_
 22	majos	majo	ADJ	_	Gender=Masc|Number=Plur	18	csubj	_	_
 23	y	y	CCONJ	_	_	24	cc	_	_
 24	tienen	tener	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	conj	_	_
@@ -75003,7 +75003,7 @@
 8	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
 9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	nsubj	_	_
 10	de	de	ADP	_	_	11	mark	_	_
-11	postventa	postventa	NOUN	_	VerbForm=Inf	9	nmod	_	_
+11	postventa	postventa	NOUN	_	Gender=Fem|Number=Sing	9	nmod	_	_
 12	mucho	mucho	PRON	_	NumType=Card|PronType=Ind	13	nmod	_	_
 13	mejor	mejor	ADJ	_	Degree=Cmp|Number=Sing	0	root	_	SpaceAfter=No
 14	.	.	PUNCT	_	PunctType=Peri	13	punct	_	_
@@ -90417,7 +90417,7 @@
 
 # sent_id = es-train-006-s460
 # text = Youssef El - Arabi, actua normalmente de delantero o mediapunta, jugo desde que empezó en las categorías inferiores del Stade Malherbe Caen y tres años en el primer equipo de este club de la ligue 1 Orange de Francia, jugando la temporada 2011-2012 en el Al Hilal de Arabia Saudita.
-1	Youssef	Youssef	PROPN	_	VerbForm=Inf	6	nsubj	_	_
+1	Youssef	Youssef	PROPN	_	_	6	nsubj	_	_
 2	El	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	flat	_	_
 3	-	-	PUNCT	_	PunctType=Dash	4	punct	_	_
 4	Arabi	Arabi	PROPN	_	_	1	flat	_	SpaceAfter=No
@@ -91600,7 +91600,7 @@
 66	,	,	PUNCT	_	PunctType=Comm	74	punct	_	_
 67	que	que	SCONJ	_	_	74	mark	_	_
 68	en	en	ADP	_	_	69	mark	_	_
-69	recompensa	recompensa	NOUN	_	VerbForm=Inf	74	obl	_	_
+69	recompensa	recompensa	NOUN	_	Gender=Fem|Number=Sing	74	obl	_	_
 70	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	71	det	_	_
 71	duque	duque	NOUN	_	Gender=Masc|Number=Sing	74	nsubj	_	_
 72	Francisco	Francisco	PROPN	_	_	71	appos	_	_
@@ -92221,7 +92221,7 @@
 
 # sent_id = es-train-007-s16
 # text = Sir Leslie Ward (21 de noviembre de 1851 – 15 de mayo de 1922) fue un retratista y caricaturista británico.
-1	Sir	Sir	PROPN	_	VerbForm=Inf	19	nsubj	_	_
+1	Sir	Sir	PROPN	_	_	19	nsubj	_	_
 2	Leslie	Leslie	PROPN	_	_	1	flat	_	_
 3	Ward	Ward	PROPN	_	_	1	flat	_	_
 4	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	5	punct	_	SpaceAfter=No
@@ -95368,7 +95368,7 @@
 34	aceptar	aceptar	VERB	_	VerbForm=Inf	30	advcl	_	_
 35	ser	ser	AUX	_	VerbForm=Inf	36	aux:pass	_	_
 36	nombrado	nombrar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	34	xcomp	_	_
-37	zar	zar	NOUN	_	VerbForm=Inf	36	xcomp	_	SpaceAfter=No
+37	zar	zar	NOUN	_	Gender=Masc|Number=Sing	36	xcomp	_	SpaceAfter=No
 38	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
 
 # sent_id = es-train-007-s116
@@ -95588,7 +95588,7 @@
 
 # sent_id = es-train-007-s123
 # text = Oskar Reinhart nació en el seno de una familia acomodada de Winterthur, coleccionista de arte.
-1	Oskar	Oskar	PROPN	_	VerbForm=Inf	3	nsubj	_	_
+1	Oskar	Oskar	PROPN	_	_	3	nsubj	_	_
 2	Reinhart	Reinhart	PROPN	_	_	1	flat	_	_
 3	nació	nacer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	en	en	ADP	_	_	6	case	_	_
@@ -113357,7 +113357,7 @@
 6	receptor	receptor	NOUN	_	Gender=Masc|Number=Sing	4	nmod	_	_
 7	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	9	punct	_	SpaceAfter=No
 8	wide	wide	X	_	Number=Sing|Person=3	9	amod	_	_
-9	receiver	receiver	X	_	VerbForm=Inf	4	appos	_	SpaceAfter=No
+9	receiver	receiver	X	_	_	4	appos	_	SpaceAfter=No
 10	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	9	punct	_	_
 11	con	con	ADP	_	_	14	case	_	_
 12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
@@ -121407,7 +121407,7 @@
 19	pudo	poder	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	20	aux	_	_
 20	llevar	llevar	VERB	_	VerbForm=Inf	0	root	_	_
 21	a	a	ADP	_	_	22	mark	_	_
-22	cabo	cabo	NOUN	_	VerbForm=Inf	20	obl	_	_
+22	cabo	cabo	NOUN	_	Gender=Masc|Number=Sing	20	obl	_	_
 23	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
 24	enorme	enorme	ADJ	_	Number=Sing	25	amod	_	_
 25	obra	obra	NOUN	_	Gender=Fem|Number=Sing	20	obj	_	_
@@ -131989,7 +131989,7 @@
 25	parecen	parecer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	_
 26	echar	echar	VERB	_	VerbForm=Inf	25	xcomp	_	_
 27	más	más	ADV	_	Degree=Cmp	28	advmod	_	_
-28	leña	echar_leña	NOUN	_	VerbForm=Inf	26	obj	_	_
+28	leña	echar_leña	NOUN	_	Gender=Fem|Number=Sing	26	obj	_	_
 29-30	al	_	_	_	_	_	_	_	_
 29	a	a	ADP	_	_	31	case	_	_
 30	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
@@ -134261,7 +134261,7 @@
 25	video	vídeo	NOUN	_	Gender=Masc|Number=Sing|Typo=Yes	17	obl	_	CorrectForm=vídeo|SpaceAfter=No
 26	,	,	PUNCT	_	PunctType=Comm	28	punct	_	_
 27	principalmente	principalmente	ADV	_	_	28	advmod	_	_
-28	videoarte	videoarte	NOUN	_	VerbForm=Inf	25	appos	_	SpaceAfter=No
+28	videoarte	videoarte	NOUN	_	Gender=Masc|Number=Sing	25	appos	_	SpaceAfter=No
 29	,	,	PUNCT	_	PunctType=Comm	30	punct	_	_
 30	videocreación	videocreación	NOUN	_	Gender=Fem|Number=Sing	28	conj	_	SpaceAfter=No
 31	,	,	PUNCT	_	PunctType=Comm	32	punct	_	_
@@ -135445,7 +135445,7 @@
 64	que	que	PRON	_	PronType=Rel	65	nsubj	_	_
 65	lleve	llevar	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	63	acl:relcl	_	_
 66	a	a	ADP	_	_	67	mark	_	_
-67	cabo	cabo	NOUN	_	VerbForm=Inf	65	obl	_	_
+67	cabo	cabo	NOUN	_	Gender=Masc|Number=Sing	65	obl	_	_
 68	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	69	det	_	_
 69	obras	obra	NOUN	_	Gender=Fem|Number=Plur	65	obj	_	_
 70	civiles	civil	ADJ	_	Number=Plur	69	amod	_	_
@@ -140602,7 +140602,7 @@
 # text = Una tienda super reconocida en Tacoronte, siempre con mucha calidad y grandes marcas.
 1	Una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
 2	tienda	tienda	NOUN	_	Gender=Fem|Number=Sing	0	root	_	_
-3	super	super	X	_	VerbForm=Inf	4	dep	_	_
+3	super	super	X	_	_	4	dep	_	_
 4	reconocida	reconocido	ADJ	_	Gender=Fem|Number=Sing|VerbForm=Part	2	amod	_	_
 5	en	en	ADP	_	_	6	case	_	_
 6	Tacoronte	Tacoronte	PROPN	_	_	4	nmod	_	SpaceAfter=No
@@ -143866,7 +143866,7 @@
 16	donde	donde	ADV	_	PronType=Rel	21	advmod	_	_
 17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
 18	kit	kit	NOUN	_	Gender=Masc|Number=Sing	21	nsubj	_	_
-19	car	car	PROPN	_	VerbForm=Inf	18	appos	_	_
+19	car	car	PROPN	_	_	18	appos	_	_
 20	era	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	21	cop	_	_
 21	atractivo	atractivo	ADJ	_	Gender=Masc|Number=Sing	12	acl:relcl	_	_
 22	para	para	ADP	_	_	24	case	_	_
@@ -156487,7 +156487,7 @@
 21	de	de	ADP	_	_	22	case	_	_
 22	Mies	Mies	PROPN	_	_	20	nmod	_	_
 23	van	ir	PROPN	_	Number=Plur	22	flat	_	_
-24	der	der	PROPN	_	VerbForm=Inf	22	flat	_	_
+24	der	der	PROPN	_	_	22	flat	_	_
 25	Rohe	rohe	NOUN	_	_	22	flat	_	_
 26	"	"	PUNCT	_	PunctType=Quot	29	punct	_	SpaceAfter=No
 27	menos	menos	PRON	_	Degree=Cmp|NumType=Card|PronType=Ind	29	nsubj	_	_
@@ -158860,7 +158860,7 @@
 7	de	de	ADP	_	_	10	mark	_	_
 8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
 9	safety	safety	NOUN	_	Gender=Masc|Number=Sing	10	compound	_	_
-10	car	car	NOUN	_	VerbForm=Inf	6	nmod	_	_
+10	car	car	NOUN	_	Gender=Masc|Number=Sing	6	nmod	_	_
 11	para	para	ADP	_	_	12	mark	_	_
 12	entrar	entrar	VERB	_	VerbForm=Inf	0	root	_	_
 13	y	y	CCONJ	_	_	16	cc	_	_
@@ -159250,7 +159250,7 @@
 65	siempre	siempre	ADV	_	_	66	advmod	_	_
 66	excepcional	excepcional	ADJ	_	Number=Sing	63	appos	_	_
 67	y	y	CCONJ	_	_	68	cc	_	_
-68	avant	avant	X	_	VerbForm=Inf	66	conj	_	_
+68	avant	avant	X	_	_	66	conj	_	_
 69	-	-	PUNCT	_	PunctType=Dash	70	punct	_	_
 70	garde	garde	X	_	Gender=Masc|Number=Sing	68	dep	_	SpaceAfter=No
 71	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	66	punct	_	SpaceAfter=No
@@ -159663,7 +159663,7 @@
 24	guerra	guerra	NOUN	_	Gender=Fem|Number=Sing	22	nmod	_	_
 25	de	de	ADP	_	_	27	mark	_	_
 26	previsibles	previsible	ADJ	_	Number=Plur	27	amod	_	_
-27	after	after	X	_	VerbForm=Inf	22	nmod	_	_
+27	after	after	X	_	_	22	nmod	_	_
 28	offices	offiz	X	_	Gender=Fem|Number=Plur	27	dep	_	SpaceAfter=No
 29	,	,	PUNCT	_	PunctType=Comm	34	punct	_	_
 30	que	que	PRON	_	PronType=Rel	34	nsubj	_	_
@@ -160897,7 +160897,7 @@
 
 # sent_id = es-train-011-s315
 # text = Sauron a cambio se convirtió en un villano más poderoso, pero desapareció después de que John Sublime lanzó un ataque contra Arma X, y el grupo tuvo que pasar a la clandestinidad.
-1	Sauron	Sauron	PROPN	_	VerbForm=Inf	5	nsubj	_	_
+1	Sauron	Sauron	PROPN	_	_	5	nsubj	_	_
 2	a	a	ADP	_	_	3	case	_	_
 3	cambio	cambio	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	_
 4	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:pv	_	_
@@ -169767,7 +169767,7 @@
 22	servicio	servicio	NOUN	_	Gender=Masc|Number=Sing	21	obj	_	_
 23	gratuito	gratuito	ADJ	_	Gender=Masc|Number=Sing	22	amod	_	_
 24	de	de	ADP	_	_	25	mark	_	_
-25	transfer	transfer	X	_	VerbForm=Inf	22	nmod	_	_
+25	transfer	transfer	X	_	_	22	nmod	_	_
 26-27	al	_	_	_	_	_	_	_	_
 26	a	a	ADP	_	_	28	case	_	_
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
@@ -171836,7 +171836,7 @@
 9	les	él	PRON	_	Case=Dat|Number=Plur|Person=3|PronType=Prs	10	obl:arg	_	_
 10	denomina	denominar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 11	"	"	PUNCT	_	PunctType=Quot	12	punct	_	SpaceAfter=No
-12	rover	rover	NOUN	_	VerbForm=Inf	10	xcomp	_	SpaceAfter=No
+12	rover	rover	NOUN	_	Gender=Masc|Number=Sing	10	xcomp	_	SpaceAfter=No
 13	"	"	PUNCT	_	PunctType=Quot	12	punct	_	SpaceAfter=No
 14	.	.	PUNCT	_	PunctType=Peri	10	punct	_	_
 
@@ -180277,7 +180277,7 @@
 
 # sent_id = es-train-012-s447
 # text = Edgar Luna Pozos debutó en las artes marciales mixtas el 5 de mayo de 2003 con la promoción DEEP en el evento DEEP 9th Impact realizado en el Korakuen Hall de Tokio, Japón, perdiendo frente al japonés Hikaru Sato por sumisión.
-1	Edgar	Edgar	PROPN	_	VerbForm=Inf	4	nsubj	_	_
+1	Edgar	Edgar	PROPN	_	_	4	nsubj	_	_
 2	Luna	Luna	PROPN	_	Gender=Fem|Number=Sing	1	flat	_	_
 3	Pozos	Pozos	PROPN	_	_	1	flat	_	_
 4	debutó	debutar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -181580,7 +181580,7 @@
 # sent_id = es-train-012-s490
 # text = Fue discípulo aventajado del gran parodista Salvador María Granés, tan ingenioso como él, o casi, pero más fecundo.
 1	Fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	cop	_	_
-2	discípulo	discípulo	NOUN	_	VerbForm=Inf	0	root	_	_
+2	discípulo	discípulo	NOUN	_	Gender=Masc|Number=Sing	0	root	_	_
 3	aventajado	aventajado	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	2	amod	_	_
 4-5	del	_	_	_	_	_	_	_	_
 4	de	de	ADP	_	_	7	case	_	_
@@ -183643,7 +183643,7 @@
 7	como	como	SCONJ	_	_	8	case	_	_
 8	kapellmeister	kapellmeister	NOUN	_	_	6	nmod	_	_
 9	presentó	presentar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
-10	estherpaula	estherpaular	PROPN	_	VerbForm=Inf	9	nsubj	_	_
+10	estherpaula	estherpaular	PROPN	_	_	9	nsubj	_	_
 11	por	por	ADP	_	_	13	case	_	_
 12	primera	primero	ADJ	_	Gender=Fem|Number=Sing|NumType=Ord	13	amod	_	_
 13	vez	vez	NOUN	_	Gender=Fem|Number=Sing	9	obl	_	_
@@ -186756,7 +186756,7 @@
 
 # sent_id = es-train-013-s166
 # text = Jennifer Hawkins (n. 22 de diciembre de 1983) es una reina de belleza australiana, modelo y presentadora de televisión, mejor conocida por haber ganado el título de Miss Universo 2004 y más recientemente por ser la imagen de la tienda por departamento australiana Myer.
-1	Jennifer	Jennifer	PROPN	_	VerbForm=Inf	13	nsubj	_	_
+1	Jennifer	Jennifer	PROPN	_	_	13	nsubj	_	_
 2	Hawkins	Hawkins	PROPN	_	_	1	flat	_	_
 3	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	5	punct	_	SpaceAfter=No
 4	n.	n.	X	_	_	5	dep	_	_
@@ -193522,7 +193522,7 @@
 63	hizo	hacer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	53	conj	_	_
 64	reconocer	reconocer	VERB	_	VerbForm=Inf	63	xcomp	_	_
 65	como	como	SCONJ	_	_	66	mark	_	_
-66	emir	emir	NOUN	_	VerbForm=Inf	64	obl	_	_
+66	emir	emir	NOUN	_	Gender=Masc|Number=Sing	64	obl	_	_
 67	manifestando	manifestar	VERB	_	VerbForm=Ger	63	advcl	_	_
 68	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	69	det	_	_
 69	pretensiones	pretensión	NOUN	_	Gender=Fem|Number=Plur	67	obj	_	_
@@ -194564,7 +194564,7 @@
 
 # sent_id = es-train-013-s414
 # text = Hakkar se vengó corrompiendo a Ysera con su poder.
-1	Hakkar	Hakkar	PROPN	_	VerbForm=Inf	3	nsubj	_	_
+1	Hakkar	Hakkar	PROPN	_	_	3	nsubj	_	_
 2	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
 3	vengó	vengar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	corrompiendo	corromper	VERB	_	VerbForm=Ger	3	advcl	_	_
@@ -197374,7 +197374,7 @@
 20	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
 21	versión	versión	NOUN	_	Gender=Fem|Number=Sing	17	nmod	_	_
 22	para	para	ADP	_	_	23	mark	_	_
-23	iPhone	Iphone	PROPN	_	VerbForm=Inf	21	nmod	_	SpaceAfter=No
+23	iPhone	Iphone	PROPN	_	_	21	nmod	_	SpaceAfter=No
 24	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
 25	pero	pero	CCONJ	_	_	27	cc	_	_
 26	obviamente	obviamente	ADV	_	_	27	advmod	_	_
@@ -198242,7 +198242,7 @@
 9	ex	ex	X	_	_	10	dep	_	_
 10	Boca	Boca	PROPN	_	_	12	nsubj	_	_
 11	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
-12	volante	volante	NOUN	_	VerbForm=Inf	1	advcl	_	_
+12	volante	volante	NOUN	_	Gender=Masc|Number=Sing	1	advcl	_	_
 13	por	por	ADP	_	_	14	case	_	_
 14	naturaleza	naturaleza	NOUN	_	Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
 15	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
@@ -199982,7 +199982,7 @@
 11	he	haber	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	aux	_	_
 12	necesitado	necesitar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	conj	_	_
 13	tener	tener	VERB	_	VerbForm=Inf	12	xcomp	_	_
-14	charlas	char	NOUN	_	VerbForm=Inf	13	obj	_	_
+14	charlas	char	NOUN	_	Gender=Fem|Number=Plur	13	obj	_	_
 15	individuales	individual	ADJ	_	Number=Plur	14	amod	_	_
 16	con	con	ADP	_	_	17	case	_	_
 17	ninguno	ninguno	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	14	nmod	_	_
@@ -200784,7 +200784,7 @@
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	etmoides	etmoid	NOUN	_	_	2	obl	_	_
 6	y	y	CCONJ	_	_	7	cc	_	_
-7	maxilar	maxilar	PROPN	_	VerbForm=Inf	5	conj	_	_
+7	maxilar	maxilar	PROPN	_	_	5	conj	_	_
 8	superior	superior	ADJ	_	Number=Sing	7	amod	_	_
 9	por	por	ADP	_	_	10	case	_	_
 10	arriba	arriba	ADV	_	_	5	advmod	_	SpaceAfter=No
@@ -201124,7 +201124,7 @@
 
 # sent_id = es-train-014-s120
 # text = Silver es un erizo blanco - plateado de 15 años nacido el 2 de marzo, tiene un curioso peinado y ojos dorados.
-1	Silver	Silver	PROPN	_	VerbForm=Inf	4	nsubj	_	_
+1	Silver	Silver	PROPN	_	_	4	nsubj	_	_
 2	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
 3	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
 4	erizo	erizo	NOUN	_	Gender=Masc|Number=Sing	0	root	_	_
@@ -215309,7 +215309,7 @@
 7	haya	haber	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	csubj	_	_
 8	leche	leche	NOUN	_	Gender=Fem|Number=Sing	7	obj	_	_
 9	y	y	CCONJ	_	_	10	cc	_	_
-10	azúcar	azúcar	NOUN	_	VerbForm=Inf	8	conj	_	_
+10	azúcar	azúcar	NOUN	_	Number=Sing	8	conj	_	_
 11	para	para	ADP	_	_	12	mark	_	_
 12	tener	tener	VERB	_	VerbForm=Inf	7	advcl	_	_
 13	algo	algo	PRON	_	Number=Sing|PronType=Ind	12	obj	_	_
@@ -217931,7 +217931,7 @@
 28	no	no	ADV	_	Polarity=Neg	29	advmod	_	_
 29	lleven	llevar	VERB	_	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	_
 30	a	a	ADP	_	_	31	mark	_	_
-31	cabo	cabo	NOUN	_	VerbForm=Inf	29	obl	_	_
+31	cabo	cabo	NOUN	_	Gender=Masc|Number=Sing	29	obl	_	_
 32	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	34	det	_	_
 33	malvados	malvado	ADJ	_	Gender=Masc|Number=Plur	34	amod	_	_
 34	planes	plan	NOUN	_	Gender=Masc|Number=Plur	29	obj	_	SpaceAfter=No
@@ -221245,7 +221245,7 @@
 37	heredado	heredar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	30	acl:relcl	_	SpaceAfter=No
 38	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	28	punct	_	_
 39	y	y	CCONJ	_	_	40	cc	_	_
-40	sir	sir	NOUN	_	VerbForm=Inf	23	conj	_	_
+40	sir	sir	NOUN	_	Gender=Masc|Number=Sing	23	conj	_	_
 41	John	John	PROPN	_	_	40	appos	_	_
 42	Chandos	Chandos	PROPN	_	_	41	flat	_	SpaceAfter=No
 43	,	,	PUNCT	_	PunctType=Comm	45	punct	_	_
@@ -226912,7 +226912,7 @@
 
 # sent_id = es-train-015-s474
 # text = César Pérez Vivas es uno de los políticos más críticos del gobierno del Presidente de la República, Hugo Chávez.
-1	César	César	PROPN	_	VerbForm=Inf	5	nsubj	_	_
+1	César	César	PROPN	_	_	5	nsubj	_	_
 2	Pérez	Pérez	PROPN	_	_	1	flat	_	_
 3	Vivas	Vivas	PROPN	_	_	1	flat	_	_
 4	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
@@ -227164,7 +227164,7 @@
 27	ella	él	PRON	_	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	37	obl	_	SpaceAfter=No
 28	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
 29	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	30	det	_	_
-30	avatar	avatar	NOUN	_	VerbForm=Inf	37	nsubj	_	SpaceAfter=No
+30	avatar	avatar	NOUN	_	Gender=Masc|Number=Sing	37	nsubj	_	SpaceAfter=No
 31	,	,	PUNCT	_	PunctType=Comm	33	punct	_	_
 32	'	'	PUNCT	_	PunctType=Quot	33	punct	_	SpaceAfter=No
 33	Alicia	Alicia	PROPN	_	_	30	appos	_	_
@@ -230974,7 +230974,7 @@
 14	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 15	esperando	esperar	VERB	_	VerbForm=Ger	11	advcl	_	_
 16	que	que	SCONJ	_	_	19	mark	_	_
-17	Peter	Peter	PROPN	_	VerbForm=Inf	19	nsubj	_	_
+17	Peter	Peter	PROPN	_	_	19	nsubj	_	_
 18	la	él	PRON	_	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	19	obj	_	_
 19	detenga	detener	VERB	_	Mood=Ind|Number=Sing|VerbForm=Fin	15	ccomp	_	_
 20	y	y	CCONJ	_	_	22	cc	_	_
@@ -234730,7 +234730,7 @@
 # sent_id = es-train-016-s231
 # text = Sveriges runinskrifter (en español: inscripciones rúnicas suecas, ISSN 0562-8016) es un catálogo de inscripciones rúnicas encontradas en las distintas provincias de Suecia.
 1	Sveriges	Sveriges	PROPN	_	_	2	amod	_	_
-2	runinskrifter	runinskrifter	PROPN	_	VerbForm=Inf	16	nsubj	_	_
+2	runinskrifter	runinskrifter	PROPN	_	_	16	nsubj	_	_
 3	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	7	punct	_	SpaceAfter=No
 4	en	en	ADP	_	_	5	case	_	_
 5	español	español	NOUN	_	Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
@@ -244856,7 +244856,7 @@
 23	rebajar	rebajar	VERB	_	VerbForm=Inf	21	advcl	_	_
 24	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	23	expl:pv	_	_
 25	a	a	ADP	_	_	26	mark	_	_
-26	protocolos	protocolo	NOUN	_	VerbForm=Inf	23	obl	_	_
+26	protocolos	protocolo	NOUN	_	Gender=Masc|Number=Plur	23	obl	_	_
 27	absurdos	absurdo	ADJ	_	Gender=Masc|Number=Plur	26	amod	_	_
 28	a	a	ADP	_	_	31	case	_	_
 29	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	31	det	_	_
@@ -248165,7 +248165,7 @@
 1	Te	tú	PRON	_	Case=Acc,Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	2	obj	_	_
 2	cambian	cambiar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	para	para	ADP	_	_	4	mark	_	_
-4	vodafone	vodafonar	PROPN	_	VerbForm=Inf	2	obl	_	_
+4	vodafone	vodafonar	PROPN	_	_	2	obl	_	_
 5	y	y	CCONJ	_	_	12	cc	_	_
 6	si	si	SCONJ	_	_	9	mark	_	_
 7	te	tú	PRON	_	Case=Acc,Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	9	obj	_	_
@@ -248381,7 +248381,7 @@
 11	concepto	concepto	NOUN	_	Gender=Masc|Number=Sing	2	obl	_	_
 12	de	de	ADP	_	_	14	mark	_	_
 13	"	"	PUNCT	_	PunctType=Quot	14	punct	_	SpaceAfter=No
-14	cover	cover	NOUN	_	VerbForm=Inf	11	nmod	_	SpaceAfter=No
+14	cover	cover	NOUN	_	Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
 15	"	"	PUNCT	_	PunctType=Quot	14	punct	_	SpaceAfter=No
 16	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
@@ -266245,7 +266245,7 @@
 10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
 11	viento	viento	NOUN	_	Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
-13	near	near	X	_	VerbForm=Inf	4	dep	_	_
+13	near	near	X	_	_	4	dep	_	_
 14	-	-	PUNCT	_	PunctType=Dash	15	punct	_	_
 15	parallel	parallel	X	_	Gender=Masc|Number=Sing	13	dep	_	_
 16	cloud	cloud	X	_	Gender=Masc|Number=Sing	13	dep	_	_
@@ -268029,7 +268029,7 @@
 4	anoche	anoche	ADV	_	_	3	advmod	_	_
 5	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 6	Cadena	Cadena	PROPN	_	_	3	nsubj	_	_
-7	Ser	Ser	PROPN	_	VerbForm=Inf	6	flat	_	_
+7	Ser	Ser	PROPN	_	_	6	flat	_	_
 8	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
 9	entidad	entidad	NOUN	_	Gender=Fem|Number=Sing	13	nsubj	_	_
 10	de	de	ADP	_	_	11	case	_	_
@@ -269777,7 +269777,7 @@
 31	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	32	det	_	_
 32	fiesta	fiesta	NOUN	_	Gender=Fem|Number=Sing	27	obj	_	_
 33	Flower	Flower	PROPN	_	_	32	appos	_	_
-34	Power	Power	PROPN	_	VerbForm=Inf	33	flat	_	_
+34	Power	Power	PROPN	_	_	33	flat	_	_
 35-36	al	_	_	_	_	_	_	_	_
 35	a	a	ADP	_	_	39	case	_	_
 36	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	det	_	_
@@ -278514,7 +278514,7 @@
 7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
 8	Licio	Licio	PROPN	_	Gender=Masc|Number=Sing	5	parataxis	_	_
 9	A	A	PROPN	_	_	8	appos	_	_
-10	estándar	estándar	PROPN	_	VerbForm=Inf	8	amod	_	SpaceAfter=No
+10	estándar	estándar	PROPN	_	_	8	amod	_	SpaceAfter=No
 11	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
 12	y	y	CCONJ	_	_	14	cc	_	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
@@ -283743,7 +283743,7 @@
 1	El	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
 2	personal	personal	NOUN	_	Gender=Masc|Number=Sing	5	nsubj	_	_
 3	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
-4	super	super	X	_	VerbForm=Inf	5	dep	_	_
+4	super	super	X	_	_	5	dep	_	_
 5	simpático	simpático	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
 6	y	y	CCONJ	_	_	9	cc	_	_
 7	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
@@ -285218,7 +285218,7 @@
 
 # sent_id = es-train-019-s363
 # text = Spencer Yip de Siliconera dijo que era un juego al que estaba agradecido de haberlo jugado, comentando que abrió su mente a juegos que se basaban más en la historia que otros títulos como Dragon Quest, y esto en parte le llevó a la creación de la web.
-1	Spencer	Spencer	PROPN	_	VerbForm=Inf	5	nsubj	_	_
+1	Spencer	Spencer	PROPN	_	_	5	nsubj	_	_
 2	Yip	Yip	PROPN	_	Gender=Fem|Number=Sing	1	flat	_	_
 3	de	de	ADP	_	_	4	case	_	_
 4	Siliconera	Siliconera	PROPN	_	_	1	nmod	_	_
@@ -289529,7 +289529,7 @@
 1	Otra	otro	DET	_	Gender=Fem|Number=Sing|PronType=Ind	2	det	_	_
 2	villa	villa	NOUN	_	Gender=Fem|Number=Sing	0	root	_	_
 3	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
-4	Balvicar	Balvicar	PROPN	_	VerbForm=Inf	2	nsubj	_	SpaceAfter=No
+4	Balvicar	Balvicar	PROPN	_	_	2	nsubj	_	SpaceAfter=No
 5	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
 # sent_id = es-train-019-s494
@@ -291938,7 +291938,7 @@
 4	donde	donde	ADV	_	PronType=Rel	6	advmod	_	_
 5	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	dep	_	_
 6	haya	haber	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	csubj:pass	_	_
-7	humanos	humano	NOUN	_	VerbForm=Inf	6	obj	_	SpaceAfter=No
+7	humanos	humano	NOUN	_	Gender=Masc|Number=Plur	6	obj	_	SpaceAfter=No
 8	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
 
 # sent_id = es-train-020-s75
@@ -293692,8 +293692,8 @@
 20	/	/	PUNCT	_	PunctType=Colo	21	punct	_	_
 21	download	download	X	_	Gender=Fem|Number=Sing	19	appos	_	_
 22	/	/	PUNCT	_	PunctType=Colo	23	punct	_	_
-23	vertrag.pdf	vertrag.pdf	X	_	VerbForm=Inf	21	dep	_	_
-24	aupair	aupair	X	_	VerbForm=Inf	21	conj	_	_
+23	vertrag.pdf	vertrag.pdf	X	_	_	21	dep	_	_
+24	aupair	aupair	X	_	_	21	conj	_	_
 25	-	-	PUNCT	_	PunctType=Dash	19	punct	_	SpaceAfter=No
 26	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	19	punct	_	SpaceAfter=No
 27	.	.	PUNCT	_	PunctType=Peri	6	punct	_	_
@@ -297869,7 +297869,7 @@
 2	banco	banco	NOUN	_	Gender=Masc|Number=Sing	3	nsubj	_	_
 3	llevará	llevar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
 4	a	a	ADP	_	_	5	mark	_	_
-5	cabo	cabo	NOUN	_	VerbForm=Inf	3	obl	_	_
+5	cabo	cabo	NOUN	_	Gender=Masc|Number=Sing	3	obl	_	_
 6	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
 7	inversión	inversión	NOUN	_	Gender=Fem|Number=Sing	3	obj	_	_
 8	crediticia	crediticio	ADJ	_	Gender=Fem|Number=Sing	7	amod	_	_
@@ -304574,7 +304574,7 @@
 36	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	_	_
 37	agregado	agregado	NOUN	_	Gender=Masc|Number=Sing	22	nmod	_	_
 38	de	de	ADP	_	_	39	mark	_	_
-39	azúcar	azúcar	NOUN	_	VerbForm=Inf	37	nmod	_	_
+39	azúcar	azúcar	NOUN	_	Number=Sing	37	nmod	_	_
 40	crudo	crudo	ADJ	_	Gender=Masc|Number=Sing	39	amod	_	SpaceAfter=No
 41	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	37	punct	_	SpaceAfter=No
 42	.	.	PUNCT	_	PunctType=Peri	6	punct	_	_
@@ -307956,7 +307956,7 @@
 # sent_id = es-train-021-s89
 # text = Es super cómodo y tiene los mismos precios y ofertas!
 1	Es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
-2	super	super	X	_	VerbForm=Inf	3	dep	_	_
+2	super	super	X	_	_	3	dep	_	_
 3	cómodo	cómodo	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
 4	y	y	CCONJ	_	_	5	cc	_	_
 5	tiene	tener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
@@ -307969,7 +307969,7 @@
 
 # sent_id = es-train-021-s90
 # text = Wear Cape.
-1	Wear	Wear	PROPN	_	VerbForm=Inf	0	root	_	_
+1	Wear	Wear	PROPN	_	_	0	root	_	_
 2	Cape	Cape	PROPN	_	_	1	flat	_	SpaceAfter=No
 3	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
 
@@ -308939,7 +308939,7 @@
 15	protagonista	protagonista	NOUN	_	Number=Sing	3	obl	_	_
 16	de	de	ADP	_	_	17	mark	_	_
 17	All	All	PROPN	_	_	15	nmod	_	_
-18	Star	Star	PROPN	_	VerbForm=Inf	17	flat	_	_
+18	Star	Star	PROPN	_	_	17	flat	_	_
 19	Western	Western	PROPN	_	_	17	flat	_	_
 20	junto	junto	ADJ	_	ExtPos=ADP|Gender=Masc|Number=Sing	22	case	_	_
 21	a	a	ADP	_	_	20	fixed	_	_
@@ -308949,7 +308949,7 @@
 
 # sent_id = es-train-021-s121
 # text = Lugar dónde los jóvenes de las Matas tienen acceso gratuito a internet, talleres de tiempo libre y toda la información que un punto de información Juvenil puede ofrecer.
-1	Lugar	lugar	NOUN	_	VerbForm=Inf	0	root	_	_
+1	Lugar	lugar	NOUN	_	Gender=Masc|Number=Sing	0	root	_	_
 2	dónde	dónde	ADV	_	PronType=Int	8	advmod	_	_
 3	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	4	det	_	_
 4	jóvenes	joven	NOUN	_	Number=Plur	8	nsubj	_	_
@@ -309623,7 +309623,7 @@
 
 # sent_id = es-train-021-s142
 # text = Charles Détré (Téder, 1855 – 1918) sucedió a Encausse, y aparentemente habría recibido el X º de la O.T.O. para Francia, pero murió sólo dos años después.
-1	Charles	Charles	PROPN	_	VerbForm=Inf	10	nsubj	_	_
+1	Charles	Charles	PROPN	_	_	10	nsubj	_	_
 2	Détré	Détré	PROPN	_	_	1	flat	_	_
 3	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	4	punct	_	SpaceAfter=No
 4	Téder	Téder	PROPN	_	_	1	appos	_	SpaceAfter=No
@@ -315139,7 +315139,7 @@
 58	para	para	ADP	_	_	59	mark	_	_
 59	llevar	llevar	VERB	_	VerbForm=Inf	53	advcl	_	_
 60	a	a	ADP	_	_	61	mark	_	_
-61	cabo	cabo	NOUN	_	VerbForm=Inf	59	obl	_	_
+61	cabo	cabo	NOUN	_	Gender=Masc|Number=Sing	59	obl	_	_
 62	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	63	det	_	_
 63	campaña	campaña	NOUN	_	Gender=Fem|Number=Sing	59	obj	_	_
 64	para	para	ADP	_	_	66	case	_	_
@@ -317901,7 +317901,7 @@
 22	acepte	aceptar	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	ccomp	_	_
 23	ser	ser	AUX	_	VerbForm=Inf	24	aux:pass	_	_
 24	coronado	coronar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	22	ccomp	_	_
-25	zar	zar	NOUN	_	VerbForm=Inf	24	obj	_	SpaceAfter=No
+25	zar	zar	NOUN	_	Gender=Masc|Number=Sing	24	obj	_	SpaceAfter=No
 26	.	.	PUNCT	_	PunctType=Peri	10	punct	_	_
 
 # sent_id = es-train-021-s415
@@ -328828,7 +328828,7 @@
 5	colchon	colchón	NOUN	_	Gender=Masc|Number=Sing|Typo=Yes	2	nsubj	_	CorrectForm=colchón
 6	que	que	PRON	_	PronType=Rel	9	nsubj	_	_
 7	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
-8	super	super	X	_	VerbForm=Inf	9	dep	_	_
+8	super	super	X	_	_	9	dep	_	_
 9	grueso	grueso	ADJ	_	Gender=Masc|Number=Sing	5	acl:relcl	_	_
 10	y	y	CCONJ	_	_	12	cc	_	_
 11	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	12	expl:pv	_	_
@@ -334452,7 +334452,7 @@
 # sent_id = es-train-022-s444
 # text = The deer hunters es el 4to episodio de la serie de televisión norteamericana Gilmore Girls.
 1	The	the	DET	_	PronType=Ind	2	det	_	_
-2	deer	deer	PROPN	_	VerbForm=Inf	7	nsubj	_	_
+2	deer	deer	PROPN	_	_	7	nsubj	_	_
 3	hunters	hunter	PROPN	_	Gender=Masc|Number=Plur	2	flat	_	_
 4	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
@@ -335727,7 +335727,7 @@
 11	would	would	X	_	_	13	compound	_	_
 12	've	've	X	_	_	11	dep	_	_
 13	gone	goner	X	_	Number=Sing|Person=3	14	compound	_	_
-14	weirder	weirder	X	_	VerbForm=Inf	15	compound	_	_
+14	weirder	weirder	X	_	_	15	compound	_	_
 15	with	with	X	_	_	16	compound	_	_
 16	the	the	X	_	Gender=Masc|Number=Sing	17	compound	_	_
 17	music	music	X	_	Gender=Masc|Number=Sing	19	compound	_	SpaceAfter=No
@@ -337012,7 +337012,7 @@
 6	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	_
 7	hecho	hacer	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 8	a	a	ADP	_	_	9	mark	_	_
-9	consta	constar	NOUN	_	VerbForm=Inf	7	obl	_	_
+9	consta	constar	NOUN	_	Gender=Fem|Number=Sing	7	obl	_	_
 10	de	de	ADP	_	_	11	mark	_	_
 11	apretar	apretar	VERB	_	VerbForm=Inf	9	advcl	_	_
 12	tuercas	tuerco	NOUN	_	Gender=Fem|Number=Plur	11	obj	_	SpaceAfter=No
@@ -338450,7 +338450,7 @@
 
 # sent_id = es-train-023-s84
 # text = Coxeter la recordó así: Su carácter firme y sencillo y la amplitud de sus intereses hacían de ella una amiga estimulante.
-1	Coxeter	Coxeter	PROPN	_	VerbForm=Inf	3	nsubj	_	_
+1	Coxeter	Coxeter	PROPN	_	_	3	nsubj	_	_
 2	la	él	PRON	_	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	3	obj	_	_
 3	recordó	recordar	VERB	_	Mood=Ind|Number=Sing|VerbForm=Fin	0	root	_	_
 4	así	así	ADV	_	_	3	advmod	_	SpaceAfter=No
@@ -342336,7 +342336,7 @@
 26	de	de	ADP	_	_	27	case	_	_
 27	Marruecos	Marruecos	PROPN	_	_	25	nmod	_	_
 28	Abd	Abd	PROPN	_	_	25	appos	_	_
-29	ar	ar	PROPN	_	VerbForm=Inf	31	dep	_	_
+29	ar	ar	PROPN	_	_	31	dep	_	_
 30	-	-	PUNCT	_	PunctType=Dash	29	punct	_	_
 31	Rahmán	Rahmán	PROPN	_	Gender=Masc|Number=Sing	28	flat	_	_
 32	ibn	ibn	PROPN	_	_	28	flat	_	_
@@ -343659,7 +343659,7 @@
 7	aún	aún	ADV	_	_	8	advmod	_	_
 8	gótica	gótico	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
 9	y	y	CCONJ	_	_	10	cc	_	_
-10	planta	planta	NOUN	_	VerbForm=Inf	6	conj	_	_
+10	planta	planta	NOUN	_	Gender=Fem|Number=Sing	6	conj	_	_
 11	casi	casi	ADV	_	_	12	advmod	_	_
 12	cuadrangular	cuadrangular	ADJ	_	Number=Sing	6	amod	_	SpaceAfter=No
 13	,	,	PUNCT	_	PunctType=Comm	6	punct	_	_
@@ -348977,7 +348977,7 @@
 
 # sent_id = es-train-023-s402
 # text = Cèsar Martinell i Brunet (Valls, Alto Campo, 24 de diciembre de 1888 – Barcelona, 19 de noviembre de 1973) fue un arquitecto español de origen catalán, a caballo entre el Modernismo y el Novecentismo.
-1	Cèsar	Cèsar	PROPN	_	VerbForm=Inf	27	nsubj	_	_
+1	Cèsar	Cèsar	PROPN	_	_	27	nsubj	_	_
 2	Martinell	Martinell	PROPN	_	_	1	flat	_	_
 3	i	i	CCONJ	_	_	4	cc	_	_
 4	Brunet	Brunet	PROPN	_	_	1	conj	_	_
@@ -350351,7 +350351,7 @@
 34	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
 35	este	este	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	28	nmod	_	SpaceAfter=No
 36	,	,	PUNCT	_	PunctType=Comm	37	punct	_	_
-37	Hontanar	Hontanar	PROPN	_	VerbForm=Inf	16	conj	_	_
+37	Hontanar	Hontanar	PROPN	_	_	16	conj	_	_
 38-39	al	_	_	_	_	_	_	_	_
 38	a	a	ADP	_	_	40	case	_	_
 39	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	det	_	_
@@ -353018,7 +353018,7 @@
 21	plastic	plastic	X	_	Gender=Masc|Number=Sing	22	compound	_	_
 22	leaded	leaded	X	_	Gender=Masc|Number=Sing	23	compound	_	_
 23	chip	chip	X	_	Number=Sing	24	compound	_	_
-24	carrier	carrier	X	_	VerbForm=Inf	19	appos	_	SpaceAfter=No
+24	carrier	carrier	X	_	_	19	appos	_	SpaceAfter=No
 25	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	24	punct	_	_
 26	de	de	ADP	_	_	28	case	_	_
 27	44	44	NUM	_	NumForm=Digit|NumType=Card	28	nummod	_	_
@@ -355932,7 +355932,7 @@
 1	Marc	Marc	PROPN	_	_	21	nsubj	_	_
 2	-	-	PUNCT	_	PunctType=Dash	3	punct	_	_
 3	André	André	PROPN	_	_	1	appos	_	_
-4	ter	ter	PROPN	_	VerbForm=Inf	3	flat	_	_
+4	ter	ter	PROPN	_	_	3	flat	_	_
 5	Stegen	Stegen	PROPN	_	_	3	flat	_	_
 6	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	7	punct	_	SpaceAfter=No
 7	Nacido	nacer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	1	acl	_	_
@@ -359019,7 +359019,7 @@
 22	llamada	llamar	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part	21	acl	_	_
 23	Miller	Miller	PROPN	_	_	22	xcomp	_	_
 24	Army	Army	PROPN	_	_	23	flat	_	_
-25	Air	Air	PROPN	_	VerbForm=Inf	23	flat	_	_
+25	Air	Air	PROPN	_	_	23	flat	_	_
 26	Field	Field	PROPN	_	_	23	flat	_	SpaceAfter=No
 27	,	,	PUNCT	_	PunctType=Comm	34	punct	_	_
 28	pero	pero	CCONJ	_	_	34	cc	_	_
@@ -362175,7 +362175,7 @@
 24	difícil	difícil	ADJ	_	Number=Sing	7	conj	_	_
 25	llevar	llevar	VERB	_	VerbForm=Inf	24	csubj	_	_
 26	a	a	ADP	_	_	27	mark	_	_
-27	cabo	cabo	NOUN	_	VerbForm=Inf	25	obl	_	_
+27	cabo	cabo	NOUN	_	Gender=Masc|Number=Sing	25	obl	_	_
 28	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
 29	montería	montería	NOUN	_	Gender=Fem|Number=Sing	25	obj	_	SpaceAfter=No
 30	.	.	PUNCT	_	PunctType=Peri	7	punct	_	_
@@ -362722,7 +362722,7 @@
 10	y	y	CCONJ	_	_	13	cc	_	_
 11	medio	medio	ADJ	_	Gender=Masc|Number=Sing	13	dep	_	_
 12	"	"	PUNCT	_	PunctType=Quot	13	punct	_	SpaceAfter=No
-13	pointer	pointer	PROPN	_	VerbForm=Inf	8	conj	_	SpaceAfter=No
+13	pointer	pointer	PROPN	_	_	8	conj	_	SpaceAfter=No
 14	"	"	PUNCT	_	PunctType=Quot	13	punct	_	_
 15	soportaba	soportar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
 16	regiones	región	NOUN	_	Gender=Fem|Number=Plur	15	obj	_	_
@@ -375155,7 +375155,7 @@
 22	Jerusalén	Jerusalén	PROPN	_	_	18	nmod	_	SpaceAfter=No
 23	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
 24	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	cop	_	_
-25	master	master	X	_	VerbForm=Inf	2	conj	_	_
+25	master	master	X	_	_	2	conj	_	_
 26	of	of	X	_	Gender=Masc|Number=Sing	27	case	_	_
 27	arts	art	X	_	Gender=Masc|Number=Plur	25	nmod	_	_
 28	por	por	ADP	_	_	30	case	_	_
@@ -384765,7 +384765,7 @@
 
 # sent_id = es-train-026-s78
 # text = Charles Daniel H. Smith (nacido el 16 de julio de 1965 en Bridgeport, Connecticut) es un ex jugador de baloncesto estadounidense que jugó durante 9 temporadas en la NBA.
-1	Charles	Charles	PROPN	_	VerbForm=Inf	21	nsubj	_	_
+1	Charles	Charles	PROPN	_	_	21	nsubj	_	_
 2	Daniel	Daniel	PROPN	_	_	1	flat	_	_
 3	H.	H.	PROPN	_	_	1	flat	_	_
 4	Smith	Smith	PROPN	_	_	1	flat	_	_
@@ -395695,7 +395695,7 @@
 # sent_id = es-train-026-s445
 # text = Excelente bar para tomar unas raciones de pulpo.
 1	Excelente	excelente	ADJ	_	Number=Sing	2	amod	_	_
-2	bar	bar	NOUN	_	VerbForm=Inf	0	root	_	_
+2	bar	bar	NOUN	_	Gender=Masc|Number=Sing	0	root	_	_
 3	para	para	ADP	_	_	4	mark	_	_
 4	tomar	tomar	VERB	_	VerbForm=Inf	2	advcl	_	_
 5	unas	uno	DET	_	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	6	det	_	_
@@ -398353,7 +398353,7 @@
 23	la	él	PRON	_	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	21	obl	_	_
 24	que	que	PRON	_	PronType=Rel	26	nsubj	_	_
 25	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	26	cop	_	_
-26	mujer	mujer	NOUN	_	VerbForm=Inf	23	acl:relcl	_	_
+26	mujer	mujer	NOUN	_	Gender=Fem|Number=Sing	23	acl:relcl	_	_
 27	y	y	CCONJ	_	_	26	cc	_	_
 28	por	por	ADP	_	_	30	case	_	_
 29	tanto	tanto	DET	_	Gender=Masc|Number=Sing|NumType=Card|PronType=Dem	30	det	_	_
@@ -402176,7 +402176,7 @@
 77	-	-	PUNCT	_	PunctType=Dash	76	punct	_	_
 78	ben	ben	PROPN	_	Gender=Masc|Number=Sing	74	flat	_	_
 79	-	-	PUNCT	_	PunctType=Dash	80	punct	_	_
-80	Amir	Amir	PROPN	_	VerbForm=Inf	74	flat	_	_
+80	Amir	Amir	PROPN	_	_	74	flat	_	_
 81	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	74	obj	_	_
 82	de	de	ADP	_	_	83	case	_	_
 83	Quimera	Quimera	PROPN	_	_	81	nmod	_	SpaceAfter=No
@@ -404754,7 +404754,7 @@
 32	que	que	PRON	_	PronType=Rel	33	obl	_	_
 33	llevar	llevar	VERB	_	VerbForm=Inf	28	acl:relcl	_	_
 34	a	a	ADP	_	_	35	mark	_	_
-35	cabo	cabo	NOUN	_	VerbForm=Inf	33	obl	_	_
+35	cabo	cabo	NOUN	_	Gender=Masc|Number=Sing	33	obl	_	_
 36	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	37	det	_	_
 37	investigación	investigación	NOUN	_	Gender=Fem|Number=Sing	33	obj	_	_
 38	sistemática	sistemático	ADJ	_	Gender=Fem|Number=Sing	37	amod	_	_
@@ -407458,7 +407458,7 @@
 
 # sent_id = es-train-027-s329
 # text = Morse se encuentra ubicado en las coordenadas.
-1	Morse	Morse	PROPN	_	VerbForm=Inf	3	nsubj	_	_
+1	Morse	Morse	PROPN	_	_	3	nsubj	_	_
 2	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
 3	encuentra	encontrar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 4	ubicado	ubicar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	3	xcomp	_	_
@@ -413567,7 +413567,7 @@
 16	denominada	denominar	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part	14	acl	_	_
 17	e	e	X	_	_	19	dep	_	_
 18	-	-	PUNCT	_	PunctType=Dash	17	punct	_	_
-19	gear	gear	NOUN	_	VerbForm=Inf	16	xcomp	_	SpaceAfter=No
+19	gear	gear	NOUN	_	Gender=Masc|Number=Sing	16	xcomp	_	SpaceAfter=No
 20	,	,	PUNCT	_	PunctType=Comm	22	punct	_	_
 21	con	con	ADP	_	_	22	case	_	_
 22	mandos	mando	NOUN	_	Gender=Masc|Number=Plur	14	nmod	_	_
@@ -418036,7 +418036,7 @@
 
 # sent_id = es-train-028-s180
 # text = Karla Álvarez nació el 15 de octubre de 1971 en la Ciudad de México.
-1	Karla	Karla	PROPN	_	VerbForm=Inf	3	nsubj	_	_
+1	Karla	Karla	PROPN	_	_	3	nsubj	_	_
 2	Álvarez	Álvarez	PROPN	_	_	1	flat	_	_
 3	nació	nacer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
@@ -424495,7 +424495,7 @@
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
 28	cliente	cliente	NOUN	_	Number=Sing	25	nmod	_	_
 29	de	de	ADP	_	_	30	mark	_	_
-30	vodafone	vodafone	PROPN	_	VerbForm=Inf	23	nmod	_	_
+30	vodafone	vodafone	PROPN	_	_	23	nmod	_	_
 31	que	que	SCONJ	_	_	35	case	_	_
 32	por	por	ADP	_	_	35	case	_	_
 33	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	35	det	_	_

@@ -3347,7 +3347,7 @@
 1	A	a	ADP	_	_	3	case	_	_
 2	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	3	det	_	_
 3	au	au	PROPN	_	Number=Sing	7	obl:arg	_	_
-4	pair	pair	PROPN	_	VerbForm=Inf	3	flat	_	_
+4	pair	pair	PROPN	_	_	3	flat	_	_
 5	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
 6	le	él	PRON	_	Case=Dat|Number=Sing|Person=3|PronType=Prs	7	expl	_	_
 7	da	dar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -6861,7 +6861,7 @@
 8	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
 9	hasta	hasta	ADP	_	_	10	case	_	_
 10	Adelante	Adelante	PROPN	_	_	5	obl	_	_
-11	Bonaparte	Bonaparte	PROPN	_	VerbForm=Inf	10	dep	_	_
+11	Bonaparte	Bonaparte	PROPN	_	_	10	dep	_	_
 12	II	ii	NUM	_	NumForm=Roman|NumType=Card	11	nummod	_	SpaceAfter=No
 13	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 14	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
@@ -12242,7 +12242,7 @@
 6	no	no	ADV	_	Polarity=Neg	7	advmod	_	_
 7	echarás	echarás	NOUN	_	VerbForm=Inf	1	parataxis	_	_
 8	nada	nada	PRON	_	Number=Sing|PronType=Neg	7	obj	_	_
-9	d	d	X	_	VerbForm=Inf	10	case	_	_
+9	d	d	X	_	_	10	case	_	_
 10	menos	menos	ADV	_	Degree=Cmp	7	advmod	_	_
 11	no	no	ADV	_	Polarity=Neg	12	advmod	_	_
 12	es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	parataxis	_	_
@@ -12431,7 +12431,7 @@
 # sent_id = es-test-001-s220
 # text = Un placer esta tienda, un sitio realmente agradable, con precios muy accesibles y excelente atención!
 1	Un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
-2	placer	placer	NOUN	_	VerbForm=Inf	0	root	_	_
+2	placer	placer	NOUN	_	Gender=Masc|Number=Sing	0	root	_	_
 3	esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	4	det	_	_
 4	tienda	tienda	NOUN	_	Gender=Fem|Number=Sing	2	nsubj	_	SpaceAfter=No
 5	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
@@ -12468,7 +12468,7 @@
 8	cachorro	cachorro	NOUN	_	Gender=Masc|Number=Sing	6	obj	_	_
 9	de	de	ADP	_	_	10	case	_	_
 10	labrador	labrador	NOUN	_	Gender=Masc|Number=Sing	8	nmod	_	_
-11	retriever	retriever	X	_	VerbForm=Inf	10	compound	_	SpaceAfter=No
+11	retriever	retriever	X	_	_	10	compound	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 13	y	y	CCONJ	_	_	16	cc	_	_
 14	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
