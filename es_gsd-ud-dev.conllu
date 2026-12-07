@@ -4152,7 +4152,7 @@
 
 # sent_id = es-dev-001-s146
 # text = Celebramos nuestra boda en Restaurante Cruz de Piedra 2, y nos encantó el trato, la atención, el servicio y la buena y cantidad de comida que se ofreció desde el principio hasta el final de la noche, además de unos menús con muy buen precio.
-1	Celebramos	celebrar	VERB	_	VerbForm=Inf	0	root	_	_
+1	Celebramos	celebrar	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
 2	nuestra	nuestro	DET	_	Gender=Fem|Number=Sing|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs	3	det	_	_
 3	boda	boda	NOUN	_	Gender=Fem|Number=Sing	1	obj	_	_
 4	en	en	ADP	_	_	5	case	_	_
@@ -15472,7 +15472,7 @@
 37	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	36	punct	_	_
 38	sin	sin	ADP	_	_	40	mark	_	_
 39	que	que	SCONJ	_	_	40	mark	_	_
-40	incurra	incurrir	VERB	_	VerbForm=Inf	32	advcl	_	_
+40	incurra	incurrir	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	advcl	_	_
 41	en	en	ADP	_	_	43	case	_	_
 42	ningún	ninguno	DET	_	Gender=Masc|Number=Sing|PronType=Neg	43	det	_	_
 43	tipo	tipo	NOUN	_	Gender=Masc|Number=Sing	40	obl	_	_
