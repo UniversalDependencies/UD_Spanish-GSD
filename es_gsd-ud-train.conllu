@@ -84715,7 +84715,7 @@
 16	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	17	expl:pv	_	_
 17	cruzan	cruzar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
 18	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	_
-19	haces	hacer	NOUN	_	Gender=Masc|Number=Plur	17	nsubj	_	SpaceAfter=No
+19	haces	haz	NOUN	_	Gender=Masc|Number=Plur	17	nsubj	_	SpaceAfter=No
 20	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
 
 # sent_id = es-train-006-s271
@@ -91295,7 +91295,7 @@
 6	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 7	y	y	CCONJ	_	_	10	cc	_	_
 8	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	9	det	_	_
-9	vistas	ver	NOUN	_	Gender=Fem|Number=Plur	10	nsubj	_	_
+9	vistas	vista	NOUN	_	Gender=Fem|Number=Plur	10	nsubj	_	_
 10	inmejorables	inmejorable	ADJ	_	Number=Plur	5	conj	_	SpaceAfter=No
 11	.	.	PUNCT	_	PunctType=Peri	5	punct	_	_
 
@@ -110745,7 +110745,7 @@
 15	técnica	técnica	NOUN	_	Gender=Fem|Number=Sing	13	obj	_	_
 16	de	de	ADP	_	_	18	case	_	_
 17	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	_	_
-18	haces	hacer	NOUN	_	Gender=Masc|Number=Plur	15	nmod	_	_
+18	haces	haz	NOUN	_	Gender=Masc|Number=Plur	15	nmod	_	_
 19	moleculares	molecular	ADJ	_	Number=Plur	18	amod	_	_
 20	con	con	ADP	_	_	21	case	_	_
 21	fines	fin	NOUN	_	Gender=Masc|Number=Plur	13	obl	_	_
@@ -183689,7 +183689,7 @@
 24	con	con	ADP	_	_	27	case	_	_
 25	unas	uno	DET	_	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	27	det	_	_
 26	impresionantes	impresionante	ADJ	_	Number=Plur	27	amod	_	_
-27	vistas	ver	NOUN	_	Gender=Fem|Number=Plur	16	nmod	_	_
+27	vistas	vista	NOUN	_	Gender=Fem|Number=Plur	16	nmod	_	_
 28	de	de	ADP	_	_	29	case	_	_
 29	Madrid	Madrid	PROPN	_	_	27	nmod	_	SpaceAfter=No
 30	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
@@ -269930,7 +269930,7 @@
 11	ambos	ambos	DET	_	Gender=Masc|Number=Plur|NumType=Card|PronType=Tot	12	det	_	_
 12	puntos	punto	NOUN	_	Gender=Masc|Number=Plur	6	obl	_	_
 13	de	de	ADP	_	_	14	case	_	_
-14	vistas	ver	NOUN	_	Gender=Fem|Number=Plur	12	nmod	_	_
+14	vistas	vista	NOUN	_	Gender=Fem|Number=Plur	12	nmod	_	_
 15	como	como	SCONJ	_	_	17	case	_	_
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
 17	asesino	asesino	NOUN	_	Gender=Masc|Number=Sing	12	nmod	_	_
@@ -348325,7 +348325,7 @@
 30	con	con	ADP	_	_	33	case	_	_
 31	unas	uno	DET	_	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	33	det	_	_
 32	preciosas	precioso	ADJ	_	Gender=Fem|Number=Plur	33	amod	_	_
-33	vistas	ver	NOUN	_	Gender=Fem|Number=Plur	24	conj	_	_
+33	vistas	vista	NOUN	_	Gender=Fem|Number=Plur	24	conj	_	_
 34-35	al	_	_	_	_	_	_	_	_
 34	a	a	ADP	_	_	36	case	_	_
 35	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
@@ -365365,7 +365365,7 @@
 84	tecnologías	tecnología	NOUN	_	Gender=Fem|Number=Plur	80	nmod	_	_
 85	disponibles	disponible	ADJ	_	Number=Plur	84	amod	_	_
 86	con	con	ADP	_	_	87	case	_	_
-87	vistas	ver	NOUN	_	Gender=Fem|Number=Plur	65	nmod	_	_
+87	vistas	vista	NOUN	_	Gender=Fem|Number=Plur	65	nmod	_	_
 88	a	a	ADP	_	_	89	mark	_	_
 89	maximizar	maximizar	VERB	_	VerbForm=Inf	87	advcl	_	_
 90	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	91	det	_	_
@@ -377278,7 +377278,7 @@
 8	preocupan	preocupar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 9	de	de	ADP	_	_	11	case	_	_
 10	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	_
-11	vistas	ver	NOUN	_	Gender=Fem|Number=Plur	8	obl	_	_
+11	vistas	vista	NOUN	_	Gender=Fem|Number=Plur	8	obl	_	_
 12	o	o	CCONJ	_	_	15	cc	_	_
 13	de	de	ADP	_	_	15	case	_	_
 14	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
@@ -416366,7 +416366,7 @@
 29	cuidada	cuidado	ADJ	_	Gender=Fem|Number=Sing|VerbForm=Part	5	conj	_	SpaceAfter=No
 30	,	,	PUNCT	_	PunctType=Comm	34	punct	_	_
 31	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	32	det	_	_
-32	vistas	ver	NOUN	_	Gender=Fem|Number=Plur	34	nsubj	_	_
+32	vistas	vista	NOUN	_	Gender=Fem|Number=Plur	34	nsubj	_	_
 33	son	ser	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	34	cop	_	_
 34	preciosas	precioso	ADJ	_	Gender=Fem|Number=Plur	5	conj	_	_
 35	y	y	CCONJ	_	_	40	cc	_	_

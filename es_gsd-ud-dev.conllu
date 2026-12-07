@@ -6915,7 +6915,7 @@
 13	monocotiledóneas	monocotiledónea	NOUN	_	Gender=Fem|Number=Plur	10	nmod	_	SpaceAfter=No
 14	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 15	con	con	ADP	_	_	16	case	_	_
-16	haces	hace	NOUN	_	Gender=Masc|Number=Plur	5	nmod	_	_
+16	haces	haz	NOUN	_	Gender=Masc|Number=Plur	5	nmod	_	_
 17	vasculares	vascular	ADJ	_	Number=Plur	16	amod	_	_
 18	colaterales	colateral	ADJ	_	Number=Plur	16	amod	_	_
 19	o	o	CCONJ	_	_	20	cc	_	_
@@ -21048,7 +21048,7 @@
 16	de	de	ADP	_	_	19	case	_	_
 17	unas	uno	DET	_	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	19	det	_	_
 18	agradables	agradable	ADJ	_	Number=Plur	19	amod	_	_
-19	vistas	ver	NOUN	_	Gender=Fem|Number=Plur	15	obl	_	_
+19	vistas	vista	NOUN	_	Gender=Fem|Number=Plur	15	obl	_	_
 20	sobre	sobre	ADP	_	_	22	case	_	_
 21	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
 22	ciudad	ciudad	NOUN	_	Gender=Fem|Number=Sing	19	nmod	_	_
