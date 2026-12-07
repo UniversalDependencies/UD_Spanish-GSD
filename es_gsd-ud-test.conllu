@@ -12468,7 +12468,7 @@
 8	cachorro	cachorro	NOUN	_	Gender=Masc|Number=Sing	6	obj	_	_
 9	de	de	ADP	_	_	10	case	_	_
 10	labrador	labrador	NOUN	_	Gender=Masc|Number=Sing	8	nmod	_	_
-11	retriever	retriever	X	_	_	10	compound	_	SpaceAfter=No
+11	retriever	retriever	NOUN	_	Gender=Masc|Number=Sing	10	flat	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 13	y	y	CCONJ	_	_	16	cc	_	_
 14	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
