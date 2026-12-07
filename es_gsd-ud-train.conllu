@@ -156009,8 +156009,8 @@
 33	"	"	PUNCT	_	PunctType=Quot	34	punct	_	SpaceAfter=No
 34	Son	ser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
 35	de	de	ADP	_	_	37	mark	_	_
-36	poco	poco	DET	_	NumType=Card|PronType=Ind	37	det	_	_
-37	creer	creer	NOUN	_	VerbForm=Inf	34	obl	_	_
+36	poco	poco	ADV	_	_	37	advmod	_	_
+37	creer	creer	VERB	_	VerbForm=Inf	34	advcl	_	_
 38	y	y	CCONJ	_	_	41	cc	_	_
 39	eso	ese	PRON	_	Number=Sing|PronType=Dem	41	nsubj	_	_
 40	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	41	aux	_	_
@@ -282991,8 +282991,8 @@
 20	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
 21	gente	gente	NOUN	_	Gender=Fem|Number=Sing	18	nmod	_	_
 22	de	de	ADP	_	_	24	mark	_	_
-23	mal	mal	ADJ	_	_	24	amod	_	_
-24	vivir	vivir	NOUN	_	VerbForm=Inf	21	nmod	_	SpaceAfter=No
+23	mal	mal	ADV	_	_	24	advmod	_	_
+24	vivir	vivir	VERB	_	VerbForm=Inf	21	acl	_	SpaceAfter=No
 25	.	.	PUNCT	_	PunctType=Peri	9	punct	_	_
 
 # sent_id = es-train-019-s291
