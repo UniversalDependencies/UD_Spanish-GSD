@@ -154356,7 +154356,7 @@
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
 14	conocimiento	conocimiento	NOUN	_	Gender=Masc|Number=Sing	16	nsubj	_	_
 15	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
-16	poder	poder	NOUN	_	VerbForm=Inf	11	ccomp	_	_
+16	poder	poder	NOUN	_	Gender=Masc|Number=Sing	11	ccomp	_	_
 17	y	y	CCONJ	_	_	21	cc	_	_
 18	que	que	SCONJ	_	_	21	mark	_	_
 19-20	compartirlo	_	_	_	_	_	_	_	_
@@ -172181,7 +172181,7 @@
 46	detendrían	detener	VERB	_	Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	40	advcl	_	_
 47	y	y	CCONJ	_	_	50	cc	_	_
 48	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	49	det	_	_
-49	ser	ser	NOUN	_	VerbForm=Inf	50	nsubj	_	_
+49	ser	ser	NOUN	_	Gender=Masc|Number=Sing	50	nsubj	_	_
 50	acabaría	acabar	VERB	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	46	conj	_	_
 51	por	por	ADP	_	_	52	mark	_	_
 52	morir	morir	VERB	_	VerbForm=Inf	50	advcl	_	SpaceAfter=No
@@ -194482,7 +194482,7 @@
 8	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	9	det	_	_
 9	que	que	PRON	_	PronType=Rel	27	obl	_	_
 10	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
-11	ser	ser	NOUN	_	VerbForm=Inf	27	nsubj	_	_
+11	ser	ser	NOUN	_	Gender=Masc|Number=Sing	27	nsubj	_	_
 12	-	-	PUNCT	_	PunctType=Dash	18	punct	_	_
 13-14	al	_	_	_	_	_	_	_	_
 13	a	a	ADP	_	_	15	case	_	_
@@ -207756,7 +207756,7 @@
 3	Mage	Mage	PROPN	_	_	2	amod	_	_
 4	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
 5	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
-6	ser	ser	NOUN	_	VerbForm=Inf	0	root	_	_
+6	ser	ser	NOUN	_	Gender=Masc|Number=Sing	0	root	_	_
 7	a	a	ADP	_	_	9	case	_	_
 8	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
 9	vanguardia	vanguardia	NOUN	_	Gender=Fem|Number=Sing	6	nmod	_	_
@@ -220926,7 +220926,7 @@
 14	partido	partido	NOUN	_	Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 16	dando	dar	VERB	_	VerbForm=Ger	3	advcl	_	_
-17	poder	poder	NOUN	_	VerbForm=Inf	16	obj	_	_
+17	poder	poder	NOUN	_	Gender=Masc|Number=Sing	16	obj	_	_
 18	directamente	directamente	ADV	_	_	16	advmod	_	_
 19	a	a	ADP	_	_	21	case	_	_
 20	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	21	det	_	_
@@ -373735,7 +373735,7 @@
 12	en	en	ADP	_	_	13	case	_	_
 13	inglés	inglés	NOUN	_	Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
 14	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
-15	cultivar	cultivar	NOUN	_	VerbForm=Inf	11	appos	_	_
+15	cultivar	cultivar	NOUN	_	Gender=Masc|Number=Sing	11	appos	_	_
 16	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	17	punct	_	SpaceAfter=No
 17	contracción	contracción	NOUN	_	Gender=Fem|Number=Sing	15	appos	_	_
 18	de	de	ADP	_	_	20	case	_	_

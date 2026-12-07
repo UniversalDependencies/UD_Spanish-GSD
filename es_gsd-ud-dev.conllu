@@ -15291,7 +15291,7 @@
 12	interrumpida	interrumpir	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	4	advcl	_	_
 13	cuando	cuando	SCONJ	_	_	16	mark	_	_
 14	otro	otro	DET	_	Gender=Masc|Number=Sing|PronType=Ind	15	det	_	_
-15	ser	ser	NOUN	_	VerbForm=Inf	16	nsubj	_	_
+15	ser	ser	NOUN	_	Gender=Masc|Number=Sing	16	nsubj	_	_
 16	irrumpió	irrumpir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	12	advcl	_	_
 17	en	en	ADP	_	_	19	case	_	_
 18	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
