@@ -3346,8 +3346,8 @@
 # text = A las au pair se le da una paga mensual y todos los gastos son pagados por la familia de acogida.
 1	A	a	ADP	_	_	3	case	_	_
 2	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	3	det	_	_
-3	au	au	PROPN	_	Number=Sing	7	obl:arg	_	_
-4	pair	pair	PROPN	_	_	3	flat	_	_
+3	au	au	NOUN	_	Gender=Fem|Number=Plur	7	obl:arg	_	_
+4	pair	pair	NOUN	_	_	3	flat	_	_
 5	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
 6	le	él	PRON	_	Case=Dat|Number=Sing|Person=3|PronType=Prs	7	expl	_	_
 7	da	dar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
