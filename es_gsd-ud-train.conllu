@@ -192151,8 +192151,8 @@
 
 # sent_id = es-train-013-s336
 # text = Además de la interacción de hardware, el acceso directo a memoria puede ser utilizado para descargar costosas operaciones de memoria, tales como copias de gran tamaño u operaciones de dispersión - reunión, desde la CPU a un motor de acceso directo a memoria dedicada.
-1	Además	además	ADV	_	_	4	advmod	_	_
-2	de	de	ADP	_	_	4	case	_	_
+1	Además	además	ADV	_	ExtPos=ADP	4	case	_	_
+2	de	de	ADP	_	_	1	fixed	_	_
 3	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
 4	interacción	interacción	NOUN	_	Gender=Fem|Number=Sing	15	obl	_	_
 5	de	de	ADP	_	_	6	case	_	_
@@ -195739,10 +195739,10 @@
 28	,	,	PUNCT	_	PunctType=Comm	35	punct	_	_
 29	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
 30	cual	cual	PRON	_	Number=Sing|PronType=Rel	35	nsubj	_	_
-31	además	además	ADV	_	_	35	advmod	_	_
-32	de	de	ADP	_	_	34	case	_	_
+31	además	además	ADV	_	ExtPos=ADP	34	case	_	_
+32	de	de	ADP	_	_	31	fixed	_	_
 33	algunos	alguno	DET	_	Gender=Masc|Number=Plur|PronType=Ind	34	det	_	_
-34	poemas	poema	NOUN	_	Gender=Masc|Number=Plur	31	nmod	_	_
+34	poemas	poema	NOUN	_	Gender=Masc|Number=Plur	35	obl	_	_
 35	posee	poseer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	_
 36	ciertos	cierto	DET	_	Gender=Masc|Number=Plur|PronType=Ind	37	det	_	_
 37	trozos	trozo	NOUN	_	Gender=Masc|Number=Plur	35	obj	_	_
@@ -266049,10 +266049,10 @@
 20	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
 21	espalda	espalda	NOUN	_	Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
 22	,	,	PUNCT	_	PunctType=Comm	26	punct	_	_
-23	además	además	ADV	_	_	26	advmod	_	_
-24	de	de	ADP	_	_	23	cc	_	_
+23	además	además	ADV	_	ExtPos=ADP	26	mark	_	_
+24	de	de	ADP	_	_	23	fixed	_	_
 25	para	para	SCONJ	_	_	26	mark	_	_
-26	situar	situar	VERB	_	VerbForm=Inf	11	conj	_	_
+26	situar	situar	VERB	_	VerbForm=Inf	11	advcl	_	_
 27	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	28	det	_	_
 28	espalda	espalda	NOUN	_	Gender=Fem|Number=Sing	29	nsubj	_	_
 29	paralela	paralelo	ADJ	_	Gender=Fem|Number=Sing	26	xcomp	_	_
@@ -326000,8 +326000,8 @@
 10	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	_
 11	mareas	marea	NOUN	_	Gender=Fem|Number=Plur	8	obl:agent	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
-13	además	además	ADV	_	_	15	advmod	_	_
-14	de	de	ADP	_	_	15	case	_	_
+13	además	además	ADV	_	ExtPos=ADP	15	case	_	_
+14	de	de	ADP	_	_	13	fixed	_	_
 15	acequias	acequia	NOUN	_	Gender=Fem|Number=Plur	6	nmod	_	SpaceAfter=No
 16	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 17	pozas	poza	NOUN	_	Gender=Fem|Number=Plur	15	conj	_	_
@@ -352037,7 +352037,7 @@
 13	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
 
 # sent_id = es-train-024-s6
-# text = Para solucionar esto Heinrich Himmler dictó un decreto que hacía que los Generales de las SS que pertenecían a las Waffen - SS y cuerpos policiales llevaran además del grado de las SS su equivalencia respectiva, ya que los miembros del Heer (Ejército) y de la policía que no eran de las SS se confundían con el sistema de graduaciones de la Schutzstaffel, pero el llevar la equivalencia no indicaba más jerarquía.
+# text = Para solucionar esto Heinrich Himmler dictó un decreto que hacía que los Generales de las SS que pertenecían a las Waffen-SS y cuerpos policiales llevaran además del grado de las SS su equivalencia respectiva, ya que los miembros del Heer (Ejército) y de la policía que no eran de las SS se confundían con el sistema de graduaciones de la Schutzstaffel, pero el llevar la equivalencia no indicaba más jerarquía.
 1	Para	para	ADP	_	_	2	mark	_	_
 2	solucionar	solucionar	VERB	_	VerbForm=Inf	6	advcl	_	_
 3	esto	este	PRON	_	Number=Sing|PronType=Dem	2	obj	_	_
@@ -352053,26 +352053,26 @@
 13	Generales	general	NOUN	_	Gender=Masc|Number=Plur	27	nsubj	_	_
 14	de	de	ADP	_	_	16	case	_	_
 15	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	16	det	_	_
-16	SS	Ss	PROPN	_	_	13	nmod	_	_
+16	SS	SS	PROPN	_	_	13	nmod	_	_
 17	que	que	PRON	_	PronType=Rel	18	nsubj	_	_
 18	pertenecían	pertenecer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	13	acl:relcl	_	_
 19	a	a	ADP	_	_	21	case	_	_
 20	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	21	det	_	_
-21	Waffen	Waffen	PROPN	_	_	18	obl	_	_
-22	-	-	PUNCT	_	PunctType=Dash	23	punct	_	_
-23	SS	Ss	PROPN	_	_	21	appos	_	_
+21	Waffen	Waffen	PROPN	_	_	18	obl	_	SpaceAfter=No
+22	-	-	PUNCT	_	PunctType=Dash	23	punct	_	SpaceAfter=No
+23	SS	SS	PROPN	_	_	21	appos	_	_
 24	y	y	CCONJ	_	_	25	cc	_	_
 25	cuerpos	cuerpo	NOUN	_	Gender=Masc|Number=Plur	21	conj	_	_
 26	policiales	policial	ADJ	_	Number=Plur	25	amod	_	_
 27	llevaran	llevar	VERB	_	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	10	ccomp	_	_
-28	además	además	ADV	_	_	31	advmod	_	_
+28	además	además	ADV	_	ExtPos=ADP	31	case	_	_
 29-30	del	_	_	_	_	_	_	_	_
-29	de	de	ADP	_	_	31	case	_	_
+29	de	de	ADP	_	_	28	fixed	_	_
 30	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
 31	grado	grado	NOUN	_	Gender=Masc|Number=Sing	27	obl	_	_
 32	de	de	ADP	_	_	34	case	_	_
 33	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	34	det	_	_
-34	SS	Ss	PROPN	_	_	31	nmod	_	_
+34	SS	SS	PROPN	_	_	31	nmod	_	_
 35	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	36	det	_	_
 36	equivalencia	equivalencia	NOUN	_	Gender=Fem|Number=Sing	27	obj	_	_
 37	respectiva	respectivo	ADJ	_	Gender=Fem|Number=Sing	36	amod	_	SpaceAfter=No
@@ -352097,7 +352097,7 @@
 55	eran	ser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	42	acl:relcl	_	_
 56	de	de	ADP	_	_	58	case	_	_
 57	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	58	det	_	_
-58	SS	Ss	PROPN	_	_	55	obl	_	_
+58	SS	SS	PROPN	_	_	55	obl	_	_
 59	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	60	expl:pv	_	_
 60	confundían	confundir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	27	advcl	_	_
 61	con	con	ADP	_	_	63	case	_	_
