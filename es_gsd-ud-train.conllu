@@ -25269,8 +25269,8 @@
 30	generación	generación	NOUN	_	Gender=Fem|Number=Sing	16	nmod	_	_
 31	de	de	ADP	_	_	32	case	_	_
 32	soluciones	solución	NOUN	_	Gender=Fem|Number=Plur	30	nmod	_	_
-33	ad	ad	X	_	Gender=Masc|Number=Plur|Person=3	34	dep	_	_
-34	hoc	hoc	X	_	Number=Sing|Person=1	32	appos	_	_
+33	ad	ad	X	_	_	34	dep	_	_
+34	hoc	hoc	X	_	_	32	nmod	_	_
 35	a	a	ADP	_	_	36	case	_	_
 36	problemáticas	problemático	NOUN	_	Gender=Fem|Number=Plur	32	nmod	_	_
 37	específicas	específico	ADJ	_	Gender=Fem|Number=Plur	36	amod	_	SpaceAfter=No
@@ -173713,8 +173713,8 @@
 35	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
 36	tribunal	tribunal	NOUN	_	Gender=Masc|Number=Sing	29	conj	_	_
 37	administrativo	administrativo	ADJ	_	Gender=Masc|Number=Sing	36	amod	_	_
-38	ad	ad	X	_	_	36	amod	_	_
-39	hoc	hoc	X	_	Gender=Masc|Number=Sing	38	fixed	_	SpaceAfter=No
+38	ad	ad	X	_	_	39	dep	_	_
+39	hoc	hoc	X	_	_	36	nmod	_	SpaceAfter=No
 40	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	29	punct	_	SpaceAfter=No
 41	.	.	PUNCT	_	PunctType=Peri	8	punct	_	_
 
@@ -432574,8 +432574,8 @@
 14	creó	crear	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 15	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
 16	equipo	equipo	NOUN	_	Gender=Masc|Number=Sing	14	obj	_	_
-17	ad	ad	ADJ	_	Gender=Masc|Number=Sing	16	amod	_	_
-18	hoc	hoc	PART	_	_	17	amod	_	_
+17	ad	ad	X	_	_	18	dep	_	_
+18	hoc	hoc	X	_	_	16	nmod	_	_
 19	para	para	ADP	_	_	20	mark	_	_
 20	averiguar	averiguar	VERB	_	VerbForm=Inf	14	advcl	_	_
 21	como	cómo	ADV	_	PronType=Int|Typo=Yes	24	advmod	_	CorrectForm=cómo
