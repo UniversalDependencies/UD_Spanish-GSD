@@ -12796,12 +12796,12 @@
 1	Entre	entre	ADP	_	_	4	case	_	_
 2	aproximadamente	aproximadamente	ADV	_	_	4	advmod	_	_
 3	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
-4	3300	3300	NOUN	_	_	19	obl	_	_
-5	aC	ac	X	_	_	4	appos	_	_
+4	3300	3300	NUM	_	NumForm=Digit|NumType=Card	19	obl	_	_
+5	aC	aC	PROPN	_	_	4	nmod	_	_
 6	a	a	ADP	_	_	7	case	_	_
-7	2000	2000	NOUN	_	_	4	nmod	_	_
-8	aC	ac	X	_	_	7	appos	_	SpaceAfter=No
-9	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
+7	2000	2000	NUM	_	NumForm=Digit|NumType=Card	19	obl	_	_
+8	aC	aC	PROPN	_	_	7	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
 10	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	_
 11	tribus	tribu	NOUN	_	Gender=Fem|Number=Plur	19	nsubj	_	_
 12	vecinas	vecino	ADJ	_	Gender=Fem|Number=Plur	11	amod	_	_
@@ -12811,7 +12811,7 @@
 16-17	del	_	_	_	_	_	_	_	_
 16	de	de	ADP	_	_	18	case	_	_
 17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
-18	Arenal	Arenal	PROPN	_	_	15	nmod	_	_
+18	Arenal	Arenal	PROPN	_	Gender=Masc|Number=Sing	15	nmod	_	_
 19	experimentó	experimentar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 20	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
 21	disminución	disminución	NOUN	_	Gender=Fem|Number=Sing	19	obj	_	_
