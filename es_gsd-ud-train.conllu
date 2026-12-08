@@ -104357,17 +104357,18 @@
 # text = Hacia el siglo VIII d.C. el arnés de tirante llegó a Occidente.
 1	Hacia	hacia	ADP	_	_	3	case	_	_
 2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
-3	siglo	siglo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	_
-4	VIII	viii	NUM	_	NumForm=Roman|NumType=Card	3	nummod	_	_
-5	d.C.	d.c.	ADJ	_	Number=Sing	3	amod	_	_
-6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
-7	arnés	arnés	NOUN	_	Gender=Masc|Number=Sing	10	nsubj	_	_
-8	de	de	ADP	_	_	9	case	_	_
-9	tirante	tirante	NOUN	_	Gender=Masc|Number=Sing	7	nmod	_	_
-10	llegó	llegar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
-11	a	a	ADP	_	_	12	case	_	_
-12	Occidente	Occidente	PROPN	_	_	10	obl	_	SpaceAfter=No
-13	.	.	PUNCT	_	PunctType=Peri	10	punct	_	_
+3	siglo	siglo	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	_
+4	VIII	viii	NUM	_	NumForm=Roman|NumType=Card	3	nmod	_	_
+5	d.	después	ADV	_	Abbr=Yes	3	advmod	_	SpaceAfter=No
+6	C.	Cristo	PROPN	_	Abbr=Yes	5	obl	_	_
+7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	arnés	arnés	NOUN	_	Gender=Masc|Number=Sing	11	nsubj	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	tirante	tirante	NOUN	_	Gender=Masc|Number=Sing	8	nmod	_	_
+11	llegó	llegar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+12	a	a	ADP	_	_	13	case	_	_
+13	Occidente	occidente	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	SpaceAfter=No
+14	.	.	PUNCT	_	PunctType=Peri	11	punct	_	_
 
 # sent_id = es-train-007-s416
 # text = Kitagawa celebra anualmente un festival de verano conocido como "Johnny 's Summary".
@@ -167645,32 +167646,33 @@
 9	150	150	NUM	_	NumForm=Digit|NumType=Card	7	nmod	_	_
 10	a	a	ADP	_	_	11	case	_	_
 11	200	200	NUM	_	NumForm=Digit|NumType=Card	7	nmod	_	_
-12	d.C.	d.c.	X	_	_	11	dep	_	_
-13	después	después	ADV	_	_	6	advmod	_	_
-14	de	de	ADP	_	_	16	case	_	_
-15	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
-16	erupción	erupción	NOUN	_	Gender=Fem|Number=Sing	13	obl	_	_
-17	de	de	ADP	_	_	19	case	_	_
-18	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
-19	volcán	volcán	NOUN	_	Gender=Masc|Number=Sing	16	nmod	_	_
-20	cercano	cercano	ADJ	_	Gender=Masc|Number=Sing	19	amod	_	SpaceAfter=No
-21	,	,	PUNCT	_	PunctType=Comm	22	punct	_	_
-22	Xitle	Xitle	PROPN	_	_	19	appos	_	SpaceAfter=No
-23	,	,	PUNCT	_	PunctType=Comm	22	punct	_	_
-24	a	a	ADP	_	ExtPos=ADP	31	mark	_	_
-25	pesar	pesar	VERB	_	VerbForm=Inf	24	fixed	_	_
-26	de	de	ADP	_	_	24	fixed	_	_
-27	que	que	SCONJ	_	_	31	mark	_	_
-28	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
-29	territorio	territorio	NOUN	_	Gender=Masc|Number=Sing	31	nsubj:pass	_	_
-30	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	31	aux:pass	_	_
-31	reocupado	reocupar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	16	nmod	_	_
-32	en	en	ADP	_	_	34	case	_	_
-33	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	34	det	_	_
-34	fecha	fecha	NOUN	_	Gender=Fem|Number=Sing	31	obl	_	_
-35	muy	mucho	ADV	_	_	36	advmod	_	_
-36	posterior	posterior	ADJ	_	Number=Sing	34	amod	_	SpaceAfter=No
-37	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
+12	d.	después	ADV	_	Abbr=Yes	11	advmod	_	SpaceAfter=No
+13	C.	Cristo	PROPN	_	Abbr=Yes	12	obl	_	_
+14	después	después	ADV	_	_	6	advmod	_	_
+15	de	de	ADP	_	_	17	case	_	_
+16	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	erupción	erupción	NOUN	_	Gender=Fem|Number=Sing	14	obl	_	_
+18	de	de	ADP	_	_	20	case	_	_
+19	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	volcán	volcán	NOUN	_	Gender=Masc|Number=Sing	17	nmod	_	_
+21	cercano	cercano	ADJ	_	Gender=Masc|Number=Sing	20	amod	_	SpaceAfter=No
+22	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
+23	Xitle	Xitle	PROPN	_	_	20	appos	_	SpaceAfter=No
+24	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
+25	a	a	ADP	_	ExtPos=ADP	32	mark	_	_
+26	pesar	pesar	VERB	_	VerbForm=Inf	25	fixed	_	_
+27	de	de	ADP	_	_	25	fixed	_	_
+28	que	que	SCONJ	_	_	32	mark	_	_
+29	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	territorio	territorio	NOUN	_	Gender=Masc|Number=Sing	32	nsubj:pass	_	_
+31	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	32	aux:pass	_	_
+32	reocupado	reocupar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	17	nmod	_	_
+33	en	en	ADP	_	_	35	case	_	_
+34	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	35	det	_	_
+35	fecha	fecha	NOUN	_	Gender=Fem|Number=Sing	32	obl	_	_
+36	muy	mucho	ADV	_	_	37	advmod	_	_
+37	posterior	posterior	ADJ	_	Number=Sing	35	amod	_	SpaceAfter=No
+38	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
 
 # sent_id = es-train-012-s32
 # text = Esto fue visto más estrictamente en los edificios de Minoru Yamasaki del World Trade Center.
