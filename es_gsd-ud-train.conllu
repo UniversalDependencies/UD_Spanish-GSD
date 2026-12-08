@@ -54813,8 +54813,8 @@
 32	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	33	det	_	_
 33	catafractos	catafracto	NOUN	_	Gender=Masc|Number=Plur	34	nsubj	_	_
 34	huyeron	huir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	3	parataxis	_	_
-35	a	a	ADP	_	ExtPos=ADV	38	advmod	_	_
-36	donde	donde	ADV	_	PronType=Rel	35	fixed	_	_
+35	a	a	ADP	_	_	36	case	_	_
+36	donde	donde	ADV	_	PronType=Rel	38	advmod	_	_
 37	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	38	det	_	_
 38	filas	fila	NOUN	_	Gender=Fem|Number=Plur	34	obl	_	_
 39	perdiendo	perder	VERB	_	VerbForm=Ger	34	advcl	_	_
