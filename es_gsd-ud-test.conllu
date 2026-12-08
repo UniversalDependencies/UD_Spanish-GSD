@@ -2178,13 +2178,14 @@
 38	,	,	PUNCT	_	PunctType=Comm	39	punct	_	_
 39	presentando	presentar	VERB	_	VerbForm=Ger	26	advcl	_	_
 40	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	_	_
-41	albumDust	albumdust	X	_	Gender=Masc|Number=Sing	39	obj	_	_
-42	durante	durante	ADP	_	_	45	case	_	_
-43	todo	todo	DET	_	Gender=Masc|Number=Sing|PronType=Tot	45	det	_	_
-44	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	45	det	_	_
-45	año	año	NOUN	_	Gender=Masc|Number=Sing	39	obl	_	_
-46	1996	1996	NUM	_	NumForm=Digit|NumType=Card	45	nummod	_	SpaceAfter=No
-47	.	.	PUNCT	_	PunctType=Peri	4	punct	_	_
+41	album	album	NOUN	_	Gender=Masc|Number=Sing	39	obj	_	CorrectSpaceAfter=Yes|SpaceAfter=No
+42	Dust	Dust	PROPN	_	_	41	appos	_	_
+43	durante	durante	ADP	_	_	46	case	_	_
+44	todo	todo	DET	_	Gender=Masc|Number=Sing|PronType=Tot	46	det	_	_
+45	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	46	det	_	_
+46	año	año	NOUN	_	Gender=Masc|Number=Sing	39	obl	_	_
+47	1996	1996	NUM	_	NumForm=Digit|NumType=Card	46	nmod	_	SpaceAfter=No
+48	.	.	PUNCT	_	PunctType=Peri	4	punct	_	_
 
 # sent_id = es-dev-003-s492A
 # text = Forma parte del universo de la saga Tekken.
