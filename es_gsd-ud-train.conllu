@@ -885,7 +885,7 @@
 5	de	de	ADP	_	_	6	case	_	_
 6	Universidades	universidades	NOUN	_	_	4	nmod	_	_
 7	Italianas	italiano	ADJ	_	Gender=Fem|Number=Plur	6	amod	_	_
-8	ICoN	Icon	PROPN	_	_	4	amod	_	SpaceAfter=No
+8	ICoN	ICoN	PROPN	_	_	4	amod	_	SpaceAfter=No
 9	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	4	punct	_	SpaceAfter=No
 10	;	;	PUNCT	_	PunctType=Semi	1	punct	_	_
 
@@ -926,7 +926,7 @@
 33	Ciencias	ciencia	NOUN	_	Gender=Fem|Number=Plur	30	conj	_	_
 34	de	de	ADP	_	_	35	case	_	_
 35	Kallmann	Kallmann	PROPN	_	_	26	nmod	_	_
-36	McKinnell	Mckinnell	PROPN	_	_	35	flat	_	_
+36	McKinnell	McKinnell	PROPN	_	_	35	flat	_	_
 37	&	&	PROPN	_	Number=Sing	35	appos	_	_
 38	Wood	Wood	PROPN	_	_	37	flat	_	_
 39	en	en	ADP	_	_	40	case	_	_
@@ -2585,7 +2585,7 @@
 6	a	a	ADP	_	_	7	case	_	_
 7	través	través	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	_
 8	de	de	ADP	_	_	9	case	_	_
-9	iTunes	Itunes	PROPN	_	Gender=Masc|Number=Plur	7	nmod	_	_
+9	iTunes	iTunes	PROPN	_	Gender=Masc|Number=Plur	7	nmod	_	_
 10	France	France	PROPN	_	_	9	flat	_	_
 11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
 12	28	28	NUM	_	NumForm=Digit|NumType=Card	7	nmod	_	_
@@ -2595,7 +2595,7 @@
 16	y	y	CCONJ	_	_	19	cc	_	_
 17	globalmente	globalmente	ADV	_	_	19	advmod	_	_
 18	en	en	ADP	_	_	19	case	_	_
-19	iTunes	Itunes	PROPN	_	_	5	conj	_	_
+19	iTunes	iTunes	PROPN	_	_	5	conj	_	_
 20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
 21	29	29	NUM	_	NumForm=Digit|NumType=Card	19	nmod	_	_
 22	de	de	ADP	_	_	23	case	_	_
@@ -3049,7 +3049,7 @@
 3	de	de	ADP	_	_	4	case	_	_
 4	Milán	Milán	PROPN	_	_	1	nmod	_	_
 5	y	y	CCONJ	_	_	6	cc	_	_
-6	McKee	Mckee	PROPN	_	_	1	conj	_	_
+6	McKee	McKee	PROPN	_	_	1	conj	_	_
 7	Gallery	Gallery	PROPN	_	_	6	flat	_	_
 8	de	de	ADP	_	_	10	case	_	_
 9	Nueva	nuevo	ADJ	_	Gender=Fem|Number=Sing	10	amod	_	_
@@ -6791,7 +6791,7 @@
 14	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux	_	_
 15	dejado	dejar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 16	a	a	ADP	_	_	17	case	_	_
-17	KazMetroStroy	Kazmetrostroy	PROPN	_	_	15	obj	_	SpaceAfter=No
+17	KazMetroStroy	KazMetroStroy	PROPN	_	_	15	obj	_	SpaceAfter=No
 18	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 19	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
 20	empresa	empresa	NOUN	_	Gender=Fem|Number=Sing	17	appos	_	_
@@ -11792,7 +11792,7 @@
 6	Spock	Spock	PROPN	_	_	4	obj	_	_
 7	y	y	CCONJ	_	_	9	cc	_	_
 8	a	a	ADP	_	_	9	case	_	_
-9	McCoy	Mccoy	PROPN	_	_	6	conj	_	_
+9	McCoy	McCoy	PROPN	_	_	6	conj	_	_
 10	a	a	ADP	_	_	12	case	_	_
 11	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
 12	arena	arena	NOUN	_	Gender=Fem|Number=Sing	4	obl	_	_
@@ -14711,7 +14711,7 @@
 # text = Algunos restaurantes McDonald 's de Nueva Inglaterra y las provincias marítimas de Canadá ofrecen lobster rolls en sus menús de verano bajo el nombre McLobster Roll.
 1	Algunos	alguno	DET	_	Gender=Masc|Number=Plur|PronType=Ind	2	det	_	_
 2	restaurantes	restaurante	NOUN	_	Number=Plur	14	nsubj	_	_
-3	McDonald	Mcdonald	PROPN	_	_	2	appos	_	_
+3	McDonald	McDonald	PROPN	_	_	2	appos	_	_
 4	's	's	X	_	Gender=Fem	3	dep	_	_
 5	de	de	ADP	_	_	7	case	_	_
 6	Nueva	nuevo	ADJ	_	Gender=Fem|Number=Sing	7	amod	_	_
@@ -14733,7 +14733,7 @@
 22	bajo	bajo	ADP	_	_	24	case	_	_
 23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
 24	nombre	nombre	NOUN	_	Gender=Masc|Number=Sing	14	obl	_	_
-25	McLobster	Mclobster	PROPN	_	_	24	appos	_	_
+25	McLobster	McLobster	PROPN	_	_	24	appos	_	_
 26	Roll	Roll	PROPN	_	_	25	flat	_	SpaceAfter=No
 27	.	.	PUNCT	_	PunctType=Peri	14	punct	_	_
 
@@ -21467,7 +21467,7 @@
 17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
 18	2000	2000	NUM	_	NumForm=Digit|NumType=Card	15	nmod	_	_
 19	de	de	ADP	_	_	20	case	_	_
-20	iMovie	Imovie	PROPN	_	Gender=Fem|Number=Sing	13	nmod	_	_
+20	iMovie	iMovie	PROPN	_	Gender=Fem|Number=Sing	13	nmod	_	_
 21	2	2	NUM	_	NumForm=Digit|NumType=Card	20	nummod	_	SpaceAfter=No
 22	.	.	PUNCT	_	PunctType=Peri	10	punct	_	_
 
@@ -25638,7 +25638,7 @@
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
 17	sargento	sargento	NOUN	_	Gender=Masc|Number=Sing	13	conj	_	_
 18	David	David	PROPN	_	_	17	appos	_	_
-19	McLean	Mclean	PROPN	_	_	18	flat	_	SpaceAfter=No
+19	McLean	McLean	PROPN	_	_	18	flat	_	SpaceAfter=No
 20	.	.	PUNCT	_	PunctType=Peri	5	punct	_	_
 
 # sent_id = es-train-002-s305
@@ -28968,7 +28968,7 @@
 28	millones	millón	NOUN	_	Gender=Masc|Number=Plur	24	nmod	_	_
 29	obtenidos	obtener	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part	28	acl	_	_
 30	por	por	ADP	_	_	31	case	_	_
-31	easyJet	Easyjet	PROPN	_	Gender=Masc|Number=Sing	29	obl:agent	_	SpaceAfter=No
+31	easyJet	easyJet	PROPN	_	Gender=Masc|Number=Sing	29	obl:agent	_	SpaceAfter=No
 32	.	.	PUNCT	_	PunctType=Peri	6	punct	_	_
 
 # sent_id = es-train-002-s414
@@ -30257,7 +30257,7 @@
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	Programa	Programa	PROPN	_	_	3	obj	_	_
 6	de	de	ADP	_	_	7	case	_	_
-7	CiberVoluntarios	Cibervoluntarios	PROPN	_	_	5	nmod	_	_
+7	CiberVoluntarios	CiberVoluntarios	PROPN	_	_	5	nmod	_	_
 8	que	que	PRON	_	PronType=Rel	9	nsubj	_	_
 9	recluta	reclutar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	SpaceAfter=No
 10	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
@@ -38229,7 +38229,7 @@
 1	Felicidades	felicidad	NOUN	_	Number=Plur	0	root	_	_
 2	amigos	amigo	NOUN	_	Gender=Masc|Number=Plur	1	dep	_	_
 3	de	de	ADP	_	_	4	case	_	_
-4	LadyFlor	Ladyflor	PROPN	_	_	2	nmod	_	SpaceAfter=No
+4	LadyFlor	LadyFlor	PROPN	_	_	2	nmod	_	SpaceAfter=No
 5	!	!	PUNCT	_	PunctSide=Fin|PunctType=Excl	1	punct	_	_
 
 # sent_id = es-train-003-s232
@@ -41164,7 +41164,7 @@
 46	como	como	SCONJ	_	_	47	case	_	_
 47	PNV	Pnv	PROPN	_	_	44	nmod	_	_
 48	y	y	CCONJ	_	_	49	cc	_	_
-49	CiU	Ciu	PROPN	_	_	47	conj	_	SpaceAfter=No
+49	CiU	CiU	PROPN	_	_	47	conj	_	SpaceAfter=No
 50	.	.	PUNCT	_	PunctType=Peri	11	punct	_	_
 
 # sent_id = es-train-003-s329
@@ -42950,7 +42950,7 @@
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
 7	diseño	diseño	NOUN	_	Gender=Masc|Number=Sing	3	nmod	_	_
 8	de	de	ADP	_	_	9	case	_	_
-9	HiPER	Hiper	PROPN	_	_	7	nmod	_	SpaceAfter=No
+9	HiPER	HiPER	PROPN	_	_	7	nmod	_	SpaceAfter=No
 10	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
 11	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
 12	dos	dos	NUM	_	Number=Plur|NumForm=Word|NumType=Card	13	nummod	_	_
@@ -44333,7 +44333,7 @@
 14	para	para	ADP	_	_	15	case	_	_
 15	PC	Pc	PROPN	_	_	11	nmod	_	SpaceAfter=No
 16	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
-17	PlayStation	Playstation	PROPN	_	_	15	conj	_	_
+17	PlayStation	PlayStation	PROPN	_	_	15	conj	_	_
 18	3	3	NUM	_	NumForm=Digit|NumType=Card	17	nummod	_	_
 19	y	y	CCONJ	_	_	20	cc	_	_
 20	Xbox	Xbox	PROPN	_	_	15	conj	_	_
@@ -48064,7 +48064,7 @@
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
 7	editor	editor	NOUN	_	Gender=Masc|Number=Sing	11	nsubj	_	_
 8	de	de	ADP	_	_	9	case	_	_
-9	WikiLeaks	Wikileaks	PROPN	_	_	7	nmod	_	_
+9	WikiLeaks	WikiLeaks	PROPN	_	_	7	nmod	_	_
 10	está	estar	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	_
 11	detenido	detenido	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	0	root	_	_
 12	por	por	ADP	_	_	14	case	_	_
@@ -50425,7 +50425,7 @@
 31	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	aux	_	_
 32	indicado	indicar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	19	conj	_	_
 33	que	que	SCONJ	_	_	35	mark	_	_
-34	CiU	Ciu	PROPN	_	_	35	nsubj	_	_
+34	CiU	CiU	PROPN	_	_	35	nsubj	_	_
 35	trata	tratar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	ccomp	_	_
 36	de	de	ADP	_	_	37	mark	_	_
 37	confundir	confundir	VERB	_	VerbForm=Inf	35	advcl	_	_
@@ -51979,7 +51979,7 @@
 1	La	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
 2	website	website	X	_	Gender=Fem|Number=Sing	11	nsubj	_	_
 3	de	de	ADP	_	_	4	case	_	_
-4	LinkedIn	Linkedin	PROPN	_	_	2	nmod	_	_
+4	LinkedIn	LinkedIn	PROPN	_	_	2	nmod	_	_
 5	que	que	PRON	_	PronType=Rel	7	nsubj:pass	_	_
 6	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	aux:pass	_	_
 7	lanzada	lanzar	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	2	acl:relcl	_	_
@@ -52113,7 +52113,7 @@
 13	campeón	campeón	NOUN	_	Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
 14	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
-16	VfL	Vfl	PROPN	_	Gender=Masc|Number=Sing	13	appos	_	_
+16	VfL	VfL	PROPN	_	Gender=Masc|Number=Sing	13	appos	_	_
 17	Wolfsburg	Wolfsburg	PROPN	_	_	16	flat	_	SpaceAfter=No
 18	.	.	PUNCT	_	PunctType=Peri	4	punct	_	_
 
@@ -56168,7 +56168,7 @@
 1	Están	estar	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
 2	disponibles	disponible	ADJ	_	Number=Plur	0	root	_	_
 3	en	en	ADP	_	_	4	case	_	_
-4	SourceOECD	Sourceoecd	PROPN	_	_	2	nmod	_	SpaceAfter=No
+4	SourceOECD	SourceOECD	PROPN	_	_	2	nmod	_	SpaceAfter=No
 5	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 6	así	así	ADV	_	ExtPos=CCONJ	10	cc	_	_
 7	como	como	SCONJ	_	_	6	fixed	_	_
@@ -61784,7 +61784,7 @@
 22	Game	Game	PROPN	_	Number=Sing	21	flat	_	_
 23	Cube	Cube	PROPN	_	_	21	flat	_	_
 24	y	y	CCONJ	_	_	25	cc	_	_
-25	PlayStation	Playstation	PROPN	_	_	21	conj	_	_
+25	PlayStation	PlayStation	PROPN	_	_	21	conj	_	_
 26	2	2	NUM	_	NumForm=Digit|NumType=Card	25	nummod	_	SpaceAfter=No
 27	.	.	PUNCT	_	PunctType=Peri	10	punct	_	_
 
@@ -61804,7 +61804,7 @@
 12	Tide	Tide	PROPN	_	_	10	flat	_	SpaceAfter=No
 13	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
 14	Antonio	Antonio	PROPN	_	_	8	appos	_	_
-15	McDyess	Mcdyess	PROPN	_	_	14	flat	_	SpaceAfter=No
+15	McDyess	McDyess	PROPN	_	_	14	flat	_	SpaceAfter=No
 16	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
 17	quien	quien	PRON	_	Number=Sing|PronType=Rel	19	nsubj	_	_
 18	jamás	jamás	ADV	_	_	19	advmod	_	_
@@ -63328,7 +63328,7 @@
 13	de	de	ADP	_	_	15	case	_	_
 14	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
 15	tienda	tienda	NOUN	_	Gender=Fem|Number=Sing	12	obl	_	_
-16	iTunes	Itunes	PROPN	_	_	15	appos	_	_
+16	iTunes	iTunes	PROPN	_	_	15	appos	_	_
 17	no	no	ADV	_	Polarity=Neg	18	advmod	_	_
 18	mucho	mucho	ADV	_	_	24	advmod	_	_
 19	después	después	ADV	_	_	12	advcl	_	_
@@ -73377,7 +73377,7 @@
 26	United	United	PROPN	_	_	25	amod	_	_
 27	ante	ante	ADP	_	_	29	case	_	_
 28	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
-29	MetroStars	Metrostars	PROPN	_	_	22	nmod	_	SpaceAfter=No
+29	MetroStars	MetroStars	PROPN	_	_	22	nmod	_	SpaceAfter=No
 30	.	.	PUNCT	_	PunctType=Peri	7	punct	_	_
 
 # sent_id = es-train-005-s393
@@ -78006,7 +78006,7 @@
 19	de	de	ADP	_	_	21	case	_	_
 20	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
 21	estética	estética	NOUN	_	Gender=Fem|Number=Sing	18	obl	_	_
-22	WinPho	Winpho	PROPN	_	_	21	appos	_	SpaceAfter=No
+22	WinPho	WinPho	PROPN	_	_	21	appos	_	SpaceAfter=No
 23	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 24	puede	poder	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	aux	_	_
 25	ser	ser	AUX	_	VerbForm=Inf	27	cop	_	_
@@ -82335,7 +82335,7 @@
 47	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	45	punct	_	SpaceAfter=No
 48	,	,	PUNCT	_	PunctType=Comm	49	punct	_	_
 49	Danica	Danica	PROPN	_	_	34	conj	_	_
-50	McKellar	Mckellar	PROPN	_	_	49	flat	_	_
+50	McKellar	McKellar	PROPN	_	_	49	flat	_	_
 51	y	y	CCONJ	_	_	52	cc	_	_
 52	Josh	Josh	PROPN	_	_	49	conj	_	_
 53	Saviano	Saviano	PROPN	_	_	52	flat	_	_
@@ -85227,7 +85227,7 @@
 9	mal	mal	ADJ	_	_	10	amod	_	_
 10	golpe	golpe	NOUN	_	Gender=Masc|Number=Sing	0	root	_	_
 11	para	para	ADP	_	_	12	case	_	_
-12	OpenBSD	Openbsd	PROPN	_	_	10	nmod	_	_
+12	OpenBSD	OpenBSD	PROPN	_	_	10	nmod	_	_
 13	como	como	SCONJ	_	_	15	case	_	_
 14	algunos	alguno	PRON	_	Gender=Masc|Number=Plur|PronType=Ind	15	nsubj	_	_
 15	vaticinaban	vaticinar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	10	advcl	_	SpaceAfter=No
@@ -89001,9 +89001,9 @@
 17	de	de	ADP	_	_	18	case	_	_
 18	aplicaciones	aplicación	NOUN	_	Gender=Fem|Number=Plur	16	nmod	_	_
 19	para	para	ADP	_	_	20	case	_	_
-20	iPhone	Iphone	PROPN	_	Gender=Masc|Number=Sing	18	nmod	_	_
+20	iPhone	iPhone	PROPN	_	Gender=Masc|Number=Sing	18	nmod	_	_
 21	y	y	CCONJ	_	_	22	cc	_	_
-22	iPod	Ipod	PROPN	_	Gender=Masc|Number=Sing	20	conj	_	_
+22	iPod	iPod	PROPN	_	Gender=Masc|Number=Sing	20	conj	_	_
 23	Touch	Touch	PROPN	_	_	22	flat	_	_
 24	en	en	ADP	_	_	25	case	_	_
 25	México	México	PROPN	_	_	8	obl	_	_
@@ -93057,7 +93057,7 @@
 14	Champions	Champions	PROPN	_	_	12	nmod	_	_
 15	contra	contra	ADP	_	_	16	case	_	_
 16	Drew	Drew	PROPN	_	_	10	obl	_	_
-17	McIntyre	Mcintyre	PROPN	_	_	16	flat	_	_
+17	McIntyre	McIntyre	PROPN	_	_	16	flat	_	_
 18	&	&	CCONJ	_	_	22	cc	_	_
 19	"	"	PUNCT	_	PunctType=Quot	20	punct	_	SpaceAfter=No
 20	Dashing	Dashing	PROPN	_	_	16	conj	_	SpaceAfter=No
@@ -97346,7 +97346,7 @@
 # text = Salió en YouTube el 1 de julio y el 3 de julio salió en MTV.
 1	Salió	salir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 2	en	en	ADP	_	_	3	case	_	_
-3	YouTube	Youtube	PROPN	_	_	1	obl	_	_
+3	YouTube	YouTube	PROPN	_	_	1	obl	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	1	1	NUM	_	NumForm=Digit|NumType=Card	1	obl	_	_
 6	de	de	ADP	_	_	7	case	_	_
@@ -97565,7 +97565,7 @@
 13	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
 14	empresa	empresa	NOUN	_	Gender=Fem|Number=Sing	11	obl:agent	_	_
 15	farmacéutica	farmacéutico	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	_
-16	AstraZeneca	Astrazeneca	PROPN	_	_	14	appos	_	SpaceAfter=No
+16	AstraZeneca	AstraZeneca	PROPN	_	_	14	appos	_	SpaceAfter=No
 17	.	.	PUNCT	_	PunctType=Peri	6	punct	_	_
 
 # sent_id = es-train-007-s189
@@ -104525,7 +104525,7 @@
 18	con	con	ADP	_	_	20	case	_	_
 19	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
 20	compañía	compañía	NOUN	_	Gender=Fem|Number=Sing	15	obl	_	_
-21	CompuGraphic	Compugraphic	PROPN	_	_	20	appos	_	SpaceAfter=No
+21	CompuGraphic	CompuGraphic	PROPN	_	_	20	appos	_	SpaceAfter=No
 22	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
 23	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	24	det	_	_
 24	cual	cual	PRON	_	Number=Sing|PronType=Rel	25	nsubj	_	_
@@ -108335,7 +108335,7 @@
 21	flash	flash	NOUN	_	Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
 22	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
 23	navegador	navegador	NOUN	_	Gender=Masc|Number=Sing	6	conj	_	_
-24	WebKit	Webkit	PROPN	_	_	23	appos	_	_
+24	WebKit	WebKit	PROPN	_	_	23	appos	_	_
 25	de	de	ADP	_	_	26	case	_	_
 26	código	código	NOUN	_	Gender=Masc|Number=Sing	23	nmod	_	_
 27	abierto	abierto	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	26	amod	_	SpaceAfter=No
@@ -112915,7 +112915,7 @@
 30	video	vídeo	NOUN	_	Gender=Masc|Number=Sing|Typo=Yes	31	dep	_	CorrectForm=vídeo
 31	juegos	juego	NOUN	_	Gender=Masc|Number=Plur	27	obl	_	_
 32	WWE	wwe	X	_	_	33	compound	_	_
-33	SmackDown	smackdown	X	_	_	31	appos	_	SpaceAfter=No
+33	SmackDown	SmackDown	X	_	_	31	appos	_	SpaceAfter=No
 34	!	!	PUNCT	_	PunctSide=Fin|PunctType=Excl	3	punct	_	_
 
 # sent_id = es-train-008-s215
@@ -116331,7 +116331,7 @@
 4	que	que	PRON	_	PronType=Rel	8	obj	_	_
 5	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	cliente	cliente	NOUN	_	Number=Sing	8	nsubj	_	_
-7	TopBT	Topbt	PROPN	_	_	6	appos	_	_
+7	TopBT	TopBT	PROPN	_	_	6	appos	_	_
 8	envía	enviar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	_
 9	o	o	CCONJ	_	_	10	cc	_	_
 10	recibe	recibir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	SpaceAfter=No
@@ -117977,7 +117977,7 @@
 8	a	a	ADP	_	_	10	case	_	_
 9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
 10	programa	programa	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	_
-11	BlueBiz	Bluebiz	PROPN	_	_	10	appos	_	_
+11	BlueBiz	BlueBiz	PROPN	_	_	10	appos	_	_
 12	de	de	ADP	_	_	13	case	_	_
 13	Air	Air	PROPN	_	_	10	nmod	_	_
 14	France	France	PROPN	_	_	13	flat	_	_
@@ -127222,7 +127222,7 @@
 15	protagonistas	protagonista	NOUN	_	Number=Plur	12	nmod	_	_
 16	de	de	ADP	_	_	17	case	_	_
 17	Fibber	Fibber	PROPN	_	_	15	nmod	_	_
-18	McGee	Mcgee	PROPN	_	_	17	flat	_	_
+18	McGee	McGee	PROPN	_	_	17	flat	_	_
 19	and	and	CCONJ	_	_	20	cc	_	_
 20	Molly	Molly	PROPN	_	_	17	conj	_	SpaceAfter=No
 21	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
@@ -137100,12 +137100,12 @@
 18	Windows	Windows	PROPN	_	_	16	nmod	_	SpaceAfter=No
 19	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	12	punct	_	_
 20	y	y	CCONJ	_	_	21	cc	_	_
-21	AppleWorks	Appleworks	PROPN	_	_	8	conj	_	SpaceAfter=No
+21	AppleWorks	AppleWorks	PROPN	_	_	8	conj	_	SpaceAfter=No
 22	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
 23	a	a	ADP	_	_	24	case	_	_
 24	veces	vez	NOUN	_	Gender=Fem|Number=Plur	26	nmod	_	_
 25	llamada	llamar	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part	21	acl	_	_
-26	ClarisWorks	Clarisworks	PROPN	_	_	25	xcomp	_	_
+26	ClarisWorks	ClarisWorks	PROPN	_	_	25	xcomp	_	_
 27	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	28	punct	_	SpaceAfter=No
 28	disponible	disponible	ADJ	_	Number=Sing	21	amod	_	_
 29	tanto	tanto	ADV	_	_	32	cc	_	_
@@ -139999,7 +139999,7 @@
 22	,	,	PUNCT	_	PunctType=Comm	23	punct	_	_
 23	Familypedia	Familypedia	PROPN	_	_	13	conj	_	SpaceAfter=No
 24	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
-25	OpenEI	Openei	PROPN	_	_	13	conj	_	SpaceAfter=No
+25	OpenEI	OpenEI	PROPN	_	_	13	conj	_	SpaceAfter=No
 26	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
 27	Oh	Oh	PROPN	_	_	13	conj	_	_
 28	Internet	Internet	PROPN	_	_	27	flat	_	_
@@ -140851,7 +140851,7 @@
 3	y	y	CCONJ	_	_	4	cc	_	_
 4	1969	1969	NUM	_	NumForm=Digit|NumType=Card	2	conj	_	SpaceAfter=No
 5	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
-6	McCartney	Mccartney	PROPN	_	_	7	nsubj	_	_
+6	McCartney	McCartney	PROPN	_	_	7	nsubj	_	_
 7	expresó	expresar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 8	en	en	ADP	_	_	12	case	_	_
 9	más	más	ADV	_	Degree=Cmp	11	advmod	_	_
@@ -142955,7 +142955,7 @@
 5	cargo	cargo	NOUN	_	Gender=Masc|Number=Sing	2	nmod	_	_
 6	de	de	ADP	_	_	8	case	_	_
 7	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	8	det	_	_
-8	BlackBerry	Blackberry	PROPN	_	_	5	nmod	_	_
+8	BlackBerry	BlackBerry	PROPN	_	_	5	nmod	_	_
 9	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
 10	la	él	PRON	_	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	0	root	_	_
 11	que	que	PRON	_	PronType=Rel	15	nsubj	_	_
@@ -143098,7 +143098,7 @@
 12	Tide	Tide	PROPN	_	_	10	flat	_	SpaceAfter=No
 13	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
 14	Antonio	Antonio	PROPN	_	_	8	appos	_	_
-15	McDyess	Mcdyess	PROPN	_	_	14	flat	_	SpaceAfter=No
+15	McDyess	McDyess	PROPN	_	_	14	flat	_	SpaceAfter=No
 16	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
 17	quien	quien	PRON	_	Number=Sing|PronType=Rel	19	nsubj	_	_
 18	jamás	jamás	ADV	_	_	19	advmod	_	_
@@ -148255,7 +148255,7 @@
 16	en	en	ADP	_	_	18	case	_	_
 17	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	_	_
 18	que	que	PRON	_	PronType=Rel	20	obl	_	_
-19	iTunes	Itunes	PROPN	_	Gender=Masc|Number=Plur	20	nsubj	_	_
+19	iTunes	iTunes	PROPN	_	Gender=Masc|Number=Plur	20	nsubj	_	_
 20	permite	permitir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	acl:relcl	_	_
 21	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
 22	descarga	descarga	NOUN	_	Gender=Fem|Number=Sing	20	obj	_	_
@@ -151096,7 +151096,7 @@
 14	/	/	PUNCT	_	PunctType=Colo	15	punct	_	_
 15	salida	salida	NOUN	_	Gender=Fem|Number=Sing	13	conj	_	_
 16	de	de	ADP	_	_	17	case	_	_
-17	TeX	Tex	PROPN	_	_	13	nmod	_	_
+17	TeX	TeX	PROPN	_	_	13	nmod	_	_
 18	para	para	ADP	_	_	21	mark	_	_
 19	que	que	SCONJ	_	_	21	mark	_	_
 20	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	21	expl:pv	_	_
@@ -155437,7 +155437,7 @@
 22	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 23	nuestros	nuestro	DET	_	Gender=Masc|Number=Plur|Number[psor]=Plur|Person=1|Poss=Yes|PronType=Prs	24	det	_	_
 24	camiones	camión	NOUN	_	Gender=Masc|Number=Plur	27	nsubj	_	_
-25	KamAZ	Kamaz	PROPN	_	_	24	appos	_	_
+25	KamAZ	KamAZ	PROPN	_	_	24	appos	_	_
 26	son	ser	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	cop	_	_
 27	irremplazables	irremplazable	ADJ	_	Number=Plur	0	root	_	_
 28	para	para	ADP	_	_	29	case	_	_
@@ -167012,7 +167012,7 @@
 
 # sent_id = es-train-012-s11
 # text = EmperorLinux comienza a comercializar portátiles especialmente configurados con distribuciones modificadas de Linux para asegurar la usabilidad.
-1	EmperorLinux	Emperorlinux	PROPN	_	_	2	nsubj	_	_
+1	EmperorLinux	EmperorLinux	PROPN	_	_	2	nsubj	_	_
 2	comienza	comenzar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	a	a	ADP	_	_	4	mark	_	_
 4	comercializar	comercializar	VERB	_	VerbForm=Inf	2	xcomp	_	_
@@ -167126,7 +167126,7 @@
 # sent_id = es-train-012-s15
 # text = En GoldenEye 007 (videojuego de 2010) y GoldenEye 007: Reloaded aparece Jaws (con la caracterización física de Richard Kiel) como personaje conjugable en modo Multiplayer.
 1	En	en	ADP	_	_	2	case	_	_
-2	GoldenEye	Goldeneye	PROPN	_	_	14	obl	_	_
+2	GoldenEye	GoldenEye	PROPN	_	_	14	obl	_	_
 3	007	007	NUM	_	NumForm=Digit|NumType=Card	2	flat	_	_
 4	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	5	punct	_	SpaceAfter=No
 5	videojuego	videojuego	NOUN	_	Gender=Masc|Number=Sing	2	appos	_	_
@@ -167134,7 +167134,7 @@
 7	2010	2010	NUM	_	NumForm=Digit|NumType=Card	5	nmod	_	SpaceAfter=No
 8	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	5	punct	_	_
 9	y	y	CCONJ	_	_	10	cc	_	_
-10	GoldenEye	Goldeneye	PROPN	_	_	2	conj	_	_
+10	GoldenEye	GoldenEye	PROPN	_	_	2	conj	_	_
 11	007	007	NUM	_	NumForm=Digit|NumType=Card	10	flat	_	SpaceAfter=No
 12	:	:	PUNCT	_	PunctType=Colo	13	punct	_	_
 13	Reloaded	Reloaded	PROPN	_	_	10	amod	_	_
@@ -175254,7 +175254,7 @@
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	programa	programa	NOUN	_	Gender=Masc|Number=Sing	3	nmod	_	SpaceAfter=No
 7	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
-8	CariDee	Caridee	PROPN	_	_	9	nsubj	_	_
+8	CariDee	CariDee	PROPN	_	_	9	nsubj	_	_
 9	ganó	ganar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 10	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
 11	papel	papel	NOUN	_	Gender=Fem|Number=Sing	9	obj	_	_
@@ -178683,7 +178683,7 @@
 5	IEEE	Ieee	PROPN	_	_	4	appos	_	_
 6	754	754	NUM	_	NumForm=Digit|NumType=Card	5	nummod	_	_
 7	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	8	punct	_	SpaceAfter=No
-8	NaN	Nan	PROPN	_	_	4	appos	_	_
+8	NaN	NaN	PROPN	_	_	4	appos	_	_
 9	&lt;	&lt;	X	_	_	8	nmod	_	_
 10	=	=	SYM	_	_	9	conj	_	_
 11	infinito	infinito	ADJ	_	Gender=Masc|Number=Sing	8	obj	_	SpaceAfter=No
@@ -181347,10 +181347,10 @@
 
 # sent_id = es-train-012-s481
 # text = SlideFinder ("EncuentraDiapositivas" en español) es un buscador especializado en búsqueda de presentaciones Microsoft PowerPoint.
-1	SlideFinder	Slidefinder	PROPN	_	_	11	nsubj	_	_
+1	SlideFinder	SlideFinder	PROPN	_	_	11	nsubj	_	_
 2	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	4	punct	_	SpaceAfter=No
 3	"	"	PUNCT	_	PunctType=Quot	4	punct	_	SpaceAfter=No
-4	EncuentraDiapositivas	Encuentradiapositivas	PROPN	_	_	1	appos	_	SpaceAfter=No
+4	EncuentraDiapositivas	EncuentraDiapositivas	PROPN	_	_	1	appos	_	SpaceAfter=No
 5	"	"	PUNCT	_	PunctType=Quot	4	punct	_	_
 6	en	en	ADP	_	_	7	case	_	_
 7	español	español	NOUN	_	Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
@@ -181364,7 +181364,7 @@
 15	de	de	ADP	_	_	16	case	_	_
 16	presentaciones	presentación	NOUN	_	Gender=Fem|Number=Plur	14	nmod	_	_
 17	Microsoft	Microsoft	PROPN	_	_	16	appos	_	_
-18	PowerPoint	Powerpoint	PROPN	_	_	17	flat	_	SpaceAfter=No
+18	PowerPoint	PowerPoint	PROPN	_	_	17	flat	_	SpaceAfter=No
 19	.	.	PUNCT	_	PunctType=Peri	11	punct	_	_
 
 # sent_id = es-train-012-s482
@@ -181508,7 +181508,7 @@
 8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
 9	edificio	edificio	NOUN	_	Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
 10	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
-11	UnionBank	Unionbank	PROPN	_	_	6	appos	_	SpaceAfter=No
+11	UnionBank	UnionBank	PROPN	_	_	6	appos	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
 13	también	también	ADV	_	_	14	advmod	_	_
 14	tiene	tener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -193273,7 +193273,7 @@
 15-16	del	_	_	_	_	_	_	_	_
 15	de	de	ADP	_	_	17	case	_	_
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
-17	SuperDraft	Superdraft	PROPN	_	_	8	nmod	_	_
+17	SuperDraft	SuperDraft	PROPN	_	_	8	nmod	_	_
 18	de	de	ADP	_	_	20	case	_	_
 19	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
 20	MLS	Mls	PROPN	_	_	17	nmod	_	_
@@ -197367,7 +197367,7 @@
 10	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	11	det	_	_
 11	software	software	NOUN	_	Gender=Masc|Number=Sing	14	nsubj	_	_
 12	para	para	ADP	_	_	13	case	_	_
-13	iPad	Ipad	PROPN	_	Gender=Fem|Number=Sing	11	nmod	_	_
+13	iPad	iPad	PROPN	_	Gender=Fem|Number=Sing	11	nmod	_	_
 14	mostrará	mostrar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	8	ccomp	_	_
 15	casi	casi	ADV	_	_	18	advmod	_	_
 16	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	18	det	_	_
@@ -197377,7 +197377,7 @@
 20	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
 21	versión	versión	NOUN	_	Gender=Fem|Number=Sing	17	nmod	_	_
 22	para	para	ADP	_	_	23	mark	_	_
-23	iPhone	Iphone	PROPN	_	_	21	nmod	_	SpaceAfter=No
+23	iPhone	iPhone	PROPN	_	_	21	nmod	_	SpaceAfter=No
 24	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
 25	pero	pero	CCONJ	_	_	27	cc	_	_
 26	obviamente	obviamente	ADV	_	_	27	advmod	_	_
@@ -197738,10 +197738,10 @@
 
 # sent_id = es-train-014-s12
 # text = OpenGL ES (OpenGL for Embedded Systems) es una variante simplificada de la API gráfica OpenGL diseñada para dispositivos integrados tales como teléfonos móviles, PDAs y consolas de videojuegos.
-1	OpenGL	Opengl	PROPN	_	Number=Sing	11	nsubj	_	_
+1	OpenGL	OpenGL	PROPN	_	Number=Sing	11	nsubj	_	_
 2	ES	Ser	PROPN	_	_	1	appos	_	_
 3	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	4	punct	_	SpaceAfter=No
-4	OpenGL	Opengl	PROPN	_	Gender=Masc|Number=Sing	1	appos	_	_
+4	OpenGL	OpenGL	PROPN	_	Gender=Masc|Number=Sing	1	appos	_	_
 5	for	for	ADP	_	_	7	case	_	_
 6	Embedded	Embedded	PROPN	_	_	7	amod	_	_
 7	Systems	Systems	PROPN	_	_	4	nmod	_	SpaceAfter=No
@@ -197754,7 +197754,7 @@
 14	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
 15	API	api	NOUN	_	_	11	nmod	_	_
 16	gráfica	gráfico	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	_
-17	OpenGL	Opengl	PROPN	_	_	15	appos	_	_
+17	OpenGL	OpenGL	PROPN	_	_	15	appos	_	_
 18	diseñada	diseñar	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	11	acl	_	_
 19	para	para	ADP	_	_	20	case	_	_
 20	dispositivos	dispositivo	NOUN	_	Gender=Masc|Number=Plur	18	obl	_	_
@@ -207907,7 +207907,7 @@
 # sent_id = es-train-014-s340
 # text = The iRegular project es un proyecto educativo que pretende enseñar los verbos irregulares de una forma visual y sencilla.
 1	The	the	DET	_	PronType=Ind	2	det	_	_
-2	iRegular	Iregular	PROPN	_	Number=Sing	6	nsubj	_	_
+2	iRegular	iRegular	PROPN	_	Number=Sing	6	nsubj	_	_
 3	project	project	PROPN	_	Gender=Masc|Number=Sing	2	flat	_	_
 4	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
 5	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
@@ -210772,7 +210772,7 @@
 2	resolver	resolver	VERB	_	VerbForm=Inf	6	advcl	_	_
 3	este	este	DET	_	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	_
 4	problema	problema	NOUN	_	Gender=Masc|Number=Sing	2	obj	_	_
-5	HiPER	Hiper	PROPN	_	_	6	nsubj	_	_
+5	HiPER	HiPER	PROPN	_	_	6	nsubj	_	_
 6	utiliza	utilizar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 7	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	técnica	técnica	NOUN	_	Gender=Fem|Number=Sing	6	obj	_	_
@@ -212667,7 +212667,7 @@
 18	por	por	ADP	_	_	19	case	_	_
 19	internet	internet	NOUN	_	Gender=Masc|Number=Sing	15	nmod	_	_
 20	en	en	ADP	_	_	21	case	_	_
-21	SeeSaw	Seesaw	PROPN	_	_	15	nmod	_	SpaceAfter=No
+21	SeeSaw	SeeSaw	PROPN	_	_	15	nmod	_	SpaceAfter=No
 22	,	,	PUNCT	_	PunctType=Comm	26	punct	_	_
 23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
 24	cuál	cuál	PRON	_	Number=Sing|PronType=Int	26	nsubj:pass	_	_
@@ -223704,7 +223704,7 @@
 10	a	a	ADP	_	_	11	mark	_	_
 11	circular	circular	VERB	_	VerbForm=Inf	9	advcl	_	_
 12	en	en	ADP	_	_	13	case	_	_
-13	YouTube	Youtube	PROPN	_	_	9	obl	_	_
+13	YouTube	YouTube	PROPN	_	_	9	obl	_	_
 14	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
 15	escena	escena	NOUN	_	Gender=Fem|Number=Sing	9	obj	_	_
 16	emocionante	emocionante	ADJ	_	Number=Sing	15	amod	_	_
@@ -228329,7 +228329,7 @@
 25	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
 26	Lord	Lord	PROPN	_	_	23	obl:arg	_	_
 27	diputado	diputado	PROPN	_	Gender=Masc|Number=Sing	26	appos	_	_
-28	FitzWilliam	Fitzwilliam	PROPN	_	_	26	appos	_	_
+28	FitzWilliam	FitzWilliam	PROPN	_	_	26	appos	_	_
 29	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
 30	control	control	NOUN	_	Gender=Masc|Number=Sing	23	obj	_	_
 31	de	de	ADP	_	_	33	case	_	_
@@ -236263,7 +236263,7 @@
 27	Nevel	Nevel	PROPN	_	_	28	nsubj	_	_
 28	regresa	regresar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
 29	a	a	ADP	_	_	30	case	_	_
-30	iCarly	Icarly	PROPN	_	_	28	obl	_	_
+30	iCarly	iCarly	PROPN	_	_	28	obl	_	_
 31	para	para	ADP	_	_	32	mark	_	_
 32-33	jugarles	_	_	_	_	_	_	_	_
 32	jugar	jugar	VERB	_	VerbForm=Inf	28	advcl	_	_
@@ -245083,7 +245083,7 @@
 
 # sent_id = es-train-017-s73
 # text = McCormack asegura que sintió su piel como la de un «cerdo asado, crujiente por fuera pero suave por dentro».
-1	McCormack	Mccormack	PROPN	_	_	2	nsubj	_	_
+1	McCormack	McCormack	PROPN	_	_	2	nsubj	_	_
 2	asegura	asegurar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	que	que	SCONJ	_	_	4	mark	_	_
 4	sintió	sentir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	ccomp	_	_
@@ -246502,7 +246502,7 @@
 11	dijo	decir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 12	que	que	SCONJ	_	_	21	mark	_	_
 13	Deborah	Deborah	PROPN	_	_	21	nsubj:pass	_	_
-14	McVay	Mcvay	PROPN	_	_	13	flat	_	SpaceAfter=No
+14	McVay	McVay	PROPN	_	_	13	flat	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
 16	de	de	ADP	_	_	18	case	_	_
 17	46	46	NUM	_	NumForm=Digit|NumType=Card	18	nummod	_	_
@@ -246911,7 +246911,7 @@
 2	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
 3	presupuesto	presupuesto	NOUN	_	Gender=Masc|Number=Sing	1	obj	_	_
 4	a	a	ADP	_	_	5	case	_	_
-5	PcBox	Pcbox	PROPN	_	_	1	obl:arg	_	_
+5	PcBox	PcBox	PROPN	_	_	1	obl:arg	_	_
 6	y	y	CCONJ	_	_	8	cc	_	_
 7	después	después	ADV	_	_	8	advmod	_	_
 8	contacta	contactar	VERB	_	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	1	conj	_	_
@@ -248529,7 +248529,7 @@
 # text = La Alianza HDBaseT, constituida el 14 de junio 2010 por Samsung Electronics, Sony Pictures Entertainment, LG Electronics y Valens Semiconductor, fue desarrollada para promover la tecnología HDBaseT.
 1	La	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
 2	Alianza	Alianza	PROPN	_	_	26	nsubj:pass	_	_
-3	HDBaseT	Hdbaset	PROPN	_	_	2	appos	_	SpaceAfter=No
+3	HDBaseT	HDBaseT	PROPN	_	_	2	appos	_	SpaceAfter=No
 4	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
 5	constituida	constituir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part	2	acl	_	_
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
@@ -248557,7 +248557,7 @@
 28	promover	promover	VERB	_	VerbForm=Inf	26	advcl	_	_
 29	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
 30	tecnología	tecnología	NOUN	_	Gender=Fem|Number=Sing	28	obj	_	_
-31	HDBaseT	Hdbaset	PROPN	_	_	30	appos	_	SpaceAfter=No
+31	HDBaseT	HDBaseT	PROPN	_	_	30	appos	_	SpaceAfter=No
 32	.	.	PUNCT	_	PunctType=Peri	26	punct	_	_
 
 # sent_id = es-train-017-s192
@@ -252252,7 +252252,7 @@
 29	71	71	NUM	_	NumForm=Digit|NumType=Card	30	nummod	_	_
 30	%	%	SYM	_	_	26	nmod	_	_
 31	y	y	CCONJ	_	_	32	cc	_	_
-32	GameCube	Gamecube	PROPN	_	_	18	conj	_	_
+32	GameCube	GameCube	PROPN	_	_	18	conj	_	_
 33	con	con	ADP	_	_	36	case	_	_
 34	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
 35	62	62	NUM	_	NumForm=Digit|NumType=Card	36	nummod	_	_
@@ -260612,7 +260612,7 @@
 5	de	de	ADP	_	_	6	case	_	_
 6	Kremenchuk	Kremenchuk	PROPN	_	_	2	nmod	_	_
 7	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	8	punct	_	SpaceAfter=No
-8	KrAZ	Kraz	PROPN	_	_	2	appos	_	SpaceAfter=No
+8	KrAZ	KrAZ	PROPN	_	_	2	appos	_	SpaceAfter=No
 9	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
 10	o	o	CCONJ	_	_	11	cc	_	_
 11	КрАЗ	Краз	PROPN	_	Foreign=Yes	8	conj	_	_
@@ -261554,7 +261554,7 @@
 31	desempeñado	desempeñar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	30	acl	_	_
 32	por	por	ADP	_	_	33	case	_	_
 33	Kelly	Kelly	PROPN	_	_	31	obl:agent	_	_
-34	McGillis	Mcgillis	PROPN	_	_	33	flat	_	SpaceAfter=No
+34	McGillis	McGillis	PROPN	_	_	33	flat	_	SpaceAfter=No
 35	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
 
 # sent_id = es-train-018-s108
@@ -266813,7 +266813,7 @@
 1	Los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	_
 2	integrantes	integrante	NOUN	_	Number=Plur	5	nsubj	_	_
 3	de	de	ADP	_	_	4	case	_	_
-4	UnoAmérica	Unoamérica	PROPN	_	_	2	nmod	_	_
+4	UnoAmérica	UnoAmérica	PROPN	_	_	2	nmod	_	_
 5	preven	prever	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 6	grandes	grande	ADJ	_	Number=Plur	7	amod	_	_
 7	cambios	cambio	NOUN	_	Gender=Masc|Number=Plur	5	obj	_	_
@@ -266971,7 +266971,7 @@
 
 # sent_id = es-train-018-s288
 # text = WiMAX presenta capacidad de transmisión P2P (Point - to - Point) para transmisión entre BSs o hacia un único CPE, y PMP (Point - to - Multipoint), para la transmisión entre BS y varios CPE en la zona de cobertura.
-1	WiMAX	Wimax	PROPN	_	_	2	nsubj	_	_
+1	WiMAX	WiMAX	PROPN	_	_	2	nsubj	_	_
 2	presenta	presentar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	capacidad	capacidad	NOUN	_	Gender=Fem|Number=Sing	2	obj	_	_
 4	de	de	ADP	_	_	5	case	_	_
@@ -268626,9 +268626,9 @@
 19	aplicaciones	aplicación	NOUN	_	Gender=Fem|Number=Plur	18	obj	_	_
 20	para	para	ADP	_	_	22	case	_	_
 21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
-22	iPhone	Iphone	PROPN	_	Gender=Masc|Number=Sing	19	nmod	_	_
+22	iPhone	iPhone	PROPN	_	Gender=Masc|Number=Sing	19	nmod	_	_
 23	y	y	CCONJ	_	_	24	cc	_	_
-24	iPod	Ipod	PROPN	_	Gender=Masc|Number=Sing	22	conj	_	_
+24	iPod	iPod	PROPN	_	Gender=Masc|Number=Sing	22	conj	_	_
 25	Touch	Touch	PROPN	_	_	24	flat	_	SpaceAfter=No
 26	,	,	PUNCT	_	PunctType=Comm	29	punct	_	_
 27	así	así	ADV	_	ExtPos=CCONJ	29	cc	_	_
@@ -268639,7 +268639,7 @@
 31	en	en	ADP	_	_	34	case	_	_
 32	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
 33	"	"	PUNCT	_	PunctType=Quot	34	punct	_	SpaceAfter=No
-34	iPhone	Iphone	PROPN	_	Gender=Masc|Number=Sing	29	obl	_	_
+34	iPhone	iPhone	PROPN	_	Gender=Masc|Number=Sing	29	obl	_	_
 35	simulator	simulator	PROPN	_	Gender=Masc|Number=Sing	34	flat	_	SpaceAfter=No
 36	"	"	PUNCT	_	PunctType=Quot	34	punct	_	SpaceAfter=No
 37	.	.	PUNCT	_	PunctType=Peri	4	punct	_	_
@@ -269853,7 +269853,7 @@
 22	durante	durante	ADP	_	_	24	case	_	_
 23	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	24	det	_	_
 24	premios	premio	NOUN	_	Gender=Masc|Number=Plur	21	nmod	_	_
-25	MuchMusic	Muchmusic	PROPN	_	Gender=Masc|Number=Plur	24	appos	_	_
+25	MuchMusic	MuchMusic	PROPN	_	Gender=Masc|Number=Plur	24	appos	_	_
 26	Video	Video	PROPN	_	_	25	flat	_	_
 27	Awards	Awards	PROPN	_	_	25	flat	_	_
 28	2012	2012	NUM	_	NumForm=Digit|NumType=Card	25	nummod	_	SpaceAfter=No
@@ -271416,7 +271416,7 @@
 
 # sent_id = es-train-018-s426
 # text = LaGrange es una villa ubicada en el condado de Lorain en el estado estadounidense de Ohio.
-1	LaGrange	Lagrange	PROPN	_	_	4	nsubj	_	_
+1	LaGrange	LaGrange	PROPN	_	_	4	nsubj	_	_
 2	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
 3	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
 4	villa	villa	NOUN	_	Gender=Fem|Number=Sing	0	root	_	_
@@ -274644,7 +274644,7 @@
 6	mi	mi	DET	_	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	7	det	_	_
 7	coche	coche	NOUN	_	Gender=Fem|Number=Sing	5	obj	_	_
 8	con	con	ADP	_	_	9	case	_	_
-9	ReproSport	Reprosport	PROPN	_	_	5	obl	_	SpaceAfter=No
+9	ReproSport	ReproSport	PROPN	_	_	5	obl	_	SpaceAfter=No
 10	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
 11	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
 12	Audi	Audi	PROPN	_	_	7	appos	_	_
@@ -275484,7 +275484,7 @@
 
 # sent_id = es-train-019-s52
 # text = PlayStation 3, por su parte, que ya ha logrado superar a Wii en las ventas totales hasta el momento del año 2010, sigue ganando ventaja con respecto a la consola de Nintendo.
-1	PlayStation	Playstation	PROPN	_	_	27	nsubj	_	_
+1	PlayStation	PlayStation	PROPN	_	_	27	nsubj	_	_
 2	3	3	NUM	_	NumForm=Digit|NumType=Card	1	nummod	_	SpaceAfter=No
 3	,	,	PUNCT	_	PunctType=Comm	6	punct	_	_
 4	por	por	ADP	_	_	6	case	_	_
@@ -277691,7 +277691,7 @@
 16	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
 17	versión	versión	NOUN	_	Gender=Fem|Number=Sing	21	nsubj	_	_
 18	para	para	ADP	_	_	19	case	_	_
-19	PlayStation	Playstation	PROPN	_	_	17	nmod	_	_
+19	PlayStation	PlayStation	PROPN	_	_	17	nmod	_	_
 20	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	21	expl:pv	_	_
 21	publicó	publicar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	5	conj	_	_
 22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
@@ -278960,7 +278960,7 @@
 40	operativo	operativo	ADJ	_	Gender=Masc|Number=Sing	39	amod	_	_
 41	propietario	propietario	ADJ	_	Gender=Masc|Number=Sing	39	amod	_	_
 42	de	de	ADP	_	_	43	case	_	_
-43	BlackBerry	Blackberry	PROPN	_	_	39	nmod	_	_
+43	BlackBerry	BlackBerry	PROPN	_	_	39	nmod	_	_
 44	y	y	CCONJ	_	_	49	cc	_	_
 45	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	46	det	_	_
 46	peso	peso	NOUN	_	Gender=Masc|Number=Sing	49	nsubj	_	_
@@ -281666,7 +281666,7 @@
 4	actualización	actualización	NOUN	_	Gender=Fem|Number=Sing	21	nmod	_	_
 5	de	de	ADP	_	_	7	case	_	_
 6	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	_
-7	MacBook	Macbook	PROPN	_	_	4	nmod	_	_
+7	MacBook	MacBook	PROPN	_	_	4	nmod	_	_
 8	Pro	Pro	PROPN	_	_	7	flat	_	_
 9	y	y	CCONJ	_	_	12	cc	_	_
 10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
@@ -281676,7 +281676,7 @@
 14	cara	cara	NOUN	_	Gender=Fem|Number=Sing	12	nmod	_	_
 15	del	de	ADP	_	Typo=Yes	17	case	_	CorrectForm=de
 16	os	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art|Typo=Yes	17	det	_	CorrectForm=los
-17	MacBook	Macbook	PROPN	_	_	12	nmod	_	_
+17	MacBook	MacBook	PROPN	_	_	12	nmod	_	_
 18	Air	Air	PROPN	_	_	17	flat	_	SpaceAfter=No
 19	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
 20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
@@ -281687,7 +281687,7 @@
 25	sería	ser	AUX	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	21	cop	_	_
 26	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
 27	inmaculado	inmaculado	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	28	amod	_	_
-28	MacBook	Macbook	PROPN	_	_	21	nsubj	_	SpaceAfter=No
+28	MacBook	MacBook	PROPN	_	_	21	nsubj	_	SpaceAfter=No
 29	,	,	PUNCT	_	PunctType=Comm	31	punct	_	_
 30	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
 31	modelo	modelo	NOUN	_	Gender=Masc|Number=Sing	28	appos	_	_
@@ -281708,7 +281708,7 @@
 45	distribuidores	distribuidor	NOUN	_	Gender=Masc|Number=Plur	41	conj	_	_
 46	según	según	ADP	_	_	47	case	_	_
 47	informa	informar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	advcl	_	_
-48	AppleInsider	Appleinsider	PROPN	_	_	47	nsubj	_	SpaceAfter=No
+48	AppleInsider	AppleInsider	PROPN	_	_	47	nsubj	_	SpaceAfter=No
 49	.	.	PUNCT	_	PunctType=Peri	21	punct	_	_
 
 # sent_id = es-train-019-s253
@@ -282771,7 +282771,7 @@
 19	compuesta	componer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part	16	acl	_	_
 20	por	por	ADP	_	_	21	case	_	_
 21	Malcolm	Malcolm	PROPN	_	_	19	obl:agent	_	_
-22	McLaren	Mclaren	PROPN	_	_	21	flat	_	SpaceAfter=No
+22	McLaren	McLaren	PROPN	_	_	21	flat	_	SpaceAfter=No
 23	.	.	PUNCT	_	PunctType=Peri	10	punct	_	_
 
 # sent_id = es-train-019-s285
@@ -284953,7 +284953,7 @@
 8	grupo	grupo	NOUN	_	Gender=Masc|Number=Sing	9	nsubj	_	_
 9	colgó	colgar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 10	en	en	ADP	_	_	11	case	_	_
-11	YouTube	Youtube	PROPN	_	_	9	obl	_	_
+11	YouTube	YouTube	PROPN	_	_	9	obl	_	_
 12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
 13	musical	musical	NOUN	_	Gender=Masc|Number=Sing	9	obj	_	SpaceAfter=No
 14	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
@@ -289630,7 +289630,7 @@
 3	podido	poder	AUX	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	4	aux	_	_
 4	mencionar	mencionar	VERB	_	VerbForm=Inf	10	advcl	_	_
 5	en	en	ADP	_	_	6	case	_	_
-6	iSuppli	Isuppli	PROPN	_	_	4	obl	_	SpaceAfter=No
+6	iSuppli	iSuppli	PROPN	_	_	4	obl	_	SpaceAfter=No
 7	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
 8	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
 9	tableta	tableta	NOUN	_	Gender=Fem|Number=Sing	10	nsubj	_	_
@@ -292403,7 +292403,7 @@
 28	y	y	CCONJ	_	_	29	cc	_	_
 29	J.	J.	PROPN	_	_	26	conj	_	_
 30	P.	P.	PROPN	_	_	29	flat	_	_
-31	McManus	Mcmanus	PROPN	_	_	29	flat	_	SpaceAfter=No
+31	McManus	McManus	PROPN	_	_	29	flat	_	SpaceAfter=No
 32	,	,	PUNCT	_	PunctType=Comm	36	punct	_	_
 33	quienes	quien	PRON	_	Number=Plur|PronType=Rel	36	nsubj	_	_
 34	gradualmente	gradualmente	ADV	_	_	36	advmod	_	_
@@ -293813,7 +293813,7 @@
 37	junto	junto	ADJ	_	ExtPos=ADP|Gender=Masc|Number=Sing	39	case	_	_
 38	con	con	ADP	_	_	37	fixed	_	_
 39	John	John	PROPN	_	_	33	nmod	_	_
-40	McCain	Mccain	PROPN	_	_	39	flat	_	_
+40	McCain	McCain	PROPN	_	_	39	flat	_	_
 41	en	en	ADP	_	_	42	case	_	_
 42	2008	2008	NUM	_	NumForm=Digit|NumType=Card	33	nmod	_	SpaceAfter=No
 43	,	,	PUNCT	_	PunctType=Comm	33	punct	_	_
@@ -301273,7 +301273,7 @@
 21	participa	participar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
 22	en	en	ADP	_	_	24	case	_	_
 23	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
-24	IndyCar	Indycar	PROPN	_	_	21	obl	_	_
+24	IndyCar	IndyCar	PROPN	_	_	21	obl	_	_
 25	Series	Series	PROPN	_	_	24	flat	_	_
 26	con	con	ADP	_	_	28	case	_	_
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
@@ -303895,7 +303895,7 @@
 1	Enio	Enio	PROPN	_	Gender=Masc|Number=Sing	5	nsubj	_	_
 2	Chiola	Chiola	PROPN	_	_	1	flat	_	_
 3	de	de	ADP	_	_	4	case	_	_
-4	PopMatters	Popmatters	PROPN	_	_	1	nmod	_	_
+4	PopMatters	PopMatters	PROPN	_	_	1	nmod	_	_
 5	escribió	escribir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 6	que	que	SCONJ	_	_	10	mark	_	_
 7	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
@@ -307853,7 +307853,7 @@
 18	segunda	segundo	ADJ	_	Gender=Fem|Number=Sing|NumType=Ord	19	amod	_	_
 19	edición	edición	NOUN	_	Gender=Fem|Number=Sing	15	nmod	_	_
 20	de	de	ADP	_	_	21	case	_	_
-21	RuneQuest	Runequest	PROPN	_	_	19	nmod	_	SpaceAfter=No
+21	RuneQuest	RuneQuest	PROPN	_	_	19	nmod	_	SpaceAfter=No
 22	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
 
 # sent_id = es-train-021-s87
@@ -310405,7 +310405,7 @@
 25	que	que	SCONJ	_	_	35	mark	_	_
 26	con	con	ADP	_	_	28	case	_	_
 27	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
-28	McLaren	Mclaren	PROPN	_	Gender=Masc|Number=Sing	35	nmod	_	_
+28	McLaren	McLaren	PROPN	_	Gender=Masc|Number=Sing	35	nmod	_	_
 29	MP4	Mp4	PROPN	_	_	28	appos	_	_
 30	/	/	PUNCT	_	PunctType=Colo	31	punct	_	_
 31	1	1	NUM	_	NumForm=Digit|NumType=Card	29	nummod	_	_
@@ -312728,7 +312728,7 @@
 8	a	a	ADP	_	_	9	case	_	_
 9	través	través	NOUN	_	Gender=Masc|Number=Sing	4	nmod	_	_
 10	de	de	ADP	_	_	11	case	_	_
-11	iTunes	Itunes	PROPN	_	Gender=Masc|Number=Plur	9	nmod	_	_
+11	iTunes	iTunes	PROPN	_	Gender=Masc|Number=Plur	9	nmod	_	_
 12	exclusivamente	exclusivamente	ADV	_	_	9	advmod	_	SpaceAfter=No
 13	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 14	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
@@ -316106,7 +316106,7 @@
 5	publicada	publicar	VERB	_	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 6	parcialmente	parcialmente	ADV	_	_	5	advmod	_	_
 7	en	en	ADP	_	_	8	case	_	_
-8	YouTube	Youtube	PROPN	_	_	5	obl	_	_
+8	YouTube	YouTube	PROPN	_	_	5	obl	_	_
 9	durante	durante	ADP	_	_	11	case	_	_
 10	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	_
 11	sesiones	sesión	NOUN	_	Gender=Fem|Number=Plur	5	obl	_	_
@@ -321908,7 +321908,7 @@
 16	acuerdo	acuerdo	NOUN	_	Gender=Masc|Number=Sing	8	obl	_	_
 17	a	a	ADP	_	_	18	case	_	_
 18	Nielsen	Nielsen	PROPN	_	_	16	nmod	_	_
-19	SoundScan	Soundscan	PROPN	_	_	18	flat	_	SpaceAfter=No
+19	SoundScan	SoundScan	PROPN	_	_	18	flat	_	SpaceAfter=No
 20	.	.	PUNCT	_	PunctType=Peri	8	punct	_	_
 
 # sent_id = es-train-022-s47
@@ -323300,7 +323300,7 @@
 2	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
 3	temporada	temporada	NOUN	_	Gender=Fem|Number=Sing	6	obl	_	SpaceAfter=No
 4	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
-5	McLaren	Mclaren	PROPN	_	_	6	nsubj	_	_
+5	McLaren	McLaren	PROPN	_	_	6	nsubj	_	_
 6	contaba	contar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
 7	con	con	ADP	_	_	10	case	_	_
 8	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	10	det	_	_
@@ -324536,7 +324536,7 @@
 27	en	en	ADP	_	_	29	case	_	_
 28	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
 29	consola	consola	NOUN	_	Gender=Fem|Number=Sing	26	obl	_	_
-30	PlayStation	Playstation	PROPN	_	_	29	appos	_	_
+30	PlayStation	PlayStation	PROPN	_	_	29	appos	_	_
 31	3	3	NUM	_	NumForm=Digit|NumType=Card	30	nummod	_	_
 32	y	y	CCONJ	_	_	33	cc	_	_
 33	reproductores	reproductor	NOUN	_	Gender=Masc|Number=Plur	29	conj	_	_
@@ -325402,7 +325402,7 @@
 17	de	de	ADP	_	_	18	case	_	_
 18	Dragon	Dragon	PROPN	_	_	16	nmod	_	_
 19	Gate	Gate	PROPN	_	_	18	flat	_	_
-20	BxB	Bxb	PROPN	_	_	16	appos	_	_
+20	BxB	BxB	PROPN	_	_	16	appos	_	_
 21	Hulk	Hulk	PROPN	_	_	20	flat	_	_
 22	&	&	SYM	_	Gender=Masc|Number=Sing	23	cc	_	_
 23	Shingo	Shingo	PROPN	_	_	20	conj	_	_
@@ -326326,7 +326326,7 @@
 28	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
 29	secundaria	secundaria	NOUN	_	Gender=Fem|Number=Sing	17	obl	_	_
 30	William	William	PROPN	_	_	29	appos	_	_
-31	McKinley	Mckinley	PROPN	_	_	30	flat	_	SpaceAfter=No
+31	McKinley	McKinley	PROPN	_	_	30	flat	_	SpaceAfter=No
 32	,	,	PUNCT	_	PunctType=Comm	42	punct	_	_
 33	aún	aún	ADV	_	_	42	advmod	_	_
 34	cuando	cuando	SCONJ	_	_	42	mark	_	_
@@ -326675,7 +326675,7 @@
 7	mástil	mástil	NOUN	_	Gender=Masc|Number=Sing	4	obl	_	_
 8	principal	principal	ADJ	_	Number=Sing	7	amod	_	_
 9	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
-10	FuMO	Fumo	PROPN	_	_	4	nsubj:pass	_	_
+10	FuMO	FuMO	PROPN	_	_	4	nsubj:pass	_	_
 11	30	30	NUM	_	NumForm=Digit|NumType=Card	10	nummod	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
 13	conocido	conocer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	10	acl	_	_
@@ -326686,7 +326686,7 @@
 18	en	en	ADP	_	_	20	case	_	_
 19	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	20	det	_	_
 20	telémetros	telémetro	NOUN	_	Gender=Masc|Number=Plur	28	obl	_	_
-21	FlaK	Flak	PROPN	_	_	20	appos	_	_
+21	FlaK	FlaK	PROPN	_	_	20	appos	_	_
 22	de	de	ADP	_	_	24	case	_	_
 23	105	105	NUM	_	NumForm=Digit|NumType=Card	24	nummod	_	_
 24	mm	mm	NOUN	_	Gender=Masc	20	nmod	_	_
@@ -326695,7 +326695,7 @@
 27	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	28	expl:pv	_	_
 28	añadió	añadir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	conj	_	_
 29	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
-30	FuMO	Fumo	PROPN	_	_	28	nsubj	_	_
+30	FuMO	FuMO	PROPN	_	_	28	nsubj	_	_
 31	213	213	NUM	_	NumForm=Digit|NumType=Card	30	nummod	_	_
 32	Würzburg	Würzburg	PROPN	_	_	30	appos	_	SpaceAfter=No
 33	.	.	PUNCT	_	PunctType=Peri	4	punct	_	_
@@ -333011,7 +333011,7 @@
 4	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
 5	en	en	ADP	_	_	7	case	_	_
 6	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
-7	CoCo	Coco	PROPN	_	_	3	obl	_	_
+7	CoCo	CoCo	PROPN	_	_	3	obl	_	_
 8	Chanel	Chanel	PROPN	_	_	7	flat	_	_
 9	Suite	Suite	PROPN	_	_	7	appos	_	SpaceAfter=No
 10	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
@@ -334090,7 +334090,7 @@
 13	por	por	ADP	_	_	15	case	_	_
 14	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
 15	touroperador	touroperador	NOUN	_	Gender=Masc|Number=Sing	12	obl:agent	_	_
-16	CataiTours	Cataitours	PROPN	_	_	15	appos	_	_
+16	CataiTours	CataiTours	PROPN	_	_	15	appos	_	_
 17	y	y	CCONJ	_	_	19	cc	_	_
 18	con	con	ADP	_	_	19	case	_	_
 19	alojamiento	alojamiento	NOUN	_	Gender=Masc|Number=Sing	12	conj	_	_
@@ -337137,7 +337137,7 @@
 26	donde	donde	ADV	_	PronType=Rel	27	advmod	_	_
 27	figuraba	figurar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	23	acl:relcl	_	_
 28	Barbara	Barbara	PROPN	_	_	27	nsubj	_	_
-29	LaMarr	Lamarr	PROPN	_	_	28	flat	_	SpaceAfter=No
+29	LaMarr	LaMarr	PROPN	_	_	28	flat	_	SpaceAfter=No
 30	.	.	PUNCT	_	PunctType=Peri	4	punct	_	_
 
 # sent_id = es-train-023-s36
@@ -340198,7 +340198,7 @@
 44	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	45	det	_	_
 45	norteamericano	norteamericano	NOUN	_	Gender=Masc|Number=Sing	30	conj	_	_
 46	Dave	Dave	PROPN	_	_	45	appos	_	_
-47	McClure	Mcclure	PROPN	_	_	46	flat	_	_
+47	McClure	McClure	PROPN	_	_	46	flat	_	_
 48	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	49	punct	_	SpaceAfter=No
 49	inversor	inversor	NOUN	_	Gender=Masc|Number=Sing	45	appos	_	_
 50	de	de	ADP	_	_	51	case	_	_
@@ -341156,7 +341156,7 @@
 10	cine	cine	NOUN	_	Gender=Masc|Number=Sing	1	conj	_	_
 11	-	-	PUNCT	_	PunctType=Dash	13	punct	_	_
 12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
-13	RenCen	Rencen	PROPN	_	_	10	appos	_	_
+13	RenCen	RenCen	PROPN	_	_	10	appos	_	_
 14	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux	_	_
 15	empezado	empezar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 16	a	a	ADP	_	_	17	mark	_	_
@@ -349097,7 +349097,7 @@
 6	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
 7	desigualdad	desigualdad	NOUN	_	Gender=Fem|Number=Sing	3	nmod	_	_
 8	de	de	ADP	_	_	9	case	_	_
-9	McDiarmid	Mcdiarmid	PROPN	_	_	7	nmod	_	SpaceAfter=No
+9	McDiarmid	McDiarmid	PROPN	_	_	7	nmod	_	SpaceAfter=No
 10	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
 
 # sent_id = es-train-023-s407
@@ -349660,7 +349660,7 @@
 4	2005	2005	NUM	_	NumForm=Digit|NumType=Card	2	nmod	_	SpaceAfter=No
 5	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 6	publicó	publicar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
-7	PyMusique	Pymusique	PROPN	_	_	6	obj	_	SpaceAfter=No
+7	PyMusique	PyMusique	PROPN	_	_	6	obj	_	SpaceAfter=No
 8	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 9	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
 10	programa	programa	NOUN	_	Gender=Masc|Number=Sing	7	appos	_	_
@@ -349673,7 +349673,7 @@
 17	archivos	archivo	NOUN	_	Gender=Masc|Number=Plur	15	nmod	_	_
 18	comprados	comprar	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part	17	acl	_	_
 19	en	en	ADP	_	_	20	case	_	_
-20	iTunes	Itunes	PROPN	_	Gender=Masc|Number=Plur	18	obl	_	_
+20	iTunes	iTunes	PROPN	_	Gender=Masc|Number=Plur	18	obl	_	_
 21	sin	sin	ADP	_	_	22	case	_	_
 22	protección	protección	NOUN	_	Gender=Fem|Number=Sing	15	nmod	_	_
 23	DRM	Drm	PROPN	_	_	22	appos	_	SpaceAfter=No
@@ -359392,7 +359392,7 @@
 6	Menawa	Menawa	PROPN	_	_	3	conj	_	_
 7	y	y	CCONJ	_	_	8	cc	_	_
 8	Peter	Peter	PROPN	_	_	3	conj	_	_
-9	McQueen	Mcqueen	PROPN	_	_	8	flat	_	SpaceAfter=No
+9	McQueen	McQueen	PROPN	_	_	8	flat	_	SpaceAfter=No
 10	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
 11	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
 12	guerra	guerra	NOUN	_	Gender=Fem|Number=Sing	13	nsubj	_	_
@@ -360074,7 +360074,7 @@
 43	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	44	det	_	_
 44	historia	historia	NOUN	_	Gender=Fem|Number=Sing	41	nmod	_	_
 45	de	de	ADP	_	_	46	case	_	_
-46	YouTube	Youtube	PROPN	_	_	44	nmod	_	SpaceAfter=No
+46	YouTube	YouTube	PROPN	_	_	44	nmod	_	SpaceAfter=No
 47	"	"	PUNCT	_	PunctType=Quot	41	punct	_	SpaceAfter=No
 48	.	.	PUNCT	_	PunctType=Peri	18	punct	_	_
 
@@ -361326,7 +361326,7 @@
 5	Linda	Linda	PROPN	_	_	9	nsubj	_	_
 6	y	y	CCONJ	_	_	7	cc	_	_
 7	Stephanie	Stephanie	PROPN	_	_	5	conj	_	_
-8	McMahon	Mcmahon	PROPN	_	_	7	flat	_	_
+8	McMahon	McMahon	PROPN	_	_	7	flat	_	_
 9	dieron	dar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
 11	50	50	NUM	_	NumForm=Digit|NumType=Card	12	nummod	_	_
@@ -362627,7 +362627,7 @@
 4	archivos	archivo	NOUN	_	Gender=Masc|Number=Plur	2	nmod	_	_
 5	Rubberhose	rubberhose	NOUN	_	_	2	appos	_	_
 6	y	y	CCONJ	_	_	7	cc	_	_
-7	PhoneBookFS	Phonebookfs	PROPN	_	_	5	conj	_	_
+7	PhoneBookFS	PhoneBookFS	PROPN	_	_	5	conj	_	_
 8	utilizan	utilizar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 9	este	este	DET	_	Gender=Masc|Number=Sing|PronType=Dem	10	det	_	_
 10	enfoque	enfoque	NOUN	_	Gender=Masc|Number=Sing	8	obj	_	SpaceAfter=No
@@ -368099,7 +368099,7 @@
 20	por	por	ADP	_	_	21	case	_	_
 21	Bright	Bright	PROPN	_	_	19	obl:agent	_	_
 22	Future	Future	PROPN	_	Number=Sing	21	flat	_	_
-23	GmbH	Gmbh	PROPN	_	_	21	flat	_	_
+23	GmbH	GmbH	PROPN	_	_	21	flat	_	_
 24	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	26	punct	_	SpaceAfter=No
 25	en	en	ADP	_	_	26	case	_	_
 26	versiones	versión	NOUN	_	Gender=Fem|Number=Plur	19	obl	_	_
@@ -369706,7 +369706,7 @@
 17	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	_	_
 18	fans	fan	NOUN	_	Number=Plur	21	nsubj	_	_
 19	de	de	ADP	_	_	20	case	_	_
-20	iCarly	Icarly	PROPN	_	_	18	nmod	_	_
+20	iCarly	iCarly	PROPN	_	_	18	nmod	_	_
 21	inicien	iniciar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	ccomp	_	_
 22	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
 23	descontrolada	descontrolado	ADJ	_	Gender=Fem|Number=Sing|VerbForm=Part	24	amod	_	_
@@ -370111,7 +370111,7 @@
 35	Burger	Burger	PROPN	_	_	33	nmod	_	_
 36	King	King	PROPN	_	_	35	flat	_	_
 37	con	con	ADP	_	_	38	case	_	_
-38	McDonald	Mcdonald	PROPN	_	_	29	obl	_	_
+38	McDonald	McDonald	PROPN	_	_	29	obl	_	_
 39	's	's	X	_	Gender=Fem	38	dep	_	_
 40	en	en	ADP	_	_	42	case	_	_
 41	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	42	det	_	_
@@ -370150,7 +370150,7 @@
 28	Lisa	Lisa	PROPN	_	_	23	conj	_	_
 29	Miller	Miller	PROPN	_	_	28	flat	_	_
 30	en	en	ADP	_	_	31	case	_	_
-31	NewsRadio	Newsradio	PROPN	_	_	28	nmod	_	SpaceAfter=No
+31	NewsRadio	NewsRadio	PROPN	_	_	28	nmod	_	SpaceAfter=No
 32	.	.	PUNCT	_	PunctType=Peri	14	punct	_	_
 
 # sent_id = es-train-025-s97
@@ -370890,7 +370890,7 @@
 11	de	de	ADP	_	_	12	case	_	_
 12	Wisconsin	Wisconsin	PROPN	_	_	10	nmod	_	_
 13	Jeremiah	Jeremiah	PROPN	_	_	10	appos	_	_
-14	McLain	Mclain	PROPN	_	_	13	flat	_	SpaceAfter=No
+14	McLain	McLain	PROPN	_	_	13	flat	_	SpaceAfter=No
 15	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
 
 # sent_id = es-train-025-s126
@@ -380508,7 +380508,7 @@
 9	Dan	Dan	PROPN	_	_	7	nmod	_	_
 10	Schneider	Schneider	PROPN	_	_	9	flat	_	SpaceAfter=No
 11	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
-12	iCarly	Icarly	PROPN	_	_	9	conj	_	_
+12	iCarly	iCarly	PROPN	_	_	9	conj	_	_
 13	y	y	CCONJ	_	_	14	cc	_	_
 14	Victorious	Victorious	PROPN	_	_	9	conj	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
@@ -381422,7 +381422,7 @@
 11	información	información	NOUN	_	Gender=Fem|Number=Sing	10	obj	_	_
 12	sobre	sobre	ADP	_	_	13	case	_	_
 13	Jacob	Jacob	PROPN	_	_	11	nmod	_	_
-14	McAllen	Mcallen	PROPN	_	_	13	flat	_	SpaceAfter=No
+14	McAllen	McAllen	PROPN	_	_	13	flat	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 16	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
 17	dictador	dictador	NOUN	_	Gender=Masc|Number=Sing	13	appos	_	SpaceAfter=No
@@ -381726,7 +381726,7 @@
 # text = En 2001 VanCamp apareció en Lost and Delirious interpretando a Allison Moller.
 1	En	en	ADP	_	_	2	case	_	_
 2	2001	2001	NUM	_	NumForm=Digit|NumType=Card	4	obl	_	_
-3	VanCamp	Vancamp	PROPN	_	_	4	nsubj	_	_
+3	VanCamp	VanCamp	PROPN	_	_	4	nsubj	_	_
 4	apareció	aparecer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 5	en	en	ADP	_	_	6	case	_	_
 6	Lost	Lost	PROPN	_	_	4	obl	_	_
@@ -383650,7 +383650,7 @@
 7	verá	ver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	3	acl:relcl	_	_
 8	en	en	ADP	_	_	10	case	_	_
 9	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	10	det	_	_
-10	iPad	Ipad	PROPN	_	Gender=Fem|Number=Sing	7	obl	_	_
+10	iPad	iPad	PROPN	_	Gender=Fem|Number=Sing	7	obl	_	_
 11	y	y	CCONJ	_	_	14	cc	_	_
 12	eso	ese	PRON	_	Number=Sing|PronType=Dem	14	nsubj	_	_
 13	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
@@ -385151,7 +385151,7 @@
 5	o	o	CCONJ	_	_	6	cc	_	_
 6	imágenes	imagen	NOUN	_	Gender=Fem|Number=Plur	4	conj	_	_
 7	de	de	ADP	_	_	8	case	_	_
-8	MedLine	Medline	PROPN	_	_	4	nmod	_	_
+8	MedLine	MedLine	PROPN	_	_	4	nmod	_	_
 9	Plus.gov	Plus.gov	PROPN	_	_	8	flat	_	SpaceAfter=No
 10	,	,	PUNCT	_	PunctType=Comm	24	punct	_	_
 11	que	que	PRON	_	PronType=Rel	24	nsubj	_	_
@@ -387888,7 +387888,7 @@
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	single	single	NOUN	_	Gender=Masc|Number=Sing	2	nmod	_	_
 6	de	de	ADP	_	_	7	case	_	_
-7	DeVotchKa	Devotchka	PROPN	_	_	5	nmod	_	_
+7	DeVotchKa	DeVotchKa	PROPN	_	_	5	nmod	_	_
 8	que	que	PRON	_	PronType=Rel	9	nsubj	_	_
 9	protagoniza	protagonizar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
 10	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
@@ -391432,7 +391432,7 @@
 4-5	del	_	_	_	_	_	_	_	_
 4	de	de	ADP	_	_	6	case	_	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
-6	InterLiga	Interliga	PROPN	_	_	3	nmod	_	_
+6	InterLiga	InterLiga	PROPN	_	_	3	nmod	_	_
 7	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	serie	serie	NOUN	_	Gender=Fem|Number=Sing	16	nsubj	_	_
 9	que	que	PRON	_	PronType=Rel	11	nsubj	_	_
@@ -403968,7 +403968,7 @@
 24	Sistema	Sistema	PROPN	_	_	19	nmod	_	_
 25	Educativo	Educativo	PROPN	_	Gender=Masc|Number=Sing	24	amod	_	_
 26	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	27	punct	_	SpaceAfter=No
-27	EducaAngola	Educaangola	PROPN	_	_	19	appos	_	SpaceAfter=No
+27	EducaAngola	EducaAngola	PROPN	_	_	19	appos	_	SpaceAfter=No
 28	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	27	punct	_	SpaceAfter=No
 29	,	,	PUNCT	_	PunctType=Comm	6	punct	_	_
 30	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
@@ -404720,7 +404720,7 @@
 17	formato	formato	NOUN	_	Gender=Masc|Number=Sing	9	nmod	_	_
 18	FASTA	Fasta	PROPN	_	_	17	appos	_	_
 19	y	y	CCONJ	_	_	20	cc	_	_
-20	GenBank	Genbank	PROPN	_	_	18	conj	_	SpaceAfter=No
+20	GenBank	GenBank	PROPN	_	_	18	conj	_	SpaceAfter=No
 21	.	.	PUNCT	_	PunctType=Peri	7	punct	_	_
 
 # sent_id = es-train-027-s233
@@ -405937,11 +405937,11 @@
 25	,	,	PUNCT	_	PunctType=Comm	26	punct	_	_
 26	Autonation	Autonation	PROPN	_	_	4	conj	_	SpaceAfter=No
 27	,	,	PUNCT	_	PunctType=Comm	28	punct	_	_
-28	McAfee	Mcafee	PROPN	_	_	4	conj	_	SpaceAfter=No
+28	McAfee	McAfee	PROPN	_	_	4	conj	_	SpaceAfter=No
 29	,	,	PUNCT	_	PunctType=Comm	30	punct	_	_
 30	Marriot	Marriot	PROPN	_	_	4	conj	_	SpaceAfter=No
 31	,	,	PUNCT	_	PunctType=Comm	32	punct	_	_
-32	PepsiCo	Pepsico	PROPN	_	_	4	conj	_	SpaceAfter=No
+32	PepsiCo	PepsiCo	PROPN	_	_	4	conj	_	SpaceAfter=No
 33	,	,	PUNCT	_	PunctType=Comm	34	punct	_	_
 34	Philip	Philip	PROPN	_	_	4	conj	_	_
 35	Morris	Morris	PROPN	_	_	34	flat	_	SpaceAfter=No
@@ -411718,7 +411718,7 @@
 27-28	al	_	_	_	_	_	_	_	_
 27	a	a	ADP	_	_	29	case	_	_
 28	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
-29	SuperBarça	Superbarça	PROPN	_	_	26	obj	_	SpaceAfter=No
+29	SuperBarça	SuperBarça	PROPN	_	_	26	obj	_	SpaceAfter=No
 30	,	,	PUNCT	_	PunctType=Comm	33	punct	_	_
 31-32	al	_	_	_	_	_	_	_	_
 31	a	a	ADP	_	_	33	case	_	_
@@ -414348,7 +414348,7 @@
 16	según	según	ADP	_	_	18	case	_	_
 17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
 18	ránking	ránking	X	_	Gender=Masc|Number=Sing	6	nmod	_	_
-19	MoniTur	Monitur	PROPN	_	_	18	appos	_	_
+19	MoniTur	MoniTur	PROPN	_	_	18	appos	_	_
 20	2009	2009	NUM	_	NumForm=Digit|NumType=Card	19	appos	_	_
 21	elaborado	elaborar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	18	acl	_	_
 22	por	por	ADP	_	_	24	case	_	_
@@ -422235,7 +422235,7 @@
 3	estadounidense	estadounidense	ADJ	_	Number=Sing	2	amod	_	_
 4	Freeport	Freeport	PROPN	_	_	2	appos	_	_
 5	-	-	PUNCT	_	PunctType=Dash	6	punct	_	_
-6	McMoRan	Mcmoran	PROPN	_	_	4	flat	_	_
+6	McMoRan	McMoRan	PROPN	_	_	4	flat	_	_
 7	Copper	Copper	PROPN	_	_	4	flat	_	_
 8	&	&	SYM	_	Gender=Masc|Number=Sing	9	cc	_	_
 9	Gold	Gold	PROPN	_	_	4	conj	_	_
@@ -423426,7 +423426,7 @@
 22	fuera	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	23	cop	_	_
 23	inútil	inútil	ADJ	_	Number=Sing	18	ccomp	_	_
 24	y	y	CCONJ	_	_	27	cc	_	_
-25	PreCrimen	Precrimen	PROPN	_	_	27	nsubj:pass	_	_
+25	PreCrimen	PreCrimen	PROPN	_	_	27	nsubj:pass	_	_
 26	sería	ser	AUX	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	27	aux:pass	_	_
 27	descontinuado	descontinuar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	23	conj	_	SpaceAfter=No
 28	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
@@ -425279,7 +425279,7 @@
 16	bajo	bajo	ADP	_	_	17	case	_	_
 17	Edward	Edward	PROPN	_	_	7	obl	_	_
 18	H.	H.	PROPN	_	_	17	flat	_	_
-19	McNamara	Mcnamara	PROPN	_	_	17	flat	_	SpaceAfter=No
+19	McNamara	McNamara	PROPN	_	_	17	flat	_	SpaceAfter=No
 20	.	.	PUNCT	_	PunctType=Peri	7	punct	_	_
 
 # sent_id = es-train-028-s404
@@ -425364,7 +425364,7 @@
 # sent_id = es-train-028-s406
 # text = Sólo CiU ha dicho que la moción del PP era "oportuna" pero se ha abstenido "en coherencia" con su propia propuesta de Pacto de Estado contra la crisis presentada ayer.
 1	Sólo	sólo	ADV	_	_	2	advmod	_	_
-2	CiU	Ciu	PROPN	_	_	4	nsubj	_	_
+2	CiU	CiU	PROPN	_	_	4	nsubj	_	_
 3	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	_
 4	dicho	decir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
 5	que	que	SCONJ	_	_	13	mark	_	_
@@ -428053,7 +428053,7 @@
 13	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
 14	consola	consola	NOUN	_	Gender=Fem|Number=Sing	7	nmod	_	_
 15	Nintendo	Nintendo	PROPN	_	_	14	appos	_	_
-16	GameCube	Gamecube	PROPN	_	_	15	flat	_	SpaceAfter=No
+16	GameCube	GameCube	PROPN	_	_	15	flat	_	SpaceAfter=No
 17	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 18	sin	sin	ADP	_	_	19	case	_	_
 19	embargo	embargo	NOUN	_	Gender=Masc|Number=Sing	20	obl	_	_
