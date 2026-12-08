@@ -78845,31 +78845,32 @@
 
 # sent_id = es-train-006-s82
 # text = Nacional -, OFUNAM México City y la Orquesta Sinfónica de Sâo Paulo e Rio deJaneiro, Simfonica Nacional y Filarmonica de Buenos Aires.
-1	Nacional	nacional	NOUN	_	_	0	root	_	_
+1	Nacional	nacional	NOUN	_	Number=Sing	0	root	_	_
 2	-	-	PUNCT	_	PunctType=Dash	4	punct	_	SpaceAfter=No
 3	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
-4	OFUNAM	Ofunam	PROPN	_	_	1	conj	_	_
+4	OFUNAM	OFUNAM	PROPN	_	_	1	conj	_	_
 5	México	México	PROPN	_	_	4	flat	_	_
 6	City	City	PROPN	_	_	4	flat	_	_
 7	y	y	CCONJ	_	_	9	cc	_	_
 8	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
 9	Orquesta	orquesta	NOUN	_	Gender=Fem|Number=Sing	1	conj	_	_
-10	Sinfónica	sinfónico	ADJ	_	_	9	amod	_	_
-11	de	de	ADP	_	_	13	case	_	_
-12	Sâo	Sâo	PROPN	_	_	13	amod	_	_
-13	Paulo	Paulo	PROPN	_	_	9	nmod	_	_
+10	Sinfónica	sinfónico	ADJ	_	Gender=Fem|Number=Sing	9	amod	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	Sâo	São	PROPN	_	Typo=Yes	9	nmod	_	CorrectForm=São
+13	Paulo	Paulo	PROPN	_	_	12	flat	_	_
 14	e	e	CCONJ	_	_	15	cc	_	_
-15	Rio	Rio	PROPN	_	_	13	conj	_	_
-16	deJaneiro	dejaneiro	X	_	Gender=Masc|Number=Sing	15	flat	_	SpaceAfter=No
-17	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
-18	Simfonica	simfonica	NOUN	_	_	1	conj	_	_
-19	Nacional	nacional	ADJ	_	Number=Sing	18	amod	_	_
-20	y	y	CCONJ	_	_	21	cc	_	_
-21	Filarmonica	filarmonica	NOUN	_	_	1	conj	_	_
-22	de	de	ADP	_	_	24	case	_	_
-23	Buenos	Buenos	PROPN	_	_	24	amod	_	_
-24	Aires	Aires	PROPN	_	_	21	nmod	_	SpaceAfter=No
-25	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
+15	Rio	Rio	PROPN	_	Gender=Masc|Number=Sing	12	conj	_	_
+16	de	de	ADP	_	Foreign=Yes	15	flat	_	CorrectSpaceAfter=Yes|Lang=pt|SpaceAfter=No
+17	Janeiro	Janeiro	PROPN	_	Gender=Masc|Number=Sing	15	flat	_	SpaceAfter=No
+18	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
+19	Simfonica	Simfonica	PROPN	_	_	1	conj	_	_
+20	Nacional	nacional	ADJ	_	Number=Sing	19	amod	_	_
+21	y	y	CCONJ	_	_	22	cc	_	_
+22	Filarmonica	filarmónico	ADJ	_	Gender=Fem|Number=Sing|Typo=Yes	1	conj	_	CorrectForm=Filarmónica
+23	de	de	ADP	_	_	25	case	_	_
+24	Buenos	Buenos	PROPN	_	_	25	nmod	_	_
+25	Aires	Aires	PROPN	_	_	22	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
 
 # sent_id = es-train-006-s83
 # text = Me ayudó en un momento puntual dándome las herramientas precisas para resolver una situación concreta, y que a la vez me son y serán útiles a largo plazo.
@@ -272464,26 +272465,27 @@
 11	Batman	Batman	PROPN	_	_	9	nmod	_	_
 12	de	de	ADP	_	_	14	case	_	_
 13	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
-14	empresaDC	empresadc	X	_	Gender=Fem|Number=Sing	9	nmod	_	_
-15	Comics	Comics	PROPN	_	_	14	appos	_	SpaceAfter=No
-16	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
-17	en	en	ADP	_	_	18	case	_	_
-18	que	que	PRON	_	PronType=Rel	21	nmod	_	_
-19	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	21	cop	_	_
-20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
-21	fundador	fundador	NOUN	_	Gender=Masc|Number=Sing	9	acl:relcl	_	_
-22-23	del	_	_	_	_	_	_	_	_
-22	de	de	ADP	_	_	24	case	_	_
-23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
-24	ASilo	Asilo	PROPN	_	Gender=Masc|Number=Sing	21	nmod	_	_
-25	Arkham	Arkham	PROPN	_	_	24	appos	_	SpaceAfter=No
-26	,	,	PUNCT	_	PunctType=Comm	28	punct	_	_
-27	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
-28	institución	institución	NOUN	_	Gender=Fem|Number=Sing	24	appos	_	_
-29	para	para	ADP	_	_	30	case	_	_
-30	criminales	criminal	NOUN	_	Gender=Fem|Number=Plur	28	nmod	_	_
-31	dementes	demente	ADJ	_	Number=Plur	30	amod	_	SpaceAfter=No
-32	.	.	PUNCT	_	PunctType=Peri	5	punct	_	_
+14	empresa	empresa	NOUN	_	Gender=Fem|Number=Sing	9	nmod	_	CorrectSpaceAfter=Yes|SpaceAfter=No
+15	DC	DC	PROPN	_	_	16	compound	_	_
+16	Comics	Comics	PROPN	_	_	14	appos	_	SpaceAfter=No
+17	,	,	PUNCT	_	PunctType=Comm	22	punct	_	_
+18	en	en	ADP	_	_	19	case	_	_
+19	que	que	PRON	_	PronType=Rel	22	obl	_	_
+20	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	22	cop	_	_
+21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	fundador	fundador	NOUN	_	Gender=Masc|Number=Sing	9	acl:relcl	_	_
+23-24	del	_	_	_	_	_	_	_	_
+23	de	de	ADP	_	_	25	case	_	_
+24	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_
+25	ASilo	asilo	NOUN	_	Gender=Masc|Number=Sing|Typo=Yes	22	nmod	_	CorrectForm=Asilo
+26	Arkham	Arkham	PROPN	_	_	25	appos	_	SpaceAfter=No
+27	,	,	PUNCT	_	PunctType=Comm	29	punct	_	_
+28	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	institución	institución	NOUN	_	Gender=Fem|Number=Sing	25	appos	_	_
+30	para	para	ADP	_	_	31	case	_	_
+31	criminales	criminal	NOUN	_	Gender=Fem|Number=Plur	29	nmod	_	_
+32	dementes	demente	ADJ	_	Number=Plur	31	amod	_	SpaceAfter=No
+33	.	.	PUNCT	_	PunctType=Peri	5	punct	_	_
 
 # sent_id = es-train-018-s462
 # text = No obstante el sistema de explotación netamente extensivo en zonas agrestes y mal comunicadas no favorecen la producción de leche ni la práctica del ordeño.
