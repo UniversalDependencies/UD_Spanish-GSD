@@ -70179,7 +70179,7 @@
 92	otros	otro	DET	_	Gender=Masc|Number=Plur|PronType=Ind	93	det	_	_
 93	lugares	lugar	NOUN	_	Gender=Masc|Number=Plur	5	nmod	_	SpaceAfter=No
 94	.	.	PUNCT	_	PunctType=Peri	3	punct	_	CorrectSpaceAfter=Yes|SpaceAfter=No
-95	Tequixquiac	Tequixquiac	PROPN	_	_	3	parataxis	_	_
+95	Tequixquiac	Tequixquiac	PROPN	_	_	3	parataxis	_	SpaceAfter=No
 96	,	,	PUNCT	_	PunctType=Comm	98	punct	_	_
 97	nn	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art|Typo=Yes	98	det	_	CorrectForm=un
 98	pueblo	pueblo	NOUN	_	Gender=Masc|Number=Sing	95	appos	_	_
