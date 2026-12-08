@@ -6226,7 +6226,7 @@
 19	7	7	NUM	_	NumForm=Digit|NumType=Card	20	nummod	_	_
 20	títulos	título	NOUN	_	Gender=Masc|Number=Plur	4	appos	_	_
 21	en	en	ADP	_	_	22	case	_	_
-22	MotoGP	Motogp	PROPN	_	_	20	nmod	_	_
+22	MotoGP	MotoGP	PROPN	_	_	20	nmod	_	_
 23	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	24	punct	_	SpaceAfter=No
 24	4	4	NUM	_	NumForm=Digit|NumType=Card	20	appos	_	_
 25	con	con	ADP	_	_	26	case	_	_
@@ -7251,7 +7251,7 @@
 23	presidente	presidente	NOUN	_	Gender=Masc|Number=Sing	18	conj	_	_
 24	David	David	PROPN	_	_	23	flat	_	_
 25	O.	O.	PROPN	_	_	23	flat	_	_
-26	McKay	Mckay	PROPN	_	_	23	flat	_	SpaceAfter=No
+26	McKay	McKay	PROPN	_	_	23	flat	_	SpaceAfter=No
 27	.	.	PUNCT	_	PunctType=Peri	10	punct	_	_
 
 # sent_id = es-dev-001-s248
@@ -11598,7 +11598,7 @@
 # sent_id = es-dev-001-s397
 # text = Los SuperSonics también establecieron récords de la NBA en la asistencia a los playoffs en un solo partido en 1978 y 1980 con una multitud de 39.457 y 40.172 respectivamente, (también ya no funciona).
 1	Los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	_
-2	SuperSonics	Supersonics	PROPN	_	_	4	nsubj	_	_
+2	SuperSonics	SuperSonics	PROPN	_	_	4	nsubj	_	_
 3	también	también	ADV	_	_	4	advmod	_	_
 4	establecieron	establecer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 5	récords	récord	NOUN	_	Gender=Masc|Number=Plur	4	obj	_	_
@@ -15225,7 +15225,7 @@
 7	hace	hacer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	_	_
 8	8	8	NUM	_	NumForm=Digit|NumType=Card	9	nummod	_	_
 9	años	año	NOUN	_	Gender=Masc|Number=Plur	7	obl	_	_
-10	TripAdvisor	Tripadvisor	PROPN	_	_	4	nsubj	_	SpaceAfter=No
+10	TripAdvisor	TripAdvisor	PROPN	_	_	4	nsubj	_	SpaceAfter=No
 11	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 12	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
 13	mayor	mayor	ADJ	_	Degree=Cmp|Number=Sing	17	amod	_	_
@@ -16885,7 +16885,7 @@
 15	de	de	ADP	_	_	17	case	_	_
 16	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
 17	escudería	escudería	NOUN	_	Gender=Fem|Number=Sing	14	nmod	_	_
-18	McLaren	Mclaren	PROPN	_	_	17	appos	_	_
+18	McLaren	McLaren	PROPN	_	_	17	appos	_	_
 19	Mercedes	Mercedes	PROPN	_	_	18	flat	_	_
 20	para	para	ADP	_	_	22	case	_	_
 21	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
@@ -23464,7 +23464,7 @@
 2	necesario	necesario	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
 3	que	que	SCONJ	_	_	4	mark	_	_
 4	habilite	habilitar	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	csubj	_	_
-5	JavaScript	Javascript	PROPN	_	_	4	obj	_	_
+5	JavaScript	JavaScript	PROPN	_	_	4	obj	_	_
 6	para	para	SCONJ	_	_	7	mark	_	_
 7	leer	leer	VERB	_	VerbForm=Inf	4	advcl	_	_
 8	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	9	det	_	_
@@ -26002,7 +26002,7 @@
 30	hipercubo	hipercubo	NOUN	_	Gender=Masc|Number=Sing	27	nmod	_	_
 31	de	de	ADP	_	_	33	case	_	_
 32	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
-33	nCube	Ncube	PROPN	_	Gender=Fem|Number=Sing	30	nmod	_	SpaceAfter=No
+33	nCube	nCube	PROPN	_	Gender=Fem|Number=Sing	30	nmod	_	SpaceAfter=No
 34	.	.	PUNCT	_	PunctType=Peri	7	punct	_	_
 
 # sent_id = es-dev-002-s371
@@ -26248,7 +26248,7 @@
 15	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 16	de	de	ADP	_	_	17	case	_	_
 17	Terrence	Terrence	PROPN	_	_	13	nmod	_	_
-18	McNally	Mcnally	PROPN	_	_	17	flat	_	SpaceAfter=No
+18	McNally	McNally	PROPN	_	_	17	flat	_	SpaceAfter=No
 19	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 20	en	en	ADP	_	_	22	case	_	_
 21	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
@@ -27785,7 +27785,7 @@
 15	servicio	servicio	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	_
 16	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	18	nmod	_	_
 17	a	a	ADP	_	_	16	fixed	_	_
-18	iTunes	Itunes	PROPN	_	Gender=Fem|Number=Plur	12	obl	_	_
+18	iTunes	iTunes	PROPN	_	Gender=Fem|Number=Plur	12	obl	_	_
 19	Match	Match	PROPN	_	_	18	flat	_	SpaceAfter=No
 20	.	.	PUNCT	_	PunctType=Peri	12	punct	_	_
 
@@ -33001,7 +33001,7 @@
 
 # sent_id = es-dev-003-s108
 # text = McCallister falleció el 11 de junio de 2005, a los 82 años de edad, debido a una insuficiencia cardíaca.
-1	McCallister	Mccallister	PROPN	_	_	2	nsubj	_	_
+1	McCallister	McCallister	PROPN	_	_	2	nsubj	_	_
 2	falleció	fallecer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 3	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
 4	11	11	NUM	_	NumForm=Digit|NumType=Card	2	obl	_	_
@@ -39815,7 +39815,7 @@
 21	revistas	revista	PROPN	_	Gender=Fem|Number=Plur	1	conj	_	_
 22	Veja	Veja	PROPN	_	_	21	appos	_	SpaceAfter=No
 23	,	,	PUNCT	_	PunctType=Comm	24	punct	_	_
-24	IstoÉ	Istoé	PROPN	_	_	22	conj	_	SpaceAfter=No
+24	IstoÉ	IstoÉ	PROPN	_	_	22	conj	_	SpaceAfter=No
 25	,	,	PUNCT	_	PunctType=Comm	26	punct	_	_
 26	Placar	Placar	PROPN	_	_	22	conj	_	SpaceAfter=No
 27	,	,	PUNCT	_	PunctType=Comm	30	punct	_	_
@@ -40605,7 +40605,7 @@
 8	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
 9	condado	condado	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	_
 10	de	de	ADP	_	_	11	case	_	_
-11	McNairy	Mcnairy	PROPN	_	_	9	nmod	_	_
+11	McNairy	McNairy	PROPN	_	_	9	nmod	_	_
 12	en	en	ADP	_	_	14	case	_	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
 14	estado	estado	NOUN	_	Gender=Masc|Number=Sing	6	obl	_	_
