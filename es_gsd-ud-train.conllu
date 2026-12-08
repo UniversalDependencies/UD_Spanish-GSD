@@ -104525,7 +104525,7 @@
 18	con	con	ADP	_	_	20	case	_	_
 19	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
 20	compañía	compañía	NOUN	_	Gender=Fem|Number=Sing	15	obl	_	_
-21	CompuGraphic	CompuGraphic	PROPN	_	_	20	appos	_	SpaceAfter=No
+21	CompuGraphic	Compugraphic	PROPN	_	_	20	appos	_	SpaceAfter=No
 22	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
 23	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	24	det	_	_
 24	cual	cual	PRON	_	Number=Sing|PronType=Rel	25	nsubj	_	_
@@ -205370,7 +205370,7 @@
 6	1257	1257	NUM	_	NumForm=Digit|NumType=Card	5	nummod	_	_
 7	filtrado	filtrar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	5	acl	_	_
 8	por	por	ADP	_	_	9	case	_	_
-9	Wikileaks	Wikileaks	PROPN	_	_	7	obl:agent	_	_
+9	Wikileaks	WikiLeaks	PROPN	_	_	7	obl:agent	_	_
 10	fechado	fechar	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part	5	acl	_	_
 11	en	en	ADP	_	_	13	case	_	_
 12	Buenos	Buenos	PROPN	_	_	13	amod	_	_
@@ -333011,7 +333011,7 @@
 4	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
 5	en	en	ADP	_	_	7	case	_	_
 6	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
-7	CoCo	CoCo	PROPN	_	_	3	obl	_	_
+7	CoCo	Coco	PROPN	_	_	3	obl	_	_
 8	Chanel	Chanel	PROPN	_	_	7	flat	_	_
 9	Suite	Suite	PROPN	_	_	7	appos	_	SpaceAfter=No
 10	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
@@ -334182,7 +334182,7 @@
 6	funda	funda	NOUN	_	Gender=Fem|Number=Sing	3	obj	_	_
 7	para	para	ADP	_	_	9	case	_	_
 8	mi	mi	DET	_	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	9	det	_	_
-9	ipod	ipod	PROPN	_	Gender=Fem|Number=Sing	1	obl	_	_
+9	ipod	iPod	PROPN	_	Gender=Fem|Number=Sing	1	obl	_	_
 10	y	y	CCONJ	_	_	12	cc	_	_
 11	estoy	estar	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	cop	_	_
 12	encantado	encantado	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	3	conj	_	SpaceAfter=No
