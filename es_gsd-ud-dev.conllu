@@ -4192,11 +4192,11 @@
 38	de	de	ADP	_	_	40	case	_	_
 39	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	40	det	_	_
 40	noche	noche	NOUN	_	Gender=Fem|Number=Sing	37	nmod	_	SpaceAfter=No
-41	,	,	PUNCT	_	PunctType=Comm	42	punct	_	_
-42	además	además	ADV	_	_	1	parataxis	_	_
+41	,	,	PUNCT	_	PunctType=Comm	45	punct	_	_
+42	además	además	ADV	_	ExtPos=ADP	45	case	_	_
 43	de	de	ADP	_	_	42	fixed	_	_
 44	unos	uno	DET	_	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	45	det	_	_
-45	menús	menú	NOUN	_	Gender=Masc|Number=Plur	42	nmod	_	_
+45	menús	menú	NOUN	_	Gender=Masc|Number=Plur	13	obl	_	_
 46	con	con	ADP	_	_	49	case	_	_
 47	muy	mucho	ADV	_	_	48	advmod	_	_
 48	buen	buen	ADJ	_	Gender=Masc|Number=Sing	49	amod	_	_
