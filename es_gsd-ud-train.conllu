@@ -15011,7 +15011,7 @@
 26	Les	él	PRON	_	Case=Dat|Number=Plur|Person=3|PronType=Prs	27	det	_	_
 27	Sables	Sables	PROPN	_	_	24	nmod	_	_
 28	-	-	PUNCT	_	PunctType=Dash	29	punct	_	_
-29	d'Olonne	D'olonne	PROPN	_	Gender=Masc|Number=Sing	27	appos	_	_
+29	d'Olonne	d'Olonne	PROPN	_	Gender=Masc|Number=Sing	27	appos	_	_
 30	y	y	CCONJ	_	_	31	cc	_	_
 31	cantón	cantón	NOUN	_	Gender=Masc|Number=Sing	24	conj	_	_
 32	de	de	ADP	_	_	35	case	_	_
@@ -36968,7 +36968,7 @@
 22	de	de	ADP	_	_	23	case	_	_
 23	Côte	Côte	PROPN	_	_	21	nmod	_	_
 24	-	-	PUNCT	_	PunctType=Dash	25	punct	_	_
-25	d'Or	D'or	PROPN	_	Gender=Masc|Number=Sing	23	flat	_	SpaceAfter=No
+25	d'Or	d'Or	PROPN	_	Gender=Masc|Number=Sing	23	flat	_	SpaceAfter=No
 26	,	,	PUNCT	_	PunctType=Comm	29	punct	_	_
 27	en	en	ADP	_	_	29	case	_	_
 28	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
@@ -43606,7 +43606,7 @@
 20	-	-	PUNCT	_	PunctType=Dash	19	punct	_	_
 21	Foux	Foux	PROPN	_	_	17	obl	_	_
 22	-	-	PUNCT	_	PunctType=Dash	23	punct	_	_
-23	d'Allos	D'allos	PROPN	_	Gender=Masc|Number=Plur	21	dep	_	SpaceAfter=No
+23	d'Allos	d'Allos	PROPN	_	Gender=Masc|Number=Plur	21	dep	_	SpaceAfter=No
 24	,	,	PUNCT	_	PunctType=Comm	26	punct	_	_
 25	en	en	ADP	_	_	26	case	_	_
 26	departamento	departamento	NOUN	_	Gender=Masc|Number=Sing	1	obl	_	_
@@ -137294,7 +137294,7 @@
 4	-	-	PUNCT	_	PunctType=Dash	7	punct	_	_
 5	en	en	ADP	_	_	7	case	_	_
 6	-	-	PUNCT	_	PunctType=Dash	5	punct	_	_
-7	l'Eau	L'eau	PROPN	_	Gender=Masc|Number=Sing	3	nmod	_	_
+7	l'Eau	l'Eau	PROPN	_	Gender=Masc|Number=Sing	3	nmod	_	_
 8	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
 9	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
 10	población	población	NOUN	_	Gender=Fem|Number=Sing	0	root	_	_
@@ -144776,7 +144776,7 @@
 11	collección	collección	NOUN	_	Gender=Fem|Number=Sing	8	nmod	_	_
 12	por	por	ADP	_	_	13	case	_	_
 13	Edizioni	Edizioni	PROPN	_	_	8	nmod	_	_
-14	all'Insegna	All'insegna	PROPN	_	Gender=Fem|Number=Sing	13	flat	_	_
+14	all'Insegna	all'Insegna	PROPN	_	Gender=Fem|Number=Sing	13	flat	_	_
 15-16	del	_	_	_	_	_	_	_	_
 15	de	de	ADP	_	_	17	case	_	_
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
@@ -159482,7 +159482,7 @@
 22	de	de	ADP	_	_	23	case	_	_
 23	Côtes	Côtes	PROPN	_	_	21	nmod	_	_
 24	-	-	PUNCT	_	PunctType=Dash	25	punct	_	_
-25	d'Armor	D'armor	PROPN	_	Gender=Masc|Number=Sing	23	flat	_	SpaceAfter=No
+25	d'Armor	d'Armor	PROPN	_	Gender=Masc|Number=Sing	23	flat	_	SpaceAfter=No
 26	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
 27	en	en	ADP	_	_	29	case	_	_
 28	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
@@ -215559,7 +215559,7 @@
 16	de	de	ADP	_	_	19	case	_	_
 17	Côte	Côte	PROPN	_	_	19	dep	_	_
 18	-	-	PUNCT	_	PunctType=Dash	17	punct	_	_
-19	d'Or	D'or	PROPN	_	Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+19	d'Or	d'Or	PROPN	_	Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
 20	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
 21	en	en	ADP	_	_	23	case	_	_
 22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
@@ -245986,7 +245986,7 @@
 # text = Cuxac - d'Aude en idioma francés, Cuxac d'Aude en idioma occitano, es una localidad y comuna francesa, situada en el departamento del Aude en la región de Languedoc - Rosellón.
 1	Cuxac	Cuxac	PROPN	_	_	17	nsubj	_	_
 2	-	-	PUNCT	_	PunctType=Dash	3	punct	_	_
-3	d'Aude	D'aude	PROPN	_	Gender=Masc|Number=Sing	1	appos	_	_
+3	d'Aude	d'Aude	PROPN	_	Gender=Masc|Number=Sing	1	appos	_	_
 4	en	en	ADP	_	_	5	case	_	_
 5	idioma	idioma	NOUN	_	Gender=Masc|Number=Sing	1	nmod	_	_
 6	francés	francés	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	SpaceAfter=No

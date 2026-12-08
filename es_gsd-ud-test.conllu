@@ -2797,7 +2797,7 @@
 2	-	-	PUNCT	_	PunctType=Dash	3	punct	_	_
 3	Michel	Michel	PROPN	_	_	1	flat	_	_
 4	-	-	PUNCT	_	PunctType=Dash	5	punct	_	_
-5	d'Aurance	D'aurance	PROPN	_	Gender=Masc|Number=Sing	1	flat	_	_
+5	d'Aurance	d'Aurance	PROPN	_	Gender=Masc|Number=Sing	1	flat	_	_
 6	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
 7	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
 8	población	población	NOUN	_	Gender=Fem|Number=Sing	0	root	_	_
