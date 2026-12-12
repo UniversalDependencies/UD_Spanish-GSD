@@ -89692,7 +89692,7 @@
 17	y	y	CCONJ	_	_	18	cc	_	_
 18	Países	país	NOUN	_	Gender=Masc|Number=Plur	16	conj	_	_
 19	bajos	bajo	ADJ	_	Gender=Masc|Number=Plur	18	amod	_	SpaceAfter=No
-20	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
+20	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 21	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
 22	cual	cual	PRON	_	Number=Sing|PronType=Rel	25	nsubj	_	_
 23	también	también	ADV	_	_	25	advmod	_	_
