@@ -343,12 +343,12 @@
 11	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
 12	API	Api	PROPN	_	_	10	obj	_	_
 13	POSIX	Posix	PROPN	_	_	12	amod	_	SpaceAfter=No
-14	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
-15	igual	igual	ADJ	_	Number=Sing	12	appos	_	_
+14	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
+15	igual	igual	ADJ	_	Number=Sing	18	advmod	_	_
 16	que	que	SCONJ	_	_	18	case	_	_
 17	en	en	ADP	_	_	18	case	_	_
-18	Linux	Linux	PROPN	_	_	15	nmod	_	SpaceAfter=No
-19	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
+18	Linux	Linux	PROPN	_	_	10	obl	_	SpaceAfter=No
+19	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
 20	y	y	CCONJ	_	_	22	cc	_	_
 21	Hurd	Hurd	PROPN	_	_	22	nsubj	_	_
 22	da	dar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
@@ -8109,7 +8109,7 @@
 16	sigue	seguir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	ccomp	_	_
 17	igual	igual	ADJ	_	Number=Sing	16	xcomp	_	_
 18	que	que	SCONJ	_	_	19	case	_	_
-19	estaba	estar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	16	advcl	_	_
+19	estaba	estar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	17	advcl	_	_
 20	cuando	cuando	SCONJ	_	_	25	mark	_	_
 21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
 22	colegio	colegio	NOUN	_	Gender=Masc|Number=Sing	25	nsubj:pass	_	_

@@ -1821,7 +1821,7 @@
 1-2	Al	_	_	_	_	_	_	_	_
 1	A	a	ADP	_	_	3	mark	_	_
 2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
-3	crear	crear	VERB	_	VerbForm=Inf	24	advcl	_	_
+3	crear	crear	VERB	_	VerbForm=Inf	23	advcl	_	_
 4	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	hogar	hogar	NOUN	_	Gender=Masc|Number=Sing	3	obj	_	_
 6	funcional	funcional	ADJ	_	Number=Sing	5	amod	_	SpaceAfter=No
@@ -1833,7 +1833,7 @@
 12	familia	familia	NOUN	_	Gender=Fem|Number=Sing	15	nsubj	_	_
 13	acogedora	acogedor	ADJ	_	Gender=Fem|Number=Sing	12	amod	_	_
 14	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	15	expl:pv	_	_
-15	ofrece	ofrecer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+15	ofrece	ofrecer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	advcl	_	_
 16	a	a	ADP	_	_	17	mark	_	_
 17	atender	atender	VERB	_	VerbForm=Inf	15	advcl	_	_
 18	a	a	ADP	_	_	20	case	_	_
@@ -51572,14 +51572,14 @@
 26	en	en	ADP	_	_	28	case	_	_
 27	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	28	det	_	_
 28	listas	lista	NOUN	_	Gender=Fem|Number=Plur	24	nmod	_	SpaceAfter=No
-29	,	,	PUNCT	_	PunctType=Comm	32	punct	_	_
+29	,	,	PUNCT	_	PunctType=Comm	35	punct	_	_
 30-31	al	_	_	_	_	_	_	_	_
-30	a	a	ADP	_	_	32	case	_	_
-31	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
-32	igual	igual	ADJ	_	Number=Sing	24	amod	_	_
-33	que	que	SCONJ	_	_	35	case	_	_
+30	a	a	ADP	_	ExtPos=ADP	35	case	_	_
+31	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	fixed	_	_
+32	igual	igual	ADJ	_	Number=Sing	30	fixed	_	_
+33	que	que	SCONJ	_	_	30	fixed	_	_
 34	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
-35	siguiente	siguiente	NOUN	_	Number=Sing	32	nmod	_	SpaceAfter=No
+35	siguiente	siguiente	NOUN	_	Number=Sing	24	nmod	_	SpaceAfter=No
 36	,	,	PUNCT	_	PunctType=Comm	38	punct	_	_
 37	"	"	PUNCT	_	PunctType=Quot	38	punct	_	SpaceAfter=No
 38	One	One	PROPN	_	_	35	appos	_	_
@@ -52602,24 +52602,24 @@
 6	imagen	imagen	NOUN	_	Gender=Fem|Number=Sing	13	nsubj	_	_
 7	de	de	ADP	_	_	9	case	_	_
 8	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
-9	Virgen	Virgen	PROPN	_	_	6	nmod	_	_
+9	Virgen	virgen	NOUN	_	Gender=Fem|Number=Sing	6	nmod	_	_
 10	de	de	ADP	_	_	12	case	_	_
 11	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	12	det	_	_
-12	Cuevas	Cuevas	PROPN	_	_	9	nmod	_	_
+12	Cuevas	cueva	NOUN	_	Gender=Fem|Number=Plur	9	nmod	_	_
 13	data	datar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 14-15	del	_	_	_	_	_	_	_	_
 14	de	de	ADP	_	_	16	case	_	_
 15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
 16	siglo	siglo	NOUN	_	Gender=Masc|Number=Sing	13	obl	_	_
-17	XVI	xvi	NUM	_	NumForm=Roman|NumType=Card	16	nummod	_	SpaceAfter=No
-18	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
+17	XVI	xvi	NUM	_	NumForm=Roman|NumType=Card	16	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	PunctType=Comm	24	punct	_	_
 19-20	al	_	_	_	_	_	_	_	_
-19	a	a	ADP	_	_	21	case	_	_
-20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
-21	igual	igual	ADJ	_	Number=Sing	13	advmod	_	_
-22	que	que	SCONJ	_	_	24	case	_	_
+19	a	a	ADP	_	ExtPos=ADP	24	case	_	_
+20	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	fixed	_	_
+21	igual	igual	ADJ	_	Number=Sing	19	fixed	_	_
+22	que	que	SCONJ	_	_	19	fixed	_	_
 23	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
-24	mayoría	mayoría	NOUN	_	Gender=Fem|Number=Sing	21	nmod	_	_
+24	mayoría	mayoría	NOUN	_	Gender=Fem|Number=Sing	13	obl	_	_
 25	de	de	ADP	_	_	27	case	_	_
 26	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	27	det	_	_
 27	retablos	retablo	NOUN	_	Gender=Masc|Number=Plur	24	nmod	_	SpaceAfter=No
@@ -64625,15 +64625,15 @@
 2	origen	origen	NOUN	_	Gender=Masc|Number=Sing	7	nsubj	_	_
 3	de	de	ADP	_	_	5	case	_	_
 4	este	este	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
-5	Municipio	municipio	NOUN	_	_	2	nmod	_	_
+5	Municipio	municipio	NOUN	_	Gender=Masc|Number=Sing	2	nmod	_	_
 6	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
 7	desconocido	desconocido	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	0	root	_	_
 8-9	al	_	_	_	_	_	_	_	_
-8	a	a	ADP	_	_	10	case	_	_
-9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
-10	igual	igual	ADJ	_	Number=Sing	7	amod	_	_
-11	que	que	SCONJ	_	_	12	case	_	_
-12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	nmod	_	_
+8	a	a	ADP	_	ExtPos=ADP	12	case	_	_
+9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	fixed	_	_
+10	igual	igual	ADJ	_	Number=Sing	8	fixed	_	_
+11	que	que	SCONJ	_	_	8	fixed	_	_
+12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	obl	_	_
 13	de	de	ADP	_	_	16	case	_	_
 14	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	16	det	_	_
 15	otros	otro	DET	_	Gender=Masc|Number=Plur|PronType=Ind	16	det	_	_
@@ -89678,20 +89678,20 @@
 4	de	de	ADP	_	_	5	mark	_	_
 5	publicar	publicar	VERB	_	VerbForm=Inf	3	advcl	_	_
 6	en	en	ADP	_	_	7	case	_	_
-7	España	España	PROPN	_	_	5	obl	_	_
+7	España	España	PROPN	_	Gender=Fem|Number=Sing	5	obl	_	_
 8	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
 9	Glénat	Glénat	PROPN	_	_	2	nsubj	_	SpaceAfter=No
-10	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
+10	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 11-12	al	_	_	_	_	_	_	_	_
-11	a	a	ADP	_	_	13	case	_	_
-12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
-13	igual	igual	ADJ	_	Number=Sing	2	amod	_	_
-14	que	que	SCONJ	_	_	16	case	_	_
+11	a	a	ADP	_	ExtPos=ADP	16	case	_	_
+12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	fixed	_	_
+13	igual	igual	ADJ	_	Number=Sing	11	fixed	_	_
+14	que	que	SCONJ	_	_	11	fixed	_	_
 15	en	en	ADP	_	_	16	case	_	_
-16	Francia	Francia	PROPN	_	_	13	nmod	_	_
+16	Francia	Francia	PROPN	_	Gender=Fem|Number=Sing	5	obl	_	_
 17	y	y	CCONJ	_	_	18	cc	_	_
-18	Países	Países	PROPN	_	_	16	conj	_	_
-19	bajos	bajo	PROPN	_	Gender=Masc|Number=Plur	18	amod	_	SpaceAfter=No
+18	Países	país	NOUN	_	Gender=Masc|Number=Plur	16	conj	_	_
+19	bajos	bajo	ADJ	_	Gender=Masc|Number=Plur	18	amod	_	SpaceAfter=No
 20	,	,	PUNCT	_	PunctType=Comm	13	punct	_	_
 21	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
 22	cual	cual	PRON	_	Number=Sing|PronType=Rel	25	nsubj	_	_
@@ -103597,13 +103597,13 @@
 # sent_id = es-train-007-s391
 # text = Al igual que en Venus, la atmósfera de Titán gira mucho más rápido que su superficie.
 1-2	Al	_	_	_	_	_	_	_	_
-1	A	a	ADP	_	_	3	case	_	_
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
-3	igual	igual	ADJ	_	Number=Sing	12	amod	_	_
-4	que	que	SCONJ	_	_	3	dep	_	_
+1	A	a	ADP	_	ExtPos=ADP	6	case	_	_
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	_	_
+3	igual	igual	ADJ	_	Number=Sing	1	fixed	_	_
+4	que	que	SCONJ	_	_	1	fixed	_	_
 5	en	en	ADP	_	_	6	case	_	_
-6	Venus	Venus	PROPN	_	_	4	nmod	_	SpaceAfter=No
-7	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
+6	Venus	Venus	PROPN	_	_	12	obl	_	SpaceAfter=No
+7	,	,	PUNCT	_	PunctType=Comm	6	punct	_	_
 8	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
 9	atmósfera	atmósfera	NOUN	_	Gender=Fem|Number=Sing	12	nsubj	_	_
 10	de	de	ADP	_	_	11	case	_	_
@@ -161635,16 +161635,16 @@
 # text = En Serbia, al igual que en la vecina Rumanía, el monarca tenía un gran poder político: nombraba a los ministros.
 1	En	en	ADP	_	_	2	case	_	_
 2	Serbia	Serbia	PROPN	_	_	15	obl	_	SpaceAfter=No
-3	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
+3	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
 4-5	al	_	_	_	_	_	_	_	_
-4	a	a	ADP	_	_	6	case	_	_
-5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
-6	igual	igual	ADJ	_	Number=Sing	15	amod	_	_
-7	que	que	SCONJ	_	_	11	case	_	_
+4	a	a	ADP	_	ExtPos=ADP	11	case	_	_
+5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	fixed	_	_
+6	igual	igual	ADJ	_	Number=Sing	4	fixed	_	_
+7	que	que	SCONJ	_	_	4	fixed	_	_
 8	en	en	ADP	_	_	11	case	_	_
 9	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
 10	vecina	vecino	ADJ	_	Gender=Fem|Number=Sing	11	amod	_	_
-11	Rumanía	Rumanía	PROPN	_	_	6	nmod	_	SpaceAfter=No
+11	Rumanía	Rumanía	PROPN	_	_	15	obl	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	11	punct	_	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
 14	monarca	monarca	NOUN	_	Number=Sing	15	nsubj	_	_
@@ -182886,9 +182886,9 @@
 2	muy	mucho	ADV	_	_	3	advmod	_	_
 3	amable	amable	ADJ	_	Number=Sing	1	amod	_	_
 4	y	y	CCONJ	_	_	5	cc	_	_
-5	dispuesta	dispuesto	NOUN	_	Gender=Fem|Number=Sing|VerbForm=Part	3	conj	_	_
+5	dispuesta	dispuesto	ADJ	_	Gender=Fem|Number=Sing|VerbForm=Part	3	conj	_	_
 6	en	en	ADP	_	_	7	mark	_	_
-7	vender	vender	VERB	_	VerbForm=Inf	1	advcl	_	_
+7	vender	vender	VERB	_	VerbForm=Inf	5	advcl	_	_
 8	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	det	_	_
 9	productos	producto	NOUN	_	Gender=Masc|Number=Plur	7	obj	_	SpaceAfter=No
 10	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
@@ -182898,12 +182898,12 @@
 14	la	él	PRON	_	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	15	obj	_	_
 15	resuelven	resolver	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	parataxis	_	_
 16-17	al	_	_	_	_	_	_	_	_
-16	a	a	ADP	_	_	18	case	_	_
-17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
-18	igual	igual	ADJ	_	Number=Sing	15	amod	_	_
-19	que	que	SCONJ	_	_	21	case	_	_
+16	a	a	ADP	_	ExtPos=ADP	21	mark	_	_
+17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	fixed	_	_
+18	igual	igual	ADJ	_	Number=Sing	16	fixed	_	_
+19	que	que	SCONJ	_	_	16	fixed	_	_
 20	te	tú	PRON	_	Case=Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	21	obl:arg	_	_
-21	explican	explicar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	advcl	_	_
+21	explican	explicar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	_
 22	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	23	det	_	_
 23	propiedades	propiedad	NOUN	_	Gender=Fem|Number=Plur	21	obj	_	_
 24	de	de	ADP	_	_	26	case	_	_
@@ -199807,12 +199807,12 @@
 6	y	y	CCONJ	_	_	7	cc	_	_
 7	turquesa	turqués	ADJ	_	Gender=Fem|Number=Sing	5	conj	_	_
 8-9	al	_	_	_	_	_	_	_	_
-8	a	a	ADP	_	_	10	case	_	_
-9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
-10	igual	igual	ADJ	_	Number=Sing	5	amod	_	_
-11	que	que	SCONJ	_	_	13	case	_	_
+8	a	a	ADP	_	ExtPos=ADP	13	case	_	_
+9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	fixed	_	_
+10	igual	igual	ADJ	_	Number=Sing	8	fixed	_	_
+11	que	que	SCONJ	_	_	8	fixed	_	_
 12	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	13	det	_	_
-13	ojos	ojo	NOUN	_	Gender=Masc|Number=Plur	10	nmod	_	SpaceAfter=No
+13	ojos	ojo	NOUN	_	Gender=Masc|Number=Plur	7	obl	_	SpaceAfter=No
 14	.	.	PUNCT	_	PunctType=Peri	5	punct	_	_
 
 # sent_id = es-train-014-s80
@@ -218757,16 +218757,16 @@
 # sent_id = es-train-015-s201
 # text = Peregrym, al igual que sus dos hermanas, nació en Montreal, Quebec, hija de un ministro y de una ama de casa.
 1	Peregrym	Peregrym	PROPN	_	_	11	nsubj	_	SpaceAfter=No
-2	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+2	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
 3-4	al	_	_	_	_	_	_	_	_
-3	a	a	ADP	_	_	5	case	_	_
-4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
-5	igual	igual	ADJ	_	Number=Sing	11	advmod	_	_
-6	que	que	SCONJ	_	_	9	case	_	_
+3	a	a	ADP	_	ExtPos=ADP	9	case	_	_
+4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	fixed	_	_
+5	igual	igual	ADJ	_	Number=Sing	3	fixed	_	_
+6	que	que	SCONJ	_	_	3	fixed	_	_
 7	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	9	det	_	_
 8	dos	dos	NUM	_	Number=Plur|NumForm=Word|NumType=Card	9	nummod	_	_
-9	hermanas	hermana	NOUN	_	Gender=Fem|Number=Plur	5	nmod	_	SpaceAfter=No
-10	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
+9	hermanas	hermana	NOUN	_	Gender=Fem|Number=Plur	11	obl	_	SpaceAfter=No
+10	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
 11	nació	nacer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 12	en	en	ADP	_	_	13	case	_	_
 13	Montreal	Montreal	PROPN	_	_	17	nmod	_	SpaceAfter=No
@@ -280481,12 +280481,12 @@
 19	rotatoria	rotatorio	ADJ	_	Gender=Fem|Number=Sing	18	amod	_	SpaceAfter=No
 20	,	,	PUNCT	_	PunctType=Comm	18	punct	_	_
 21-22	al	_	_	_	_	_	_	_	_
-21	a	a	ADP	_	_	23	case	_	_
-22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
-23	igual	igual	ADJ	_	Number=Sing	4	amod	_	_
-24	que	que	SCONJ	_	_	26	case	_	_
+21	a	a	ADP	_	ExtPos=ADP	26	case	_	_
+22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	fixed	_	_
+23	igual	igual	ADJ	_	Number=Sing	21	fixed	_	_
+24	que	que	SCONJ	_	_	21	fixed	_	_
 25	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
-26	Coordinación	coordinación	NOUN	_	_	23	nmod	_	_
+26	Coordinación	coordinación	NOUN	_	Gender=Fem|Number=Sing	4	obl	_	_
 27	de	de	ADP	_	_	29	case	_	_
 28	este	este	DET	_	Gender=Masc|Number=Sing|PronType=Dem	29	det	_	_
 29	espacio	espacio	NOUN	_	Gender=Masc|Number=Sing	26	nmod	_	SpaceAfter=No
@@ -289805,12 +289805,12 @@
 # sent_id = es-train-020-s1
 # text = Al igual que la lucha grecorromana, cuenta desde entonces entre las grandes disciplinas de los Juegos Olímpicos.
 1-2	Al	_	_	_	_	_	_	_	_
-1	A	a	ADP	_	_	3	case	_	_
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
-3	igual	igual	ADJ	_	Number=Sing	9	amod	_	_
-4	que	que	SCONJ	_	_	3	fixed	_	_
+1	A	a	ADP	_	ExtPos=ADP	6	case	_	_
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	_	_
+3	igual	igual	ADJ	_	Number=Sing	1	fixed	_	_
+4	que	que	SCONJ	_	_	1	fixed	_	_
 5	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
-6	lucha	lucha	NOUN	_	Gender=Fem|Number=Sing	9	nsubj	_	_
+6	lucha	lucha	NOUN	_	Gender=Fem|Number=Sing	9	obl	_	_
 7	grecorromana	grecorromano	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	SpaceAfter=No
 8	,	,	PUNCT	_	PunctType=Comm	6	punct	_	_
 9	cuenta	contar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -289819,10 +289819,10 @@
 12	entre	entre	ADP	_	_	15	case	_	_
 13	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	_	_
 14	grandes	grande	ADJ	_	Number=Plur	15	amod	_	_
-15	disciplinas	disciplina	NOUN	_	Gender=Fem|Number=Plur	9	nmod	_	_
+15	disciplinas	disciplina	NOUN	_	Gender=Fem|Number=Plur	9	obl	_	_
 16	de	de	ADP	_	_	18	case	_	_
 17	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	_	_
-18	Juegos	Juegos	PROPN	_	_	15	nmod	_	_
+18	Juegos	juego	NOUN	_	Gender=Masc|Number=Plur	15	nmod	_	_
 19	Olímpicos	olímpico	ADJ	_	Gender=Masc|Number=Plur	18	amod	_	SpaceAfter=No
 20	.	.	PUNCT	_	PunctType=Peri	9	punct	_	_
 
@@ -297152,12 +297152,12 @@
 # sent_id = es-train-020-s239
 # text = Al igual que muchos personajes Jacinto Gutiérrez perteneció a la masonería, llegando al grado 18.
 1-2	Al	_	_	_	_	_	_	_	_
-1	A	a	ADP	_	_	3	case	_	_
-2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
-3	igual	igual	ADJ	_	Number=Sing	9	amod	_	_
-4	que	que	SCONJ	_	_	6	case	_	_
+1	A	a	ADP	_	ExtPos=ADP	6	case	_	_
+2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	_	_
+3	igual	igual	ADJ	_	Number=Sing	1	fixed	_	_
+4	que	que	SCONJ	_	_	1	fixed	_	_
 5	muchos	mucho	DET	_	Gender=Masc|Number=Plur|NumType=Card|PronType=Ind	6	det	_	_
-6	personajes	personaje	NOUN	_	Gender=Masc|Number=Plur	3	nmod	_	_
+6	personajes	personaje	NOUN	_	Gender=Masc|Number=Plur	9	obl	_	_
 7	Jacinto	Jacinto	PROPN	_	_	9	nsubj	_	_
 8	Gutiérrez	Gutiérrez	PROPN	_	_	7	flat	_	_
 9	perteneció	pertenecer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -297170,7 +297170,7 @@
 15	a	a	ADP	_	_	17	case	_	_
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
 17	grado	grado	NOUN	_	Gender=Masc|Number=Sing	14	obl	_	_
-18	18	18	NUM	_	NumForm=Digit|NumType=Card	17	nummod	_	SpaceAfter=No
+18	18	18	NUM	_	NumForm=Digit|NumType=Card	17	nmod	_	SpaceAfter=No
 19	.	.	PUNCT	_	PunctType=Peri	9	punct	_	_
 
 # sent_id = es-train-020-s240
@@ -362388,12 +362388,12 @@
 8	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	9	det	_	_
 9	grupo	grupo	NOUN	_	Gender=Masc|Number=Sing	3	obl	_	_
 10-11	al	_	_	_	_	_	_	_	_
-10	a	a	ADP	_	_	12	case	_	_
-11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
-12	igual	igual	ADJ	_	Number=Sing	3	amod	_	_
-13	que	que	SCONJ	_	_	15	case	_	_
+10	a	a	ADP	_	ExtPos=ADP	15	case	_	_
+11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	fixed	_	_
+12	igual	igual	ADJ	_	Number=Sing	10	fixed	_	_
+13	que	que	SCONJ	_	_	10	fixed	_	_
 14	otros	otro	DET	_	Gender=Masc|Number=Plur|PronType=Ind	15	det	_	_
-15	guacamayos	guacamayo	NOUN	_	Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No
+15	guacamayos	guacamayo	NOUN	_	Gender=Masc|Number=Plur	3	obl	_	SpaceAfter=No
 16	.	.	PUNCT	_	PunctType=Peri	3	punct	_	_
 
 # sent_id = es-train-024-s340
@@ -427842,7 +427842,7 @@
 25	muy	mucho	ADV	_	_	26	advmod	_	_
 26	variados	variado	ADJ	_	Gender=Masc|Number=Plur|VerbForm=Part	0	root	_	_
 27	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	28	punct	_	SpaceAfter=No
-28	edad	edad	NOUN	_	Gender=Fem|Number=Sing	22	appos	_	SpaceAfter=No
+28	edad	edad	NOUN	_	Gender=Fem|Number=Sing	26	parataxis	_	SpaceAfter=No
 29	,	,	PUNCT	_	PunctType=Comm	30	punct	_	_
 30	sexo	sexo	NOUN	_	Gender=Masc|Number=Sing	28	conj	_	SpaceAfter=No
 31	,	,	PUNCT	_	PunctType=Comm	32	punct	_	_
@@ -427860,12 +427860,12 @@
 43	etc.	etc.	X	_	_	28	conj	_	SpaceAfter=No
 44	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	28	punct	_	_
 45-46	al	_	_	_	_	_	_	_	_
-45	a	a	ADP	_	_	47	case	_	_
-46	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	_	_
-47	igual	igual	ADJ	_	Number=Sing	26	amod	_	_
-48	que	que	SCONJ	_	_	50	case	_	_
+45	a	a	ADP	_	ExtPos=ADP	50	case	_	_
+46	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	45	fixed	_	_
+47	igual	igual	ADJ	_	Number=Sing	45	fixed	_	_
+48	que	que	SCONJ	_	_	45	fixed	_	_
 49	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	50	det	_	_
-50	gradientes	gradiente	NOUN	_	Number=Plur	47	nmod	_	_
+50	gradientes	gradiente	NOUN	_	Number=Plur	26	obl	_	_
 51	presentes	presente	ADJ	_	Number=Plur	50	amod	_	_
 52	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	53	punct	_	SpaceAfter=No
 53	antigüedad	antigüedad	NOUN	_	Gender=Fem|Number=Sing	50	appos	_	_
