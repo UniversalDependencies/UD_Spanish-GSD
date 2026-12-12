@@ -6106,7 +6106,7 @@
 9	pero	pero	CCONJ	_	_	11	cc	_	_
 10	les	él	PRON	_	Case=Dat|Number=Plur|Person=3|PronType=Prs	11	obl:arg	_	_
 11	da	dar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
-12	igual	igual	ADJ	_	_	11	obj	_	SpaceAfter=No
+12	igual	igual	ADJ	_	Number=Sing	11	obj	_	SpaceAfter=No
 13	.	.	PUNCT	_	PunctType=Peri	4	punct	_	_
 
 # sent_id = es-dev-001-s209
@@ -6213,7 +6213,7 @@
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
 7	que	que	PRON	_	PronType=Rel	16	obl	_	SpaceAfter=No
 8	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
-9	igual	igual	ADV	_	_	13	advmod	_	_
+9	igual	igual	ADJ	_	Number=Sing	13	advmod	_	_
 10	dentro	dentro	ADV	_	_	16	advmod	_	_
 11	de	de	ADP	_	_	13	case	_	_
 12	dos	dos	NUM	_	Number=Plur|NumForm=Word|NumType=Card	13	nummod	_	_
