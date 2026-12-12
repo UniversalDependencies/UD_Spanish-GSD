@@ -1826,8 +1826,8 @@
 5	hogar	hogar	NOUN	_	Gender=Masc|Number=Sing	3	obj	_	_
 6	funcional	funcional	ADJ	_	Number=Sing	5	amod	_	SpaceAfter=No
 7	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
-8	igual	igual	ADJ	_	Number=Sing	15	cc	_	_
-9	que	que	SCONJ	_	_	8	fixed	_	_
+8	igual	igual	ADJ	_	Number=Sing	15	advmod	_	_
+9	que	que	SCONJ	_	_	15	mark	_	_
 10	cuando	cuando	SCONJ	_	_	15	mark	_	_
 11	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
 12	familia	familia	NOUN	_	Gender=Fem|Number=Sing	15	nsubj	_	_
