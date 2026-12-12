@@ -19,7 +19,7 @@
     <tag name="ADP">69466</tag><!-- de, en, a, por, con, para, entre, desde, sobre, durante -->
     <tag name="ADV">12571</tag><!-- no, más, también, mucho, donde, ya, sólo, además, así, después -->
     <tag name="AUX">10831</tag><!-- ser, haber, poder, estar, deber, be, querer, can, do, saber -->
-    <tag name="CCONJ">12863</tag><!-- y, o, pero, e, ni, sino, que, pues, u, i -->
+    <tag name="CCONJ">12823</tag><!-- y, o, pero, e, ni, sino, pues, u, i, & -->
     <tag name="DET">61027</tag><!-- el, uno, su, este, otro, todo, ese, alguno, varios, mucho -->
     <tag name="INTJ">37</tag><!-- sí, no, salve -->
     <tag name="NOUN">78735</tag><!-- año, parte, población, ciudad, vez, persona, estado, municipio, familia, habitante -->
@@ -28,7 +28,7 @@
     <tag name="PRON">17603</tag><!-- él, que, yo, uno, este, cual, tú, quien, todo, otro -->
     <tag name="PROPN">37131</tag><!-- Unido, España, Juan, madrid, Estados, José, María, Argentina, Francia, Barcelona -->
     <tag name="PUNCT">47477</tag><!-- ,, ., ", (, ), -, :, ;, ', / -->
-    <tag name="SCONJ">7242</tag><!-- que, como, si, cuando, para, aunque, mientras, porque, pues, según -->
+    <tag name="SCONJ">7282</tag><!-- que, como, si, cuando, para, aunque, mientras, porque, pues, según -->
     <tag name="SYM">1659</tag><!-- %, ², km, $, º, °, €, /, m, ª -->
     <tag name="VERB">36313</tag><!-- tener, ser, hacer, encontrar, dar, haber, estar, decir, llegar, ir -->
     <tag name="X">1721</tag><!-- ex, 's, etc., c, x, i, mm, and, c., of -->
@@ -122,7 +122,7 @@
     <dep name="aux">3233</dep>
     <dep name="aux:pass">1907</dep>
     <dep name="case">67552</dep>
-    <dep name="cc">13209</dep>
+    <dep name="cc">13096</dep>
     <dep name="ccomp">1618</dep>
     <dep name="compound">390</dep>
     <dep name="conj">17292</dep>
@@ -141,7 +141,7 @@
     <dep name="flat">7433</dep>
     <dep name="goeswith">2</dep>
     <dep name="iobj">1</dep>
-    <dep name="mark">8367</dep>
+    <dep name="mark">8480</dep>
     <dep name="nmod">39119</dep>
     <dep name="nsubj">18546</dep>
     <dep name="nsubj:outer">2</dep>
