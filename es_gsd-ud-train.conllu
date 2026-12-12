@@ -164451,19 +164451,19 @@
 # sent_id = es-train-011-s427
 # text = Al igual que en el Festival de la Canción Infantil de TVE, el interés se centraba casi totalmente en la canción: el grupo integrado por los tres niños que representaban a España ni siquiera tuvo un nombre, ni en el festival ni en el disco que se editó.
 1-2	Al	_	_	_	_	_	_	_	_
-1	A	a	ADP	_	_	7	dep	_	_
+1	A	a	ADP	_	ExtPos=ADP	7	case	_	_
 2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	_	_
 3	igual	igual	ADJ	_	Number=Sing	1	fixed	_	_
 4	que	que	SCONJ	_	_	1	fixed	_	_
 5	en	en	ADP	_	_	7	case	_	_
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
-7	Festival	Festival	PROPN	_	_	18	obl	_	_
+7	Festival	festival	NOUN	_	Gender=Masc|Number=Sing	18	obl	_	_
 8	de	de	ADP	_	_	10	case	_	_
 9	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
-10	Canción	Canción	PROPN	_	_	7	nmod	_	_
-11	Infantil	Infantil	PROPN	_	_	10	amod	_	_
+10	Canción	canción	NOUN	_	Gender=Fem|Number=Sing	7	nmod	_	_
+11	Infantil	infantil	ADJ	_	Number=Sing	10	amod	_	_
 12	de	de	ADP	_	_	13	case	_	_
-13	TVE	Tve	PROPN	_	_	10	nmod	_	SpaceAfter=No
+13	TVE	TVE	PROPN	_	Abbr=Yes	7	nmod	_	SpaceAfter=No
 14	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
 15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
 16	interés	interés	NOUN	_	Gender=Masc|Number=Sing	18	nsubj	_	_
@@ -176654,17 +176654,17 @@
 # sent_id = es-train-012-s327
 # text = Al igual que en otras ediciones de la serie, el videojuego es de acción - aventura del estilo survival horror.
 1-2	Al	_	_	_	_	_	_	_	_
-1	A	a	ADP	_	ExtPos=ADV	14	advmod	_	_
+1	A	a	ADP	_	ExtPos=ADP	7	case	_	_
 2	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	1	fixed	_	_
 3	igual	igual	ADJ	_	Number=Sing	1	fixed	_	_
 4	que	que	SCONJ	_	_	1	fixed	_	_
 5	en	en	ADP	_	_	7	case	_	_
 6	otras	otro	DET	_	Gender=Fem|Number=Plur|PronType=Ind	7	det	_	_
-7	ediciones	edición	NOUN	_	Gender=Fem|Number=Plur	1	nmod	_	_
+7	ediciones	edición	NOUN	_	Gender=Fem|Number=Plur	14	nmod	_	_
 8	de	de	ADP	_	_	10	case	_	_
 9	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
 10	serie	serie	NOUN	_	Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
-11	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+11	,	,	PUNCT	_	PunctType=Comm	7	punct	_	_
 12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
 13	videojuego	videojuego	NOUN	_	Gender=Masc|Number=Sing	14	nsubj	_	_
 14	es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -297249,13 +297249,13 @@
 10	Damián	Damián	PROPN	_	_	9	appos	_	SpaceAfter=No
 11	,	,	PUNCT	_	PunctType=Comm	12	punct	_	_
 12-13	al	_	_	_	_	_	_	_	_
-12	a	a	ADP	_	_	6	dep	_	_
+12	a	a	ADP	_	ExtPos=ADP	18	case	_	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	fixed	_	_
 14	igual	igual	ADJ	_	Number=Sing	12	fixed	_	_
 15	que	que	SCONJ	_	_	12	fixed	_	_
 16	en	en	ADP	_	_	18	case	_	_
 17	"	"	PUNCT	_	PunctType=Quot	18	punct	_	SpaceAfter=No
-18	CCC	Ccc	PROPN	_	_	12	nmod	_	_
+18	CCC	CCC	PROPN	_	Abbr=Yes	6	obl	_	_
 19	-	-	PUNCT	_	PunctType=Dash	20	punct	_	_
 20	Cinnamon	Cinnamon	PROPN	_	_	18	flat	_	_
 21	Lips	Lips	PROPN	_	_	18	flat	_	SpaceAfter=No
@@ -380471,16 +380471,16 @@
 10	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	11	det	_	_
 11	categorías	categoría	NOUN	_	Gender=Fem|Number=Plur	7	obl	_	_
 12	hoteleras	hotelero	ADJ	_	Gender=Fem|Number=Plur	11	amod	_	SpaceAfter=No
-13	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
+13	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
 14-15	al	_	_	_	_	_	_	_	_
-14	a	a	ADP	_	_	11	amod	_	_
+14	a	a	ADP	_	ExtPos=ADP	21	case	_	_
 15	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	fixed	_	_
 16	igual	igual	ADJ	_	Number=Sing	14	fixed	_	_
 17	que	que	SCONJ	_	_	14	fixed	_	_
 18	en	en	ADP	_	_	21	case	_	_
 19	todas	todo	DET	_	Gender=Fem|Number=Plur|PronType=Tot	21	det	_	_
 20	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	21	det	_	_
-21	comunidades	comunidad	NOUN	_	Gender=Fem|Number=Plur	14	nmod	_	_
+21	comunidades	comunidad	NOUN	_	Gender=Fem|Number=Plur	7	obl	_	_
 22	autónomas	autónomo	ADJ	_	Gender=Fem|Number=Plur	21	amod	_	SpaceAfter=No
 23	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
 24	a	a	ADP	_	_	25	case	_	_
