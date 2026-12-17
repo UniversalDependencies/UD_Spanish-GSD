@@ -22,16 +22,16 @@
     <tag name="CCONJ">12823</tag><!-- y, o, pero, e, ni, sino, pues, u, i, & -->
     <tag name="DET">61027</tag><!-- el, uno, su, este, otro, todo, ese, alguno, varios, mucho -->
     <tag name="INTJ">37</tag><!-- sí, no, salve -->
-    <tag name="NOUN">78740</tag><!-- año, parte, población, ciudad, vez, persona, estado, municipio, familia, habitante -->
-    <tag name="NUM">11058</tag><!-- dos, tres, 2010, 0, cuatro, 3, 1, 2, 10, 4 -->
+    <tag name="NOUN">78741</tag><!-- año, parte, población, ciudad, vez, persona, estado, municipio, familia, habitante -->
+    <tag name="NUM">11060</tag><!-- dos, tres, 2010, 0, cuatro, 3, 1, 2, 10, 4 -->
     <tag name="PART">36</tag><!-- hola, ex, re, co, ir, l, not, abandono, adio, de -->
     <tag name="PRON">17603</tag><!-- él, que, yo, uno, este, cual, tú, quien, todo, otro -->
     <tag name="PROPN">37123</tag><!-- Unido, España, Juan, madrid, Estados, José, María, Argentina, Francia, Barcelona -->
     <tag name="PUNCT">47477</tag><!-- ,, ., ", (, ), -, :, ;, ', / -->
     <tag name="SCONJ">7282</tag><!-- que, como, si, cuando, para, aunque, mientras, porque, pues, según -->
-    <tag name="SYM">1659</tag><!-- %, ², km, $, º, °, €, /, m, ª -->
+    <tag name="SYM">1658</tag><!-- %, ², km, $, º, °, €, /, m, ª -->
     <tag name="VERB">36313</tag><!-- tener, ser, hacer, encontrar, dar, haber, estar, decir, llegar, ir -->
-    <tag name="X">1721</tag><!-- ex, 's, etc., c, x, i, mm, and, c., of -->
+    <tag name="X">1719</tag><!-- ex, 's, etc., c, x, i, mm, and, c., of -->
   </tags>
   <!-- Statistics of features and values. The comments show the most frequent word forms. -->
   <feats unique="75">
@@ -48,8 +48,8 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV,PRON">2060</feat><!-- más, mayor, menos, mejor, mejores, menor, mayores, menores, peor, peores -->
     <feat name="Degree" value="Pos" upos="ADJ">2</feat><!-- Annual, Clear -->
     <feat name="Degree" value="Sup" upos="ADJ">79</feat><!-- máximo, máxima, mínima, mínimo, mínimas, óptimo, máximas, máximos, mínimos, óptima -->
-    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">460</feat><!-- junto, a, además, gracias, debido, pese, en, respecto, como, cerca -->
-    <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,SCONJ">273</feat><!-- a, además, en, más, hoy, ni, mientras, no, por, así -->
+    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">456</feat><!-- junto, a, además, gracias, debido, pese, en, respecto, como, cerca -->
+    <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,SCONJ">263</feat><!-- a, además, más, hoy, en, ni, mientras, no, por, así -->
     <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,AUX,CCONJ,PRON,VERB">218</feat><!-- así, es, no, además, o, sino, ya, a, esto, sólo -->
     <feat name="ExtPos" value="PROPN" upos="NOUN,VERB">2</feat><!-- Llanto, danzo -->
     <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,PRON,SCONJ,VERB">441</feat><!-- ya, mientras, si, a, puesto, así, además, como, siempre, debido -->
@@ -64,10 +64,10 @@
     <feat name="Number" value="Sing" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">158585</feat><!-- el, la, un, una, es, su, fue, lo, este, ha -->
     <feat name="Number[psor]" value="Plur" upos="DET">148</feat><!-- nuestra, nuestros, nuestro, nuestras, vuestra, vuestras, vuestro -->
     <feat name="Number[psor]" value="Sing" upos="DET">213</feat><!-- mi, tu, mis, tus -->
-    <feat name="NumForm" value="Digit" upos="ADJ,NUM">8953</feat><!-- 2010, 0, 3, 1, 2, 10, 4, 5, 20, 2011 -->
+    <feat name="NumForm" value="Digit" upos="ADJ,NUM">8955</feat><!-- 2010, 0, 3, 1, 2, 10, 4, 5, 20, 2011 -->
     <feat name="NumForm" value="Roman" upos="ADJ,NUM">456</feat><!-- II, I, III, XIX, XX, IV, V, XVIII, XVI, VIII -->
     <feat name="NumForm" value="Word" upos="NUM">1641</feat><!-- dos, tres, cuatro, cinco, seis, un, mil, siete, ocho, una -->
-    <feat name="NumType" value="Card" upos="DET,NUM,PRON">11935</feat><!-- dos, tres, 2010, 0, cuatro, 3, 1, 2, muchos, 10 -->
+    <feat name="NumType" value="Card" upos="DET,NUM,PRON">11937</feat><!-- dos, tres, 2010, 0, cuatro, 3, 1, 2, muchos, 10 -->
     <feat name="NumType" value="Ord" upos="ADJ">1207</feat><!-- primera, primer, segunda, segundo, primeros, tercera, primeras, primero, tercer, cuarto -->
     <feat name="Person" value="1" upos="AUX,DET,PRON,VERB,X">2137</feat><!-- me, nos, mi, he, yo, nuestra, hemos, nuestros, nosotros, nuestro -->
     <feat name="Person" value="2" upos="AUX,DET,PRON,SYM,VERB,X">565</feat><!-- te, ², os, tu, tienes, puedes, tú, usted, vosotros, habéis -->
@@ -116,12 +116,12 @@
     <dep name="acl">2866</dep>
     <dep name="acl:relcl">5294</dep>
     <dep name="advcl">7124</dep>
-    <dep name="advmod">11356</dep>
+    <dep name="advmod">11346</dep>
     <dep name="amod">24050</dep>
     <dep name="appos">8757</dep>
     <dep name="aux">3233</dep>
     <dep name="aux:pass">1907</dep>
-    <dep name="case">67546</dep>
+    <dep name="case">67557</dep>
     <dep name="cc">13095</dep>
     <dep name="ccomp">1618</dep>
     <dep name="compound">390</dep>
@@ -129,7 +129,7 @@
     <dep name="cop">5623</dep>
     <dep name="csubj">705</dep>
     <dep name="csubj:pass">11</dep>
-    <dep name="dep">1111</dep>
+    <dep name="dep">1109</dep>
     <dep name="det">61244</dep>
     <dep name="discourse">5</dep>
     <dep name="dislocated">54</dep>
@@ -137,24 +137,24 @@
     <dep name="expl:impers">1</dep>
     <dep name="expl:pass">12</dep>
     <dep name="expl:pv">5336</dep>
-    <dep name="fixed">1775</dep>
+    <dep name="fixed">1760</dep>
     <dep name="flat">7433</dep>
     <dep name="goeswith">2</dep>
     <dep name="iobj">1</dep>
     <dep name="mark">8482</dep>
-    <dep name="nmod">39107</dep>
+    <dep name="nmod">39111</dep>
     <dep name="nsubj">18545</dep>
     <dep name="nsubj:outer">2</dep>
     <dep name="nsubj:pass">1254</dep>
     <dep name="nummod">6229</dep>
     <dep name="obj">13975</dep>
-    <dep name="obl">24290</dep>
+    <dep name="obl">24301</dep>
     <dep name="obl:agent">1542</dep>
     <dep name="obl:arg">2059</dep>
     <dep name="orphan">7</dep>
     <dep name="parataxis">1646</dep>
     <dep name="punct">47477</dep>
-    <dep name="reparandum">1</dep>
+    <dep name="reparandum">2</dep>
     <dep name="root">16013</dep>
     <dep name="vocative">3</dep>
     <dep name="xcomp">3064</dep>
