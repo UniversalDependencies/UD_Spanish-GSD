@@ -121,7 +121,7 @@
     <dep name="appos">8757</dep>
     <dep name="aux">3233</dep>
     <dep name="aux:pass">1907</dep>
-    <dep name="case">67545</dep>
+    <dep name="case">67546</dep>
     <dep name="cc">13095</dep>
     <dep name="ccomp">1618</dep>
     <dep name="compound">390</dep>
@@ -137,7 +137,7 @@
     <dep name="expl:impers">1</dep>
     <dep name="expl:pass">12</dep>
     <dep name="expl:pv">5336</dep>
-    <dep name="fixed">1776</dep>
+    <dep name="fixed">1775</dep>
     <dep name="flat">7433</dep>
     <dep name="goeswith">2</dep>
     <dep name="iobj">1</dep>
