@@ -6146,8 +6146,8 @@
 
 # sent_id = es-test-001-s48
 # text = ASI MISMO, BUSCAMOS LA DENUNCIA DE TODO COMPORTAMIENTO Y MOVIMIENTO DE GRUPOS FASCISTAS DENTRO Y FUERA DE EUSKAL HERRIA, SIENDO SOLIDARIO CON QUIEN LO SUFRA EN TODOS SUS NIVELES.
-1	ASI	asi	ADV	_	ExtPos=ADV	4	advmod	_	_
-2	MISMO	mismo	ADV	_	_	1	fixed	_	SpaceAfter=No
+1	ASI	asi	ADV	_	_	4	advmod	_	_
+2	MISMO	mismo	ADV	_	_	1	advmod	_	SpaceAfter=No
 3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
 4	BUSCAMOS	buscar	VERB	_	Mood=Ind|VerbForm=Fin	0	root	_	_
 5	LA	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_

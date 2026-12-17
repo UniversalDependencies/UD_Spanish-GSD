@@ -8353,8 +8353,8 @@
 # sent_id = es-train-001-s255
 # text = ¡Más bien cinco días!"
 1	¡	¡	PUNCT	_	PunctSide=Ini|PunctType=Excl	5	punct	_	SpaceAfter=No
-2	Más	más	ADV	_	Degree=Cmp|ExtPos=CCONJ	5	cc	_	_
-3	bien	bien	ADV	_	_	2	fixed	_	_
+2	Más	más	ADV	_	Degree=Cmp	5	cc	_	_
+3	bien	bien	ADV	_	_	5	advmod	_	_
 4	cinco	cinco	NUM	_	Number=Plur|NumForm=Word|NumType=Card	5	nummod	_	_
 5	días	día	NOUN	_	Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No
 6	!	!	PUNCT	_	PunctSide=Fin|PunctType=Excl	5	punct	_	SpaceAfter=No
@@ -32604,8 +32604,8 @@
 6	12	12	NUM	_	NumForm=Digit|NumType=Card	7	nummod	_	_
 7	años	año	NOUN	_	Gender=Masc|Number=Plur	3	nmod	_	_
 8	y	y	CCONJ	_	_	11	cc	_	_
-9	a	a	ADP	_	ExtPos=ADV	11	advmod	_	_
-10	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	9	fixed	_	_
+9	a	a	ADP	_	_	10	case	_	_
+10	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	11	obl	_	_
 11	veía	ver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	1	conj	_	_
 12	películas	película	NOUN	_	Gender=Fem|Number=Plur	11	obj	_	_
 13	porno	porno	ADJ	_	Gender=Masc|Number=Sing	12	amod	_	_
@@ -73705,8 +73705,8 @@
 54	niveles	nivel	NOUN	_	Gender=Masc|Number=Plur	51	nmod	_	_
 55	tenían	tener	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	45	acl:relcl	_	_
 56	paisajes	paisaje	NOUN	_	Gender=Masc|Number=Plur	55	obj	_	_
-57	a	a	ADP	_	ExtPos=ADV	59	advmod	_	_
-58	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	57	fixed	_	_
+57	a	a	ADP	_	_	58	case	_	_
+58	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	59	obl	_	_
 59	tropicales	tropical	ADJ	_	Number=Plur	55	amod	_	SpaceAfter=No
 60	,	,	PUNCT	_	PunctType=Comm	43	punct	_	_
 61	en	en	ADP	_	_	63	case	_	_
@@ -79741,8 +79741,8 @@
 6	mauseres	mauser	PROPN	_	Gender=Masc|Number=Plur	4	nmod	_	SpaceAfter=No
 7	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
 8	voy	ir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	1	parataxis	_	_
-9	a	a	ADP	_	ExtPos=ADV	8	advmod	_	_
-10	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	9	fixed	_	_
+9	a	a	ADP	_	_	10	case	_	_
+10	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	8	obl	_	_
 11	a	a	ADP	_	_	12	mark	_	_
 12	comprar	comprar	VERB	_	VerbForm=Inf	8	advcl	_	_
 13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
@@ -105133,8 +105133,8 @@
 19	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	20	det	_	_
 20	parejas	pareja	NOUN	_	Gender=Fem|Number=Plur	17	nmod	_	SpaceAfter=No
 21	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
-22	a	a	ADP	_	ExtPos=ADV	24	advmod	_	_
-23	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	22	fixed	_	_
+22	a	a	ADP	_	_	23	case	_	_
+23	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	24	obl	_	_
 24	emplean	emplear	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 25	juegos	juego	NOUN	_	Gender=Masc|Number=Plur	24	obj	_	SpaceAfter=No
 26	,	,	PUNCT	_	PunctType=Comm	27	punct	_	_
@@ -114564,8 +114564,8 @@
 # text = Se usa a menudo en sopas.
 1	Se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
 2	usa	usar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	a	a	ADP	_	ExtPos=ADV	2	advmod	_	_
-4	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	3	fixed	_	_
+3	a	a	ADP	_	_	4	case	_	_
+4	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	2	obl	_	_
 5	en	en	ADP	_	_	6	case	_	_
 6	sopas	sopa	NOUN	_	Gender=Fem|Number=Plur	2	obl	_	SpaceAfter=No
 7	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
@@ -139490,8 +139490,8 @@
 
 # sent_id = es-train-010-s111
 # text = Nada más regresar obtuvo importantes puestos en la dirección del partido y en sus publicaciones, dedicándose a dar encendidos discursos y escribir ardientes artículos, tareas en las que destacaba.
-1	Nada	nada	PRON	_	ExtPos=SCONJ|Number=Sing|PronType=Neg	3	mark	_	_
-2	más	más	ADV	_	Degree=Cmp	1	fixed	_	_
+1	Nada	nada	PRON	_	Number=Sing|PronType=Neg	3	mark	_	_
+2	más	más	ADV	_	Degree=Cmp	3	advmod	_	_
 3	regresar	regresar	VERB	_	VerbForm=Inf	4	advcl	_	_
 4	obtuvo	obtener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 5	importantes	importante	ADJ	_	Number=Plur	6	amod	_	_
@@ -144967,9 +144967,9 @@
 
 # sent_id = es-train-010-s278
 # text = Muy a menudo no se puede comer en el restaurante mismo.
-1	Muy	mucho	ADV	_	_	2	advmod	_	_
-2	a	a	ADP	_	ExtPos=ADV	7	advmod	_	_
-3	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	2	fixed	_	_
+1	Muy	mucho	ADV	_	_	3	advmod	_	_
+2	a	a	ADP	_	_	3	case	_	_
+3	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	7	obl	_	_
 4	no	no	ADV	_	Polarity=Neg	7	advmod	_	_
 5	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
 6	puede	poder	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	_
@@ -168034,8 +168034,8 @@
 1	Esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
 2	gobernación	gobernación	NOUN	_	Gender=Fem|Number=Sing	6	nsubj:pass	_	_
 3	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:pass	_	_
-4	a	a	ADP	_	ExtPos=ADV	8	advmod	_	_
-5	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	4	fixed	_	_
+4	a	a	ADP	_	_	5	case	_	_
+5	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	8	obl	_	_
 6	llamada	llamar	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part	0	root	_	_
 7	El	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
 8	centro	centro	NOUN	_	Gender=Masc|Number=Sing	6	xcomp	_	_
@@ -176707,8 +176707,8 @@
 1	Las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	2	det	_	_
 2	familias	familia	NOUN	_	Gender=Fem|Number=Plur	6	nsubj	_	_
 3	tinkers	tinkers	X	_	_	2	appos	_	_
-4	a	a	ADP	_	ExtPos=ADV	6	advmod	_	_
-5	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	4	fixed	_	_
+4	a	a	ADP	_	_	5	case	_	_
+5	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	6	obl	_	_
 6	tienen	tener	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 7	dificultades	dificultad	NOUN	_	Gender=Fem|Number=Plur	6	obj	_	_
 8	para	para	ADP	_	_	9	mark	_	_
@@ -253903,8 +253903,8 @@
 4	esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
 5	característica	característica	NOUN	_	Gender=Fem|Number=Sing	3	obj	_	_
 6	escapan	escapar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-7	a	a	ADP	_	ExtPos=ADV	6	advmod	_	_
-8	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	7	fixed	_	_
+7	a	a	ADP	_	_	8	case	_	_
+8	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	6	obl	_	_
 9-10	del	_	_	_	_	_	_	_	_
 9	de	de	ADP	_	_	11	case	_	_
 10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
@@ -279236,8 +279236,8 @@
 15	más	más	ADV	_	Degree=Cmp	16	advmod	_	_
 16	bajos	bajo	ADJ	_	Gender=Masc|Number=Plur	14	amod	_	SpaceAfter=No
 17	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
-18	a	a	ADP	_	ExtPos=ADV	21	advmod	_	_
-19	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	18	fixed	_	_
+18	a	a	ADP	_	_	19	case	_	_
+19	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	21	obl	_	_
 20	de	de	ADP	_	_	21	case	_	_
 21	1	1	NUM	_	NumForm=Digit|NumType=Card	14	nmod	_	_
 22	a	a	ADP	_	_	23	case	_	_
@@ -286167,8 +286167,8 @@
 41	mueren	morir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	39	advcl	_	_
 42	y	y	CCONJ	_	_	47	cc	_	SpaceAfter=No
 43	,	,	PUNCT	_	PunctType=Comm	42	punct	_	_
-44	a	a	ADP	_	ExtPos=ADV	47	advmod	_	_
-45	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	44	fixed	_	SpaceAfter=No
+44	a	a	ADP	_	_	45	case	_	_
+45	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	47	obl	_	SpaceAfter=No
 46	,	,	PUNCT	_	PunctType=Comm	45	punct	_	_
 47	nadan	nadar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	39	conj	_	_
 48	a	a	ADP	_	_	50	case	_	_
@@ -292952,8 +292952,8 @@
 21	inglés	inglés	NOUN	_	Gender=Masc|Number=Sing	19	obj	_	_
 22	y	y	CCONJ	_	_	26	cc	_	_
 23	que	que	PRON	_	PronType=Rel	26	nsubj	_	_
-24	a	a	ADP	_	ExtPos=ADV	26	advmod	_	_
-25	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	24	fixed	_	_
+24	a	a	ADP	_	_	25	case	_	_
+25	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	26	obl	_	_
 26	expresaba	expresar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	19	conj	_	_
 27	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	28	det	_	_
 28	preferencia	preferencia	NOUN	_	Gender=Fem|Number=Sing	26	obj	_	_
@@ -302138,9 +302138,9 @@
 
 # sent_id = es-train-020-s408
 # text = Muy a menudo se esconde bajo tierra, tanto fuera como dentro del agua e imita plantas acuáticas.
-1	Muy	mucho	ADV	_	_	2	advmod	_	_
-2	a	a	ADP	_	_	5	obl	_	_
-3	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	2	fixed	_	_
+1	Muy	mucho	ADV	_	_	3	advmod	_	_
+2	a	a	ADP	_	_	3	case	_	_
+3	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	5	obl	_	_
 4	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:pv	_	_
 5	esconde	esconder	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 6	bajo	bajo	ADP	_	_	7	case	_	_
@@ -312014,8 +312014,8 @@
 6	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
 7	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	8	expl:pv	_	_
 8	realizan	realizar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-9	a	a	ADP	_	ExtPos=ADV	8	advmod	_	_
-10	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	9	fixed	_	_
+9	a	a	ADP	_	_	10	case	_	_
+10	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	8	obl	_	_
 11	conciertos	concierto	NOUN	_	Gender=Masc|Number=Plur	8	obj	_	_
 12	y	y	CCONJ	_	_	13	cc	_	_
 13	shows	show	NOUN	_	Gender=Masc|Number=Plur	11	conj	_	_
@@ -322068,8 +322068,8 @@
 39	que	que	PRON	_	PronType=Rel	41	nsubj	_	_
 40	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	41	expl:pv	_	_
 41	describen	describir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	acl:relcl	_	_
-42	a	a	ADP	_	ExtPos=ADV	41	advmod	_	_
-43	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	42	fixed	_	_
+42	a	a	ADP	_	_	43	case	_	_
+43	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	41	obl	_	_
 44	como	como	SCONJ	_	_	45	case	_	_
 45	círculos	círculo	NOUN	_	Gender=Masc|Number=Plur	41	obl	_	_
 46	de	de	ADP	_	_	47	case	_	_
@@ -322992,8 +322992,8 @@
 19	poder	poder	NOUN	_	Gender=Masc|Number=Sing	16	obj	_	_
 20	político	político	ADJ	_	Gender=Masc|Number=Sing	19	amod	_	_
 21	militar	militar	ADJ	_	Number=Sing	20	appos	_	_
-22	a	a	ADP	_	ExtPos=ADV	25	advmod	_	_
-23	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	22	fixed	_	_
+22	a	a	ADP	_	_	23	case	_	_
+23	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	25	obl	_	_
 24	no	no	ADV	_	Polarity=Neg	25	advmod	_	_
 25	observan	observar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	_
 26	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	27	det	_	_
@@ -328064,8 +328064,8 @@
 # text = Así, a menudo son los ingenieros de la Administración correspondiente los que detectan la necesidad que se tratará de solventar, mientras que en otras ocasiones la obra viene incluida dentro de un plan de actuación político (no siempre con una clara justificación técnica).
 1	Así	así	ADV	_	_	12	advmod	_	SpaceAfter=No
 2	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
-3	a	a	ADP	_	_	12	obl	_	_
-4	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	3	fixed	_	_
+3	a	a	ADP	_	_	4	case	_	_
+4	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	12	obl	_	_
 5	son	ser	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
 6	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	_
 7	ingenieros	ingeniero	NOUN	_	Gender=Masc|Number=Plur	12	nsubj	_	_
@@ -337994,8 +337994,8 @@
 # sent_id = es-train-023-s68
 # text = Visito a menudo este tapas bar, sobre todo los fines de semana o en vacaciones porque trabajo en Madrid.
 1	Visito	visitar	VERB	_	Mood=Ind|Number=Sing|VerbForm=Fin	0	root	_	_
-2	a	a	ADP	_	ExtPos=ADV	1	advmod	_	_
-3	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	2	fixed	_	_
+2	a	a	ADP	_	_	3	case	_	_
+3	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	1	obl	_	_
 4	este	este	DET	_	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
 5	tapas	tapa	NOUN	_	Gender=Fem|Number=Plur	6	compound	_	_
 6	bar	bar	NOUN	_	Gender=Masc|Number=Sing	1	obj	_	SpaceAfter=No
@@ -339435,8 +339435,8 @@
 6	de	de	ADP	_	_	7	case	_	_
 7	ostinatos	ostinato	NOUN	_	Gender=Masc|Number=Plur	5	nmod	_	_
 8	y	y	CCONJ	_	_	11	cc	_	_
-9	a	a	ADP	_	ExtPos=ADV	11	advmod	_	_
-10	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	9	fixed	_	_
+9	a	a	ADP	_	_	10	case	_	_
+10	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	11	obl	_	_
 11	tiene	tener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
 12	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
 13	componente	componente	NOUN	_	Gender=Masc|Number=Sing	11	obj	_	_
@@ -353443,8 +353443,8 @@
 4	estas	este	DET	_	Gender=Fem|Number=Plur|PronType=Dem	5	det	_	_
 5	campañas	campaña	NOUN	_	Gender=Fem|Number=Plur	2	nmod	_	SpaceAfter=No
 6	,	,	PUNCT	_	PunctType=Comm	9	punct	_	_
-7	a	a	ADP	_	ExtPos=ADV	9	advmod	_	_
-8	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	7	fixed	_	_
+7	a	a	ADP	_	_	8	case	_	_
+8	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	9	obl	_	_
 9	reflejadas	reflejar	VERB	_	Gender=Fem|Number=Plur|Tense=Past|VerbForm=Part	2	acl	_	_
 10	como	como	SCONJ	_	_	11	case	_	_
 11	medidas	medida	NOUN	_	Gender=Fem|Number=Plur	9	obl	_	_
@@ -360322,8 +360322,8 @@
 24	probar	probar	VERB	_	VerbForm=Inf	23	xcomp	_	_
 25	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	24	obj	_	_
 26	,	,	PUNCT	_	PunctType=Comm	36	punct	_	_
-27	nada	nada	PRON	_	ExtPos=SCONJ|Number=Sing|PronType=Neg	29	mark	_	_
-28	más	más	ADV	_	Degree=Cmp	27	fixed	_	_
+27	nada	nada	PRON	_	Number=Sing|PronType=Neg	29	mark	_	_
+28	más	más	ADV	_	Degree=Cmp	29	advmod	_	_
 29	entrar	entrar	VERB	_	VerbForm=Inf	36	advcl	_	SpaceAfter=No
 30	,	,	PUNCT	_	PunctType=Comm	29	punct	_	_
 31	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	32	det	_	_
@@ -377779,8 +377779,8 @@
 13	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 14	porque	porque	SCONJ	_	_	20	mark	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
-16	a	a	ADP	_	ExtPos=ADV	20	advmod	_	_
-17	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	16	fixed	_	SpaceAfter=No
+16	a	a	ADP	_	_	17	case	_	_
+17	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	20	obl	_	SpaceAfter=No
 18	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
 19	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	20	expl:pv	_	_
 20	encuentra	encontrar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	advcl	_	_
@@ -381085,8 +381085,8 @@
 9	catupiry	catupiry	NOUN	_	Gender=Masc|Number=Sing	11	nsubj	_	_
 10	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	11	expl:pv	_	_
 11	toma	tomar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-12	a	a	ADP	_	ExtPos=ADV	11	advmod	_	_
-13	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	12	fixed	_	_
+12	a	a	ADP	_	_	13	case	_	_
+13	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	11	obl	_	_
 14	como	como	SCONJ	_	_	15	case	_	_
 15	postre	postre	NOUN	_	Gender=Masc|Number=Sing	11	obl	_	_
 16	combinado	combinado	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	15	amod	_	_
@@ -388930,8 +388930,8 @@
 14	autodefensa	autodefensa	NOUN	_	Gender=Fem|Number=Sing	12	nmod	_	_
 15	e	e	CCONJ	_	_	16	cc	_	_
 16	impidieron	impedir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	8	conj	_	_
-17	a	a	ADP	_	ExtPos=ADV	16	advmod	_	_
-18	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	17	fixed	_	_
+17	a	a	ADP	_	_	18	case	_	_
+18	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	16	obl	_	_
 19	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	20	det	_	_
 20	convocatoria	convocatoria	NOUN	_	Gender=Fem|Number=Sing	16	obj	_	SpaceAfter=No
 21	,	,	PUNCT	_	PunctType=Comm	24	punct	_	_
@@ -396186,8 +396186,8 @@
 
 # sent_id = es-train-026-s461
 # text = A menudo debe empezar de nuevo escenas donde corre a caballo debido a que su sombrero sale despedido, porque es inimaginable que Indiana Jones pierda su sombrero.
-1	A	a	ADP	_	ExtPos=ADV	4	advmod	_	_
-2	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	1	fixed	_	_
+1	A	a	ADP	_	_	2	case	_	_
+2	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	4	obl	_	_
 3	debe	deber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	_
 4	empezar	empezar	VERB	_	VerbForm=Inf	0	root	_	_
 5	de	de	ADP	_	_	6	case	_	_
@@ -398252,8 +398252,8 @@
 15	por	por	ADP	_	_	16	case	_	_
 16	bandas	banda	NOUN	_	Gender=Fem|Number=Plur	14	obl:agent	_	_
 17	criminales	criminal	ADJ	_	Number=Plur	16	amod	_	_
-18	a	a	ADP	_	ExtPos=ADV	20	advmod	_	_
-19	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	18	fixed	_	_
+18	a	a	ADP	_	_	19	case	_	_
+19	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	20	obl	_	_
 20	ligadas	ligar	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part	16	acl	_	_
 21	a	a	ADP	_	_	22	case	_	_
 22	siglas	sigla	NOUN	_	Gender=Fem|Number=Plur	20	obl	_	_
@@ -426236,7 +426236,7 @@
 # sent_id = es-train-028-s501
 # text = Aun así, los soviéticos y británicos exigieron previamente que Bulgaria renunciara al litoral del sur de la región de Tracia (el cual se había anexado en junio de 1941), devolviéndolo a Grecia.
 1	Aun	aun	ADV	_	_	8	obl	_	_
-2	así	así	ADV	_	_	1	fixed	_	SpaceAfter=No
+2	así	así	ADV	_	_	1	advmod	_	SpaceAfter=No
 3	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
 4	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	_
 5	soviéticos	soviético	NOUN	_	Gender=Masc|Number=Plur	8	nsubj	_	_
@@ -429703,8 +429703,8 @@
 9	más	más	ADV	_	Degree=Cmp	10	advmod	_	_
 10	tarde	tarde	ADV	_	_	11	advmod	_	_
 11	fueron	ser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	parataxis	_	_
-12	a	a	ADP	_	ExtPos=ADV	11	advmod	_	_
-13	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	12	fixed	_	_
+12	a	a	ADP	_	_	13	case	_	_
+13	menudo	menudo	ADJ	_	Gender=Masc|Number=Sing	11	obl	_	_
 14	de	de	ADP	_	_	15	case	_	_
 15	cera	cera	NOUN	_	Gender=Fem|Number=Sing	11	obl	_	_
 16	teñida	teñir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part	15	acl	_	_
