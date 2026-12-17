@@ -2330,7 +2330,7 @@
 17	g	g	NOUN	_	_	9	nmod	_	_
 18	/	/	PUNCT	_	PunctType=Colo	19	punct	_	_
 19	cm	cm	NOUN	_	Gender=Masc	17	nmod	_	SpaceAfter=No
-20	³	³	X	_	_	19	dep	_	SpaceAfter=No
+20	³	³	NUM	_	NumForm=Digit|NumType=Card	19	nmod	_	SpaceAfter=No
 21	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
 22	vemos	ver	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin	0	root	_	_
 23	que	que	SCONJ	_	_	24	mark	_	_
@@ -2356,14 +2356,14 @@
 42	unas	uno	DET	_	Definite=Ind|Gender=Fem|Number=Plur|PronType=Art	43	det	_	_
 43	densidades	densidad	NOUN	_	Gender=Fem|Number=Plur	41	obj	_	_
 44	iniciales	inicial	ADJ	_	Number=Plur	43	amod	_	_
-45	de	de	ADP	_	ExtPos=ADP	49	case	_	_
-46	de	de	ADP	_	_	45	fixed	_	_
+45	de	de	ADP	_	_	49	reparandum	_	_
+46	de	de	ADP	_	_	49	case	_	_
 47	unos	uno	DET	_	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	48	obl	_	_
 48	0,1	0.1	NUM	_	NumForm=Digit|NumType=Card	49	nummod	_	_
 49	g	g	NOUN	_	_	43	nmod	_	_
 50	/	/	SYM	_	_	51	case	_	_
-51	cm	cm	SYM	_	Gender=Masc	49	nmod	_	SpaceAfter=No
-52	³	³	X	_	_	51	dep	_	_
+51	cm	cm	NOUN	_	Gender=Masc	49	nmod	_	SpaceAfter=No
+52	³	³	NUM	_	NumForm=Digit|NumType=Card	51	nmod	_	_
 53	de	de	ADP	_	_	54	case	_	_
 54	DT	dt	NOUN	_	_	49	nmod	_	SpaceAfter=No
 55	.	.	PUNCT	_	PunctType=Peri	22	punct	_	_
