@@ -379281,8 +379281,8 @@
 28	Sanctuary	Sanctuary	PROPN	_	_	27	appos	_	SpaceAfter=No
 29	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	20	punct	_	SpaceAfter=No
 30	,	,	PUNCT	_	PunctType=Comm	35	punct	_	_
-31	ahora	ahora	ADV	_	ExtPos=ADP	35	case	_	_
-32	como	como	SCONJ	_	_	31	fixed	_	_
+31	ahora	ahora	ADV	_	_	35	advmod	_	_
+32	como	como	SCONJ	_	_	35	case	_	_
 33	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
 34	gran	gran	ADJ	_	Number=Sing	35	amod	_	_
 35	sello	sello	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	_
