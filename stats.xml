@@ -10,7 +10,7 @@
     <dev><sentences>1400</sentences><tokens>36465</tokens><words>37166</words><fused>699</fused></dev>
     <test><sentences>427</sentences><tokens>11736</tokens><words>12008</words><fused>272</fused></test>
   </size>
-  <lemmas unique="33962" /><!-- el, de, ,, ., en, y, a, él, uno, que, ser, su, por, con, " -->
+  <lemmas unique="33963" /><!-- el, de, ,, ., en, y, a, él, uno, que, ser, su, por, con, " -->
   <forms unique="45465" /><!-- de, ,, el, ., la, en, y, a, que, los, se, un, por, con, una -->
   <fusions unique="865" /><!-- del, al, convertirse, verse, darle, hacerse, hacerlo, convirtiéndose, dedicarse, quedarse, casarse, ponerse, encontrarse, haberse, presentarse -->
   <!-- Statistics of universal POS tags. The comments show the most frequent lemmas. -->
@@ -48,11 +48,11 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV,PRON">2060</feat><!-- más, mayor, menos, mejor, mejores, menor, mayores, menores, peor, peores -->
     <feat name="Degree" value="Pos" upos="ADJ">2</feat><!-- Annual, Clear -->
     <feat name="Degree" value="Sup" upos="ADJ">79</feat><!-- máximo, máxima, mínima, mínimo, mínimas, óptimo, máximas, máximos, mínimos, óptima -->
-    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">456</feat><!-- junto, a, además, gracias, debido, pese, en, respecto, como, cerca -->
-    <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,SCONJ">236</feat><!-- además, a, más, hoy, en, ni, mientras, no, por, encima -->
-    <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,AUX,CCONJ,PRON,VERB">217</feat><!-- así, es, no, además, o, sino, ya, a, esto, sólo -->
+    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">451</feat><!-- junto, a, además, gracias, debido, pese, en, respecto, como, cerca -->
+    <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,SCONJ">234</feat><!-- además, a, más, hoy, en, ni, mientras, no, por, encima -->
+    <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,AUX,CCONJ,PRON,VERB">216</feat><!-- así, es, no, además, o, sino, ya, a, esto, sólo -->
     <feat name="ExtPos" value="PROPN" upos="NOUN,VERB">2</feat><!-- Llanto, danzo -->
-    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,SCONJ,VERB">439</feat><!-- ya, mientras, si, a, puesto, así, además, como, siempre, debido -->
+    <feat name="ExtPos" value="SCONJ" upos="ADJ,ADP,ADV,CCONJ,DET,NOUN,SCONJ,VERB">436</feat><!-- ya, mientras, si, puesto, a, así, además, como, siempre, debido -->
     <feat name="Foreign" value="Yes" upos="ADJ,ADP,ADV,AUX,CCONJ,DET,NOUN,NUM,PART,PRON,PROPN,PUNCT,SCONJ,VERB,X">277</feat><!-- no, the, I, Inc., Let, a, de, to, ,, Bass -->
     <feat name="Gender" value="Fem" upos="ADJ,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">68307</feat><!-- la, una, las, esta, parte, población, ciudad, personas, primera, familia -->
     <feat name="Gender" value="Masc" upos="ADJ,AUX,DET,NOUN,NUM,PRON,PROPN,SYM,VERB,X">90608</feat><!-- el, los, un, lo, este, años, año, todo, uno, otros -->
@@ -113,42 +113,42 @@
   </feats>
   <!-- Statistics of universal dependency relations. -->
   <deps unique="45">
-    <dep name="acl">2866</dep>
+    <dep name="acl">2867</dep>
     <dep name="acl:relcl">5294</dep>
-    <dep name="advcl">7124</dep>
-    <dep name="advmod">11327</dep>
+    <dep name="advcl">7123</dep>
+    <dep name="advmod">11334</dep>
     <dep name="amod">24050</dep>
     <dep name="appos">8757</dep>
     <dep name="aux">3233</dep>
     <dep name="aux:pass">1907</dep>
-    <dep name="case">67584</dep>
-    <dep name="cc">13095</dep>
+    <dep name="case">67589</dep>
+    <dep name="cc">13094</dep>
     <dep name="ccomp">1618</dep>
     <dep name="compound">390</dep>
-    <dep name="conj">17291</dep>
+    <dep name="conj">17290</dep>
     <dep name="cop">5623</dep>
     <dep name="csubj">705</dep>
     <dep name="csubj:pass">11</dep>
     <dep name="dep">1109</dep>
-    <dep name="det">61244</dep>
+    <dep name="det">61248</dep>
     <dep name="discourse">5</dep>
     <dep name="dislocated">54</dep>
     <dep name="expl">204</dep>
     <dep name="expl:impers">1</dep>
     <dep name="expl:pass">12</dep>
     <dep name="expl:pv">5336</dep>
-    <dep name="fixed">1727</dep>
+    <dep name="fixed">1711</dep>
     <dep name="flat">7433</dep>
     <dep name="goeswith">2</dep>
     <dep name="iobj">1</dep>
-    <dep name="mark">8482</dep>
+    <dep name="mark">8480</dep>
     <dep name="nmod">39111</dep>
     <dep name="nsubj">18545</dep>
     <dep name="nsubj:outer">2</dep>
     <dep name="nsubj:pass">1254</dep>
     <dep name="nummod">6229</dep>
     <dep name="obj">13975</dep>
-    <dep name="obl">24326</dep>
+    <dep name="obl">24330</dep>
     <dep name="obl:agent">1542</dep>
     <dep name="obl:arg">2059</dep>
     <dep name="orphan">7</dep>
