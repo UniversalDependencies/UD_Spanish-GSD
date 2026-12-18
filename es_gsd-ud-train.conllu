@@ -314552,7 +314552,7 @@
 13	produjeron	producir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 14	a	a	ADP	_	ExtPos=ADP	18	case	_	_
 15	partir	partir	VERB	_	VerbForm=Inf	14	fixed	_	_
-16	de	de	ADP	_	_	18	case	_	_
+16	de	de	ADP	_	_	14	fixed	_	_
 17	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	18	det	_	_
 18	años	año	NOUN	_	Gender=Masc|Number=Plur	13	obl	_	_
 19	30	30	NUM	_	NumForm=Digit|NumType=Card	18	appos	_	SpaceAfter=No
