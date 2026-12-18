@@ -96449,11 +96449,11 @@
 2	este	este	DET	_	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
 3	restaurante	restaurante	NOUN	_	Number=Sing	10	obl	_	SpaceAfter=No
 4	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
-5	a	a	ADP	_	ExtPos=SCONJ	9	mark	_	_
-6	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	fixed	_	_
-7	que	que	SCONJ	_	_	5	fixed	_	_
+5	a	a	ADP	_	_	6	case	_	_
+6	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	obl	_	_
+7	que	que	SCONJ	_	_	9	mark	_	_
 8	te	tú	PRON	_	Case=Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	9	obl:arg	_	_
-9	descuidas	descuidar	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	10	advcl	_	_
+9	descuidas	descuidar	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	6	acl	_	_
 10	intentan	intentar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 11-12	estafarte	_	_	_	_	_	_	_	_
 11	estafar	estafar	VERB	_	VerbForm=Inf	10	xcomp	_	_
