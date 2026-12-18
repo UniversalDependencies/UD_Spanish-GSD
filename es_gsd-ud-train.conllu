@@ -5549,8 +5549,8 @@
 3	abandonó	abandonar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	proyecto	proyecto	NOUN	_	Gender=Masc|Number=Sing	3	obj	_	_
-6	antes	antes	ADV	_	ExtPos=ADV	3	advmod	_	_
-7	de	de	ADP	_	_	6	fixed	_	_
+6	antes	antes	ADV	_	_	3	advmod	_	_
+7	de	de	ADP	_	_	12	mark	_	_
 8	que	que	SCONJ	_	_	12	mark	_	_
 9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
 10	álbum	álbum	NOUN	_	Gender=Masc|Number=Sing	12	nsubj:pass	_	_
@@ -141350,8 +141350,8 @@
 21	y	y	CCONJ	_	_	23	cc	_	_
 22	luego	luego	ADV	_	_	23	advmod	_	_
 23	vuela	volar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	conj	_	_
-24	a	a	ADP	_	ExtPos=ADV	27	advmod	_	_
-25	menos	menos	ADV	_	Degree=Cmp	24	fixed	_	_
+24	a	a	ADP	_	_	28	case	_	_
+25	menos	menos	ADV	_	Degree=Cmp|ExtPos=ADV	27	advmod	_	_
 26	de	de	ADP	_	_	24	fixed	_	_
 27	5	5	NUM	_	NumForm=Digit|NumType=Card	28	nummod	_	_
 28	metros	metro	NOUN	_	Gender=Masc|Number=Plur	23	obj	_	_
@@ -146370,10 +146370,10 @@
 4	de	de	ADP	_	_	6	case	_	_
 5	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
 6	bici	bici	NOUN	_	Gender=Fem	3	nmod	_	_
-7	ANTES	ante	ADV	_	ExtPos=ADV	9	advmod	_	_
-8	de	de	ADP	_	_	7	fixed	_	_
+7	ANTES	antes	ADV	_	_	1	advmod	_	_
+8	de	de	ADP	_	_	9	mark	_	_
 9-10	irte	_	_	_	_	_	_	_	_
-9	ir	ir	VERB	_	VerbForm=Inf	1	advcl	_	_
+9	ir	ir	VERB	_	VerbForm=Inf	7	advcl	_	_
 10	te	tú	PRON	_	Case=Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	9	obl:arg	_	_
 11	con	con	ADP	_	_	12	case	_	_
 12	ella	él	PRON	_	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	obl	_	SpaceAfter=No
@@ -256978,9 +256978,9 @@
 34	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	35	det	_	_
 35	corte	corte	NOUN	_	Gender=Fem|Number=Sing	32	nmod	_	_
 36	española	español	ADJ	_	Gender=Fem|Number=Sing	35	amod	_	_
-37	ante	ante	ADP	_	ExtPos=ADP	40	case	_	_
+37	ante	ante	ADP	_	_	40	case	_	_
 38-39	del	_	_	_	_	_	_	_	_
-38	de	de	ADP	_	_	37	fixed	_	_
+38	de	de	ADP	_	_	40	case	_	_
 39	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	det	_	_
 40	papa	papa	NOUN	_	Gender=Masc|Number=Sing	30	obl	_	_
 41	Pío	Pío	PROPN	_	_	40	appos	_	_
@@ -271903,8 +271903,8 @@
 # text = Anualmente egresan alrededor de 1.000 profesionales del las 49 carreras de grado.
 1	Anualmente	anualmente	ADV	_	_	2	advmod	_	_
 2	egresan	egresar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-3	alrededor	alrededor	ADV	_	ExtPos=ADP	5	case	_	_
-4	de	de	ADP	_	_	3	fixed	_	_
+3	alrededor	alrededor	ADV	_	_	5	advmod	_	_
+4	de	de	ADP	_	_	5	case	_	_
 5	1.000	1000	NUM	_	NumForm=Digit|NumType=Card	6	nummod	_	_
 6	profesionales	profesional	NOUN	_	Gender=Masc|Number=Plur	2	nsubj	_	_
 7-8	del	_	_	_	_	_	_	_	_
@@ -284556,10 +284556,10 @@
 
 # sent_id = es-train-019-s343
 # text = Anterior a la construcción del templo en San Antonio, los fieles SUD viajaban unos 320 km hasta el templo más cercano en Houston para participar en sus ceremonias religiosas.
-1	Anterior	anterior	ADJ	_	ExtPos=ADP|Number=Sing	4	case	_	_
-2	a	a	ADP	_	_	1	fixed	_	_
+1	Anterior	anterior	ADJ	_	Number=Sing	15	advmod	_	_
+2	a	a	ADP	_	_	4	case	_	_
 3	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
-4	construcción	construcción	NOUN	_	Gender=Fem|Number=Sing	15	obl	_	_
+4	construcción	construcción	NOUN	_	Gender=Fem|Number=Sing	1	obl	_	_
 5-6	del	_	_	_	_	_	_	_	_
 5	de	de	ADP	_	_	7	case	_	_
 6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
@@ -284570,7 +284570,7 @@
 11	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
 12	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	13	det	_	_
 13	fieles	fiel	NOUN	_	Number=Plur	15	nsubj	_	_
-14	SUD	Sud	PROPN	_	_	13	appos	_	_
+14	SUD	SUD	PROPN	_	_	13	appos	_	_
 15	viajaban	viajar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
 16	unos	uno	DET	_	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	17	obl	_	_
 17	320	320	NUM	_	NumForm=Digit|NumType=Card	18	nummod	_	_
@@ -333962,10 +333962,10 @@
 22	primera	primero	ADJ	_	Gender=Fem|Number=Sing|NumType=Ord	23	amod	_	_
 23	elección	elección	NOUN	_	Gender=Fem|Number=Sing	2	conj	_	SpaceAfter=No
 24	,	,	PUNCT	_	PunctType=Comm	31	punct	_	_
-25	antes	antes	ADV	_	ExtPos=ADP	28	case	_	_
-26	que	que	SCONJ	_	_	25	fixed	_	_
+25	antes	antes	ADV	_	_	31	advmod	_	_
+26	que	que	SCONJ	_	_	28	case	_	_
 27	a	a	ADP	_	_	28	case	_	_
-28	él	él	PRON	_	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	obl	_	_
+28	él	él	PRON	_	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	obl	_	_
 29	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	31	expl:pv	_	_
 30	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	31	obj	_	_
 31	ofrecieron	ofrecer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	23	parataxis	_	_
@@ -344325,11 +344325,11 @@
 5	involucrando	involucrar	VERB	_	VerbForm=Ger	4	advcl	_	_
 6	con	con	ADP	_	_	7	case	_	_
 7	Chippendales	Chippendales	PROPN	_	_	5	obl	_	_
-8	antes	antes	ADV	_	ExtPos=CCONJ	12	cc	_	_
-9	que	que	SCONJ	_	_	8	fixed	_	_
+8	antes	antes	ADV	_	_	4	advmod	_	_
+9	que	que	SCONJ	_	_	12	case	_	_
 10	con	con	ADP	_	_	12	case	_	_
 11	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	_	_
-12	Backstreet	Backstreet	PROPN	_	_	7	conj	_	_
+12	Backstreet	Backstreet	PROPN	_	_	8	obl	_	_
 13	y	y	CCONJ	_	_	14	cc	_	_
 14	es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
 15	Chippendales	Chippendales	PROPN	_	_	14	nsubj	_	_
