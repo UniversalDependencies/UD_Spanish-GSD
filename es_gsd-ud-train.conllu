@@ -136885,8 +136885,8 @@
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	Arsenal	Arsenal	PROPN	_	_	2	conj	_	_
 7	irán	ir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
-8	a	a	ADP	_	ExtPos=ADP	11	case	_	_
-9	por	por	ADP	_	_	8	fixed	_	_
+8	a	a	ADP	_	_	11	case	_	_
+9	por	por	ADP	_	_	11	case	_	_
 10	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
 11	fichaje	fichaje	NOUN	_	Gender=Masc|Number=Sing	7	obl	_	_
 12	de	de	ADP	_	_	13	case	_	_
@@ -136901,12 +136901,12 @@
 21	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
 22	Villarreal	Villarreal	PROPN	_	_	20	nsubj	_	SpaceAfter=No
 23	,	,	PUNCT	_	PunctType=Comm	28	punct	_	_
-24	unos	uno	DET	_	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	25	obl	_	_
+24	unos	uno	DET	_	Definite=Ind|Gender=Masc|Number=Plur|PronType=Art	26	det	_	_
 25	20	20	NUM	_	NumForm=Digit|NumType=Card	26	nummod	_	_
-26	millones	millón	NOUN	_	Gender=Masc|Number=Plur	28	nummod	_	_
-27	de	de	ADP	_	_	26	case	_	_
-28	euros	euro	NOUN	_	_	18	appos	_	_
-29	precisamente	precisamente	ADV	_	_	25	advmod	_	SpaceAfter=No
+26	millones	millón	NOUN	_	Gender=Masc|Number=Plur	18	appos	_	_
+27	de	de	ADP	_	_	28	case	_	_
+28	euros	euro	NOUN	_	Gender=Masc|Number=Plur	26	nmod	_	_
+29	precisamente	precisamente	ADV	_	_	26	advmod	_	SpaceAfter=No
 30	.	.	PUNCT	_	PunctType=Peri	7	punct	_	_
 
 # sent_id = es-train-010-s25
@@ -201691,10 +201691,10 @@
 22	vende	vender	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	_
 23	productos	producto	NOUN	_	Gender=Masc|Number=Plur	22	obj	_	_
 24-25	al	_	_	_	_	_	_	_	_
-24	a	a	ADP	_	ExtPos=ADV	22	advmod	_	_
-25	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	fixed	_	_
-26	por	por	ADP	_	_	24	fixed	_	_
-27	mayor	mayor	ADV	_	_	24	fixed	_	SpaceAfter=No
+24	a	a	ADP	_	_	27	case	_	_
+25	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+26	por	por	ADP	_	_	27	case	_	_
+27	mayor	mayor	ADV	_	_	22	obl	_	SpaceAfter=No
 28	.	.	PUNCT	_	PunctType=Peri	5	punct	_	_
 
 # sent_id = es-train-014-s139
