@@ -7662,8 +7662,8 @@
 
 # sent_id = es-train-001-s236
 # text = Es así como el 16 de enero de 2012 inició la ejecución de actividades de demolición, replanteo, tala de árboles y movimiento de tierras en las mismas instalaciones donde se había proyectado la construcción de La Palma Centro Comercial.
-1	Es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-2	así	así	ADV	_	_	1	advmod	_	_
+1	Es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	así	así	ADV	_	_	0	root	_	_
 3	como	como	SCONJ	_	_	10	mark	_	_
 4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	16	16	NUM	_	NumForm=Digit|NumType=Card	10	obl	_	_
@@ -7671,7 +7671,7 @@
 7	enero	enero	NOUN	_	_	5	nmod	_	_
 8	de	de	ADP	_	_	9	case	_	_
 9	2012	2012	NUM	_	NumForm=Digit|NumType=Card	7	nmod	_	_
-10	inició	iniciar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	1	advcl	_	_
+10	inició	iniciar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	csubj	_	_
 11	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
 12	ejecución	ejecución	NOUN	_	Gender=Fem|Number=Sing	10	obj	_	_
 13	de	de	ADP	_	_	14	case	_	_
@@ -7703,7 +7703,7 @@
 39	Palma	Palma	PROPN	_	_	36	nmod	_	_
 40	Centro	Centro	PROPN	_	_	39	appos	_	_
 41	Comercial	Comercial	PROPN	_	Number=Sing	40	flat	_	SpaceAfter=No
-42	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
+42	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
 # sent_id = es-train-001-s237
 # text = Este segundo controlador realiza las transferencias de 16 bits.
@@ -16840,31 +16840,31 @@
 # sent_id = es-train-002-s20
 # text = Es así como nacen partidos como PASR en el Estado Delta Amacuro, FVR en el Estado Miranda, FUVE en el Estado Anzoátegui, CRV en Caracas y otros, en enero del 2006, deciden agrupar todos esos partidos regionales para la creación del Partido Nacional y solicitan al Poder Electoral Venezolano (CNE) la autorización para utilizar el nombre de Partido Socialista de los Trabajadores con las siglas PASO, esta autoridad electoral les negó el nombre y entonces decidieron asumir la denominación de Izquierda Unida.
 1	Es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
-2	así	así	ADV	_	_	4	advmod	_	_
+2	así	así	ADV	_	_	0	root	_	_
 3	como	como	SCONJ	_	_	4	case	_	_
-4	nacen	nacer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	nacen	nacer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	csubj	_	_
 5	partidos	partido	NOUN	_	Gender=Masc|Number=Plur	4	obj	_	_
 6	como	como	SCONJ	_	_	7	case	_	_
-7	PASR	Pasr	PROPN	_	_	5	nmod	_	_
+7	PASR	PASR	PROPN	_	_	5	nmod	_	_
 8	en	en	ADP	_	_	10	case	_	_
 9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
 10	Estado	estado	NOUN	_	_	7	nmod	_	_
 11	Delta	Delta	PROPN	_	_	10	appos	_	_
 12	Amacuro	Amacuro	PROPN	_	_	11	flat	_	SpaceAfter=No
 13	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
-14	FVR	Fvr	PROPN	_	_	7	conj	_	_
+14	FVR	FVR	PROPN	_	_	7	conj	_	_
 15	en	en	ADP	_	_	17	case	_	_
 16	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
 17	Estado	Estado	PROPN	_	_	14	nmod	_	_
 18	Miranda	Miranda	PROPN	_	_	17	appos	_	SpaceAfter=No
 19	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
-20	FUVE	Fuve	PROPN	_	_	7	conj	_	_
+20	FUVE	FUVE	PROPN	_	_	7	conj	_	_
 21	en	en	ADP	_	_	23	case	_	_
 22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
 23	Estado	Estado	PROPN	_	_	20	nmod	_	_
 24	Anzoátegui	Anzoátegui	PROPN	_	_	23	appos	_	SpaceAfter=No
 25	,	,	PUNCT	_	PunctType=Comm	26	punct	_	_
-26	CRV	Crv	PROPN	_	_	7	conj	_	_
+26	CRV	CRV	PROPN	_	_	7	conj	_	_
 27	en	en	ADP	_	_	28	case	_	_
 28	Caracas	Caracas	PROPN	_	_	26	nmod	_	_
 29	y	y	CCONJ	_	_	30	cc	_	_
@@ -16935,7 +16935,7 @@
 91	de	de	ADP	_	_	92	case	_	_
 92	Izquierda	Izquierda	PROPN	_	Gender=Fem|Number=Sing	90	nmod	_	_
 93	Unida	Unida	PROPN	_	Gender=Fem|Number=Sing|VerbForm=Part	92	amod	_	SpaceAfter=No
-94	.	.	PUNCT	_	PunctType=Peri	38	punct	_	_
+94	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
 # sent_id = es-train-002-s21
 # text = Las problemáticas contemporáneas fundadas en la sostenibilidad (escasez de recursos naturales como el petróleo, el calentamiento global y la calidad de vida en las ciudades) ha hecho que esta disciplina cambie hacia una visión multidisciplinaria del transporte, donde el transporte público y el transporte en modos activos (bicicletas y peatones) ha cobrado una inmensa importancia.
@@ -112012,18 +112012,18 @@
 
 # sent_id = es-train-008-s183
 # text = Es así como Calvino y Nicolás Cop deciden escapar de París.
-1	Es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-2	así	así	ADV	_	_	1	advmod	_	_
+1	Es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	así	así	ADV	_	_	0	root	_	_
 3	como	como	SCONJ	_	_	8	mark	_	_
 4	Calvino	Calvino	PROPN	_	_	8	nsubj	_	_
 5	y	y	CCONJ	_	_	6	cc	_	_
 6	Nicolás	Nicolás	PROPN	_	_	4	conj	_	_
 7	Cop	Cop	PROPN	_	_	6	flat	_	_
-8	deciden	decidir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	conj	_	_
+8	deciden	decidir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	csubj	_	_
 9	escapar	escapar	VERB	_	VerbForm=Inf	8	xcomp	_	_
 10	de	de	ADP	_	_	11	case	_	_
 11	París	París	PROPN	_	_	9	obl	_	SpaceAfter=No
-12	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
+12	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
 # sent_id = es-train-008-s184
 # text = El barrio fue fundado en 1944 por el Servicio Nacional de Regiones Devastadas y Reparaciones (SNRDR).
@@ -122934,10 +122934,10 @@
 
 # sent_id = es-train-009-s55
 # text = Es así como logró equilibrar su vida y dedicarse con mayor preocupación a lo que más le gusta, practicar deportes.
-1	Es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-2	así	así	ADV	_	_	1	advmod	_	_
-3	como	como	ADV	_	_	4	advmod	_	_
-4	logró	lograr	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	1	csubj	_	_
+1	Es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	así	así	ADV	_	_	0	root	_	_
+3	como	como	SCONJ	_	_	4	mark	_	_
+4	logró	lograr	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	csubj	_	_
 5	equilibrar	equilibrar	VERB	_	VerbForm=Inf	4	xcomp	_	_
 6	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	det	_	_
 7	vida	vida	NOUN	_	Gender=Fem|Number=Sing	5	obj	_	_
@@ -122957,7 +122957,7 @@
 20	,	,	PUNCT	_	PunctType=Comm	21	punct	_	_
 21	practicar	practicar	VERB	_	VerbForm=Inf	15	appos	_	_
 22	deportes	deporte	NOUN	_	Gender=Masc|Number=Plur	21	obj	_	SpaceAfter=No
-23	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
+23	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
 # sent_id = es-train-009-s56
 # text = El lago también es utilizado para la natación, la navegación de recreo y el esquí acuático.
@@ -138983,8 +138983,8 @@
 7	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
 8	significando	significar	VERB	_	VerbForm=Ger	2	advcl	_	_
 9	algo	algo	PRON	_	Number=Sing|PronType=Ind	8	obj	_	_
-10	así	así	ADJ	_	_	9	amod	_	_
-11	como	como	SCONJ	_	_	15	case	_	_
+10	así	así	ADV	_	ExtPos=SCONJ	15	mark	_	_
+11	como	como	SCONJ	_	_	10	fixed	_	_
 12	"	"	PUNCT	_	PunctType=Quot	15	punct	_	SpaceAfter=No
 13	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	15	punct	_	SpaceAfter=No
 14	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
@@ -226386,8 +226386,8 @@
 
 # sent_id = es-train-015-s457
 # text = Así como el proceso de derogación de la prohibición del alcohol a escala nacional comenzó con la anulación de la ley de forma independiente por parte de cada estado, así ahora deben los estados tomar la iniciativa individualmente para revocar las leyes que prohíben la marihuana.
-1	Así	así	ADV	_	_	16	advmod	_	_
-2	como	como	SCONJ	_	_	16	mark	_	_
+1	Así	así	ADV	_	ExtPos=SCONJ	16	mark	_	_
+2	como	como	SCONJ	_	_	1	fixed	_	_
 3	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
 4	proceso	proceso	NOUN	_	Gender=Masc|Number=Sing	16	nsubj	_	_
 5	de	de	ADP	_	_	6	case	_	_
@@ -268452,8 +268452,8 @@
 
 # sent_id = es-train-018-s336
 # text = Así como las quebradas de los ríos de Huangamarca y Pollo, y de Otuzco en un amplio sector;
-1	Así	así	ADV	_	_	4	advmod	_	_
-2	como	como	SCONJ	_	_	4	case	_	_
+1	Así	así	ADV	_	ExtPos=SCONJ	4	mark	_	_
+2	como	como	SCONJ	_	_	1	fixed	_	_
 3	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	4	det	_	_
 4	quebradas	quebrada	NOUN	_	Gender=Fem|Number=Plur	0	root	_	_
 5	de	de	ADP	_	_	7	case	_	_
@@ -318596,17 +318596,17 @@
 10	.	.	PUNCT	_	PunctType=Peri	6	punct	_	_
 
 # sent_id = es-train-021-s436
-# text = Ronny Blaschke es un periodista "free - lance" aleman que acaba de publicar su último libro que, traducido al castellano, viene a decir algo así como "El ataque de la extrema derecha ¿Como los neonazis se apropiaron del fútbol?"
+# text = Ronny Blaschke es un periodista "free-lance" aleman que acaba de publicar su último libro que, traducido al castellano, viene a decir algo así como "El ataque de la extrema derecha ¿Como los neonazis se apropiaron del fútbol?"
 1	Ronny	Ronny	PROPN	_	_	5	nsubj	_	_
 2	Blaschke	Blaschke	PROPN	_	_	1	flat	_	_
 3	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
 4	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
 5	periodista	periodista	NOUN	_	Number=Sing	0	root	_	_
-6	"	"	PUNCT	_	PunctType=Quot	7	punct	_	SpaceAfter=No
-7	free	free	X	_	Number=Sing|Person=3	5	appos	_	_
-8	-	-	PUNCT	_	PunctType=Dash	9	punct	_	_
-9	lance	lance	X	_	Gender=Masc|Number=Sing	7	dep	_	SpaceAfter=No
-10	"	"	PUNCT	_	PunctType=Quot	7	punct	_	_
+6	"	"	PUNCT	_	PunctType=Quot	9	punct	_	SpaceAfter=No
+7	free	free	ADJ	_	Foreign=Yes	9	compound	_	Lang=en|SpaceAfter=No
+8	-	-	PUNCT	_	Foreign=Yes|PunctType=Dash	9	punct	_	Lang=en|SpaceAfter=No
+9	lance	lance	NOUN	_	Foreign=Yes|Number=Sing	5	nmod	_	Lang=en|SpaceAfter=No
+10	"	"	PUNCT	_	PunctType=Quot	9	punct	_	_
 11	aleman	alemán	ADJ	_	Gender=Masc|Number=Sing|Typo=Yes	5	amod	_	CorrectForm=alemán
 12	que	que	PRON	_	PronType=Rel	13	nsubj	_	_
 13	acaba	acabar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
@@ -318627,8 +318627,8 @@
 27	a	a	ADP	_	_	28	mark	_	_
 28	decir	decir	VERB	_	VerbForm=Inf	26	xcomp	_	_
 29	algo	algo	PRON	_	Number=Sing|PronType=Ind	28	obj	_	_
-30	así	así	ADV	_	_	29	advmod	_	_
-31	como	como	SCONJ	_	_	34	case	_	_
+30	así	así	ADV	_	ExtPos=SCONJ	34	mark	_	_
+31	como	como	SCONJ	_	_	30	fixed	_	_
 32	"	"	PUNCT	_	PunctType=Quot	34	punct	_	SpaceAfter=No
 33	El	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
 34	ataque	ataque	NOUN	_	Gender=Masc|Number=Sing	29	nmod	_	_
@@ -401850,10 +401850,10 @@
 
 # sent_id = es-train-027-s137
 # text = Es así como descubrió sus dotes para la pintura comenzando a plasmar sus obras en óleo sobre lienzo.
-1	Es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
-2	así	así	ADV	_	_	1	advmod	_	_
+1	Es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	así	así	ADV	_	_	0	root	_	_
 3	como	como	SCONJ	_	_	4	mark	_	_
-4	descubrió	descubrir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	1	advcl	_	_
+4	descubrió	descubrir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	csubj	_	_
 5	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	det	_	_
 6	dotes	dote	NOUN	_	Gender=Masc|Number=Plur	4	obj	_	_
 7	para	para	ADP	_	_	9	case	_	_
@@ -401868,7 +401868,7 @@
 16	óleo	óleo	NOUN	_	Gender=Masc|Number=Sing	10	obl	_	_
 17	sobre	sobre	ADP	_	_	18	case	_	_
 18	lienzo	lienzo	NOUN	_	Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
-19	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
+19	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
 
 # sent_id = es-train-027-s138
 # text = El protagonista es un soltero de mediana edad, enamorado de las mujeres.
@@ -407551,10 +407551,10 @@
 4	describir	describir	VERB	_	VerbForm=Inf	3	xcomp	_	_
 5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
 6	esqueleto	esqueleto	NOUN	_	Gender=Masc|Number=Sing	4	obj	_	_
-7	así	así	ADV	_	_	10	advmod	_	_
-8	como	como	SCONJ	_	_	7	mark	_	_
+7	así	así	ADV	_	ExtPos=SCONJ	10	mark	_	_
+8	como	como	SCONJ	_	_	7	fixed	_	_
 9	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
-10	cráneo	cráneo	NOUN	_	Gender=Masc|Number=Sing	6	conj	_	SpaceAfter=No
+10	cráneo	cráneo	NOUN	_	Gender=Masc|Number=Sing	4	xcomp	_	SpaceAfter=No
 11	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 12	pero	pero	CCONJ	_	_	16	cc	_	_
 13	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	14	det	_	_
