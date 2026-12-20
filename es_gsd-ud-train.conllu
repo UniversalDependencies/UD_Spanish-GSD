@@ -318604,7 +318604,7 @@
 5	periodista	periodista	NOUN	_	Number=Sing	0	root	_	_
 6	"	"	PUNCT	_	PunctType=Quot	9	punct	_	SpaceAfter=No
 7	free	free	ADJ	_	Foreign=Yes	9	compound	_	Lang=en|SpaceAfter=No
-8	-	-	PUNCT	_	Foreign=Yes|PunctType=Dash	9	punct	_	Lang=en|SpaceAfter=No
+8	-	-	PUNCT	_	Foreign=Yes	9	punct	_	Lang=en|SpaceAfter=No
 9	lance	lance	NOUN	_	Foreign=Yes|Number=Sing	5	nmod	_	Lang=en|SpaceAfter=No
 10	"	"	PUNCT	_	PunctType=Quot	9	punct	_	_
 11	aleman	alemán	ADJ	_	Gender=Masc|Number=Sing|Typo=Yes	5	amod	_	CorrectForm=alemán
@@ -401859,7 +401859,7 @@
 7	para	para	ADP	_	_	9	case	_	_
 8	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
 9	pintura	pintura	NOUN	_	Gender=Fem|Number=Sing	6	nmod	_	_
-10	comenzando	comenzar	VERB	_	VerbForm=Ger	1	advcl	_	_
+10	comenzando	comenzar	VERB	_	VerbForm=Ger	2	advcl	_	_
 11	a	a	ADP	_	_	12	mark	_	_
 12	plasmar	plasmar	VERB	_	VerbForm=Inf	10	xcomp	_	_
 13	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	14	det	_	_
