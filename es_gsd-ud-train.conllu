@@ -236390,9 +236390,9 @@
 5	propusiesen	proponer	VERB	_	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	16	advcl	_	_
 6	esto	este	PRON	_	Number=Sing|PronType=Dem	5	obj	_	SpaceAfter=No
 7	,	,	PUNCT	_	PunctType=Comm	5	punct	_	_
-8	a	a	ADP	_	ExtPos=SCONJ	13	mark	_	_
-9	menos	menos	ADV	_	Degree=Cmp	8	fixed	_	_
-10	que	que	SCONJ	_	_	8	fixed	_	_
+8	a	a	ADP	_	_	9	case	_	_
+9	menos	menos	ADV	_	Degree=Cmp	13	advmod	_	_
+10	que	que	SCONJ	_	_	13	mark	_	_
 11	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
 12	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
 13	pardillo	pardillo	NOUN	_	Gender=Masc|Number=Sing	16	advcl	_	_
@@ -236443,9 +236443,9 @@
 57-58	del	_	_	_	_	_	_	_	_
 57	de	de	ADP	_	_	61	case	_	_
 58	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	61	det	_	_
-59	Moby	Moby	PROPN	_	_	52	nmod	_	_
+59	Moby	Moby	PROPN	_	_	61	compound	_	_
 60	Dick	Dick	PROPN	_	_	59	flat	_	_
-61	Club	club	NOUN	_	_	59	flat	_	SpaceAfter=No
+61	Club	club	NOUN	_	Foreign=Yes	52	nmod	_	Lang=en|SpaceAfter=No
 62	,	,	PUNCT	_	PunctType=Comm	43	punct	_	_
 63	dos	dos	NUM	_	Number=Plur|NumForm=Word|NumType=Card	64	nummod	_	_
 64	veces	vez	NOUN	_	Gender=Fem|Number=Plur	65	nmod	_	_
