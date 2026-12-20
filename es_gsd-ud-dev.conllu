@@ -38889,7 +38889,7 @@
 23	.	.	PUNCT	_	PunctType=Peri	8	punct	_	_
 
 # sent_id = es-dev-003-s310
-# text = Todos los encuentros son jugados en la nación anfitriona, y los diez seleccionados nacionales Sub - 17 de la CONMEBOL participan en cada edición (a menos que alguna asociación se retire).
+# text = Todos los encuentros son jugados en la nación anfitriona, y los diez seleccionados nacionales Sub-17 de la CONMEBOL participan en cada edición (a menos que alguna asociación se retire).
 1	Todos	todo	DET	_	Gender=Masc|Number=Plur|PronType=Tot	3	det	_	_
 2	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	3	det	_	_
 3	encuentros	encontrar	VERB	_	Mood=Ind|Number=Plur|VerbForm=Fin	5	nsubj:pass	_	_
@@ -38905,20 +38905,20 @@
 13	diez	diez	NUM	_	Number=Plur|NumForm=Word|NumType=Card	14	nummod	_	_
 14	seleccionados	seleccionado	NOUN	_	Gender=Masc|Number=Plur	22	nsubj	_	_
 15	nacionales	nacional	ADJ	_	Number=Plur	14	amod	_	_
-16	Sub	sub	X	_	_	14	amod	_	_
-17	-	-	PUNCT	_	PunctType=Dash	18	punct	_	_
-18	17	17	NUM	_	NumForm=Digit|NumType=Card	16	dep	_	_
+16	Sub	sub	ADP	_	_	18	case	_	SpaceAfter=No
+17	-	-	PUNCT	_	PunctType=Dash	16	punct	_	SpaceAfter=No
+18	17	17	NUM	_	NumForm=Digit|NumType=Card	14	nmod	_	_
 19	de	de	ADP	_	_	21	case	_	_
 20	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
-21	CONMEBOL	Conmebol	PROPN	_	_	14	nmod	_	_
+21	CONMEBOL	CONMEBOL	PROPN	_	Gender=Fem|Number=Sing	14	nmod	_	_
 22	participan	participar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	_
 23	en	en	ADP	_	_	25	case	_	_
 24	cada	cada	DET	_	Number=Sing|PronType=Tot	25	det	_	_
 25	edición	edición	NOUN	_	Gender=Fem|Number=Sing	22	obl	_	_
 26	(	(	PUNCT	_	PunctSide=Ini|PunctType=Brck	33	punct	_	SpaceAfter=No
-27	a	a	ADP	_	ExtPos=SCONJ	33	mark	_	_
-28	menos	menos	ADV	_	Degree=Cmp	27	fixed	_	_
-29	que	que	SCONJ	_	_	27	fixed	_	_
+27	a	a	ADP	_	_	28	case	_	_
+28	menos	menos	ADV	_	Degree=Cmp	33	advmod	_	_
+29	que	que	SCONJ	_	_	33	mark	_	_
 30	alguna	alguno	DET	_	Gender=Fem|Number=Sing|PronType=Ind	31	det	_	_
 31	asociación	asociación	NOUN	_	Gender=Fem|Number=Sing	33	nsubj	_	_
 32	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	33	expl:pv	_	_

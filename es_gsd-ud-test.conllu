@@ -12126,14 +12126,14 @@
 7	complican	complicar	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	conj	_	_
 8	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
 9	vida	vida	NOUN	_	Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No
-10	,	,	PUNCT	_	PunctType=Comm	15	punct	_	_
-11	a	a	ADP	_	ExtPos=SCONJ	15	mark	_	_
-12	no	no	ADV	_	Polarity=Neg	11	fixed	_	_
-13	ser	ser	VERB	_	VerbForm=Inf	11	fixed	_	_
-14	que	que	SCONJ	_	_	11	fixed	_	_
-15	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	_
+10	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
+11	a	a	ADP	_	_	17	mark	_	_
+12	no	no	ADV	_	Polarity=Neg	17	advmod	_	_
+13	ser	ser	AUX	_	VerbForm=Inf	17	cop	_	_
+14	que	que	SCONJ	_	_	17	mark	_	_
+15	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	_
 16	para	para	ADP	_	_	17	mark	_	_
-17	sacar	sacar	VERB	_	VerbForm=Inf	15	advcl	_	_
+17	sacar	sacar	VERB	_	VerbForm=Inf	7	advcl	_	_
 18	dinero	dinero	NOUN	_	Gender=Masc|Number=Sing	17	obj	_	SpaceAfter=No
 19	.	.	PUNCT	_	PunctType=Peri	1	punct	_	_
 
