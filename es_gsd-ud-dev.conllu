@@ -8616,12 +8616,12 @@
 24	coche	coche	NOUN	_	Gender=Masc|Number=Sing	19	obl	_	_
 25	de	de	ADP	_	_	26	case	_	_
 26	alquiler	alquiler	NOUN	_	Gender=Masc|Number=Sing	24	nmod	_	SpaceAfter=No
-27	,	,	PUNCT	_	PunctType=Comm	32	punct	_	_
-28	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	32	nmod	_	_
-29	a	a	ADP	_	_	28	fixed	_	_
+27	,	,	PUNCT	_	PunctType=Comm	28	punct	_	_
+28	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	15	obl	_	_
+29	a	a	ADP	_	_	32	case	_	_
 30	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	32	det	_	_
 31	excelente	excelente	ADJ	_	Number=Sing	32	amod	_	_
-32	infraestructura	infraestructura	NOUN	_	Gender=Fem|Number=Sing	15	obl	_	_
+32	infraestructura	infraestructura	NOUN	_	Gender=Fem|Number=Sing	28	nmod	_	_
 33	de	de	ADP	_	_	34	case	_	_
 34	carreteras	carretera	NOUN	_	Gender=Fem|Number=Plur	32	nmod	_	SpaceAfter=No
 35	.	.	PUNCT	_	PunctType=Peri	7	punct	_	_
@@ -12154,10 +12154,10 @@
 29	datadas	datar	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part	26	acl	_	_
 30	como	como	SCONJ	_	_	31	case	_	_
 31	visigodas	visigodo	NOUN	_	Gender=Fem|Number=Plur	29	obl	_	_
-32	gracias	gracia	NOUN	_	ExtPos=ADP|Gender=Fem|Number=Plur	35	case	_	_
-33	a	a	ADP	_	_	32	fixed	_	_
+32	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	29	obl	_	_
+33	a	a	ADP	_	_	35	case	_	_
 34	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	35	det	_	_
-35	fíbula	fíbula	NOUN	_	Gender=Fem|Number=Sing	29	obl	_	_
+35	fíbula	fíbula	NOUN	_	Gender=Fem|Number=Sing	32	nmod	_	_
 36	de	de	ADP	_	_	37	case	_	_
 37	bronce	bronce	NOUN	_	Gender=Masc|Number=Sing	35	nmod	_	SpaceAfter=No
 38	.	.	PUNCT	_	PunctType=Peri	24	punct	_	_
@@ -13027,10 +13027,10 @@
 
 # sent_id = es-dev-001-s443
 # text = Gracias a la alianza entre dos empresas españolas se ha creado este encuentro virtual en el que a través de la plataforma conexión España profesionales del sector, expositores y clientes se citan y disponen de un lugar de encuentro en Internet para conectarse y explorar la industria y las oportunidades que ofrece el sector y el turismo español.
-1	Gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	4	nmod	_	_
-2	a	a	ADP	_	_	1	fixed	_	_
+1	Gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	11	obl	_	_
+2	a	a	ADP	_	_	4	case	_	_
 3	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
-4	alianza	alianza	NOUN	_	Gender=Fem|Number=Sing	11	obl	_	_
+4	alianza	alianza	NOUN	_	Gender=Fem|Number=Sing	1	nmod	_	_
 5	entre	entre	ADP	_	_	7	case	_	_
 6	dos	dos	NUM	_	Number=Plur|NumForm=Word|NumType=Card	7	nummod	_	_
 7	empresas	empresa	NOUN	_	Gender=Fem|Number=Plur	4	nmod	_	_
@@ -23494,10 +23494,10 @@
 19	de	de	ADP	_	_	20	case	_	_
 20	transmisión	transmisión	NOUN	_	Gender=Fem|Number=Sing	18	nmod	_	_
 21	aérea	aéreo	ADJ	_	Gender=Fem|Number=Sing	20	amod	_	_
-22	gracias	gracia	NOUN	_	ExtPos=ADP|Gender=Fem|Number=Plur	25	case	_	_
-23	a	a	ADP	_	_	22	fixed	_	_
+22	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	16	obl	_	_
+23	a	a	ADP	_	_	25	case	_	_
 24	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
-25	temperatura	temperatura	NOUN	_	Gender=Fem|Number=Sing	16	obl	_	_
+25	temperatura	temperatura	NOUN	_	Gender=Fem|Number=Sing	22	nmod	_	_
 26	constante	constante	ADJ	_	Number=Sing	25	amod	_	_
 27	de	de	ADP	_	_	29	case	_	_
 28	9	9	NUM	_	NumForm=Digit|NumType=Card	29	nummod	_	_
@@ -26952,10 +26952,10 @@
 
 # sent_id = es-dev-002-s398
 # text = Gracias a su adelantamiento y capacidad, fue promovido para profesionalizar sus estudios en la Escuela Nacional de Bellas teniendo como compañeros de generación a otros compañeros de la talla de Ignacio López Tarso, Luis Gimeno, Virginia Gutiérrez, Carlos Ancira y Ofelia Guillmain y como principal maestro a Xavier Villaurrutia.
-1	Gracias	gracia	NOUN	_	ExtPos=ADP|Gender=Fem|Number=Plur	4	case	_	_
-2	a	a	ADP	_	_	1	fixed	_	_
+1	Gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	9	obl	_	_
+2	a	a	ADP	_	_	4	case	_	_
 3	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	det	_	_
-4	adelantamiento	adelantamiento	NOUN	_	Gender=Masc|Number=Sing	9	obl	_	_
+4	adelantamiento	adelantamiento	NOUN	_	Gender=Masc|Number=Sing	1	nmod	_	_
 5	y	y	CCONJ	_	_	6	cc	_	_
 6	capacidad	capacidad	NOUN	_	Gender=Fem|Number=Sing	4	conj	_	SpaceAfter=No
 7	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
@@ -27783,9 +27783,9 @@
 13	con	con	ADP	_	_	15	case	_	_
 14	este	este	DET	_	Gender=Masc|Number=Sing|PronType=Dem	15	det	_	_
 15	servicio	servicio	NOUN	_	Gender=Masc|Number=Sing	12	obl	_	_
-16	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	18	nmod	_	_
-17	a	a	ADP	_	_	16	fixed	_	_
-18	iTunes	iTunes	PROPN	_	Gender=Fem|Number=Plur	12	obl	_	_
+16	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	12	obl	_	_
+17	a	a	ADP	_	_	18	case	_	_
+18	iTunes	iTunes	PROPN	_	Gender=Fem|Number=Plur	16	nmod	_	_
 19	Match	Match	PROPN	_	_	18	flat	_	SpaceAfter=No
 20	.	.	PUNCT	_	PunctType=Peri	12	punct	_	_
 

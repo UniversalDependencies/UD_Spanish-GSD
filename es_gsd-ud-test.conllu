@@ -2254,11 +2254,11 @@
 30	en	en	ADP	_	_	32	case	_	_
 31	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
 32	bolsillo	bolsillo	NOUN	_	Gender=Masc|Number=Sing	29	obl	_	_
-33	gracias	gracia	NOUN	_	ExtPos=ADP|Gender=Fem|Number=Plur	37	case	_	_
-34	a	a	ADP	_	_	33	fixed	_	_
+33	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	29	obl	_	_
+34	a	a	ADP	_	_	37	case	_	_
 35	sus	su	DET	_	Number=Plur|Person=3|Poss=Yes|PronType=Prs	37	det	_	_
 36	mágicos	mágico	ADJ	_	Gender=Masc|Number=Plur	37	amod	_	_
-37	dedos	dedo	NOUN	_	Gender=Masc|Number=Plur	29	obl	_	_
+37	dedos	dedo	NOUN	_	Gender=Masc|Number=Plur	33	nmod	_	_
 38	después	después	ADV	_	_	29	advcl	_	_
 39	de	de	ADP	_	_	40	case	_	_
 40	tocar	tocar	VERB	_	VerbForm=Inf	38	obl	_	_
@@ -3370,10 +3370,10 @@
 
 # sent_id = es-dev-004-s28
 # text = Gracias a la iteración Tunguska, el traje es lo suficientemente potente para alterar la configuración de las todas las nanoesporas.
-1	Gracias	gracia	NOUN	_	ExtPos=ADP|Gender=Fem|Number=Plur	4	case	_	_
-2	a	a	ADP	_	_	1	fixed	_	_
+1	Gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	10	nmod	_	_
+2	a	a	ADP	_	_	4	case	_	_
 3	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
-4	iteración	iteración	NOUN	_	Gender=Fem|Number=Sing	10	nmod	_	_
+4	iteración	iteración	NOUN	_	Gender=Fem|Number=Sing	1	nmod	_	_
 5	Tunguska	Tunguska	PROPN	_	_	4	appos	_	SpaceAfter=No
 6	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
 7	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
@@ -4874,9 +4874,9 @@
 5	eco	eco	NOUN	_	Gender=Masc|Number=Sing	4	advcl	_	_
 6	de	de	ADP	_	_	7	case	_	_
 7	ello	él	PRON	_	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nmod	_	_
-8	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	10	nmod	_	_
-9	a	a	ADP	_	_	8	fixed	_	_
-10	News	News	PROPN	_	_	4	obl	_	_
+8	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	4	obl	_	_
+9	a	a	ADP	_	_	10	case	_	_
+10	News	News	PROPN	_	_	8	nmod	_	_
 11	of	of	ADP	_	_	13	case	_	_
 12	The	the	DET	_	PronType=Ind	13	det	_	_
 13	World	World	PROPN	_	_	10	nmod	_	SpaceAfter=No
@@ -6826,10 +6826,10 @@
 19	a	a	ADP	_	_	21	case	_	_
 20	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
 21	entidad	entidad	NOUN	_	Gender=Fem|Number=Sing	18	obj	_	_
-22	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	25	nmod	_	_
-23	a	a	ADP	_	_	22	fixed	_	_
+22	gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	10	obl	_	_
+23	a	a	ADP	_	_	25	case	_	_
 24	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	25	det	_	_
-25	ingresos	ingreso	NOUN	_	Gender=Masc|Number=Plur	10	obl	_	_
+25	ingresos	ingreso	NOUN	_	Gender=Masc|Number=Plur	22	nmod	_	_
 26	procedentes	procedente	ADJ	_	Number=Plur	25	amod	_	_
 27	de	de	ADP	_	_	29	case	_	_
 28	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
@@ -8523,10 +8523,10 @@
 
 # sent_id = es-test-001-s114
 # text = Gracias a la voluntad de la Conselleria de Medio Ambiente, Agua, Urbanismo y Vivienda y del Ayuntamiento de Aspe, se modificó el proyecto inicial del sector, que en un principio tenía previsto destinar el 50 % de la edificabilidad a vivienda protegida, para que finalmente las 1.035 viviendas incluidas en este sector sean todas protegidas.
-1	Gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	4	nmod	_	_
-2	a	a	ADP	_	_	1	fixed	_	_
+1	Gracias	gracia	NOUN	_	Gender=Fem|Number=Plur	25	obl	_	_
+2	a	a	ADP	_	_	4	case	_	_
 3	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
-4	voluntad	voluntad	NOUN	_	Gender=Fem|Number=Sing	25	obl	_	_
+4	voluntad	voluntad	NOUN	_	Gender=Fem|Number=Sing	1	nmod	_	_
 5	de	de	ADP	_	_	7	case	_	_
 6	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
 7	Conselleria	conselleria	NOUN	_	_	4	nmod	_	_
