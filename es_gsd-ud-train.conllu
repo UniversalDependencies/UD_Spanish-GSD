@@ -400538,11 +400538,11 @@
 
 # sent_id = es-train-027-s94
 # text = Gracías a esta lealtad, tuvo como recompensa el ser elevado al grado de brigadier general y más adelante Secretario de Guerra, cargo que desempeñó desde 1785 hasta 1794.
-1	Gracías	gracia	NOUN	_	ExtPos=ADP|Gender=Fem|Number=Plur|Typo=Yes	4	case	_	CorrectForm=Gracias
-2	a	a	ADP	_	_	1	fixed	_	_
+1	Gracías	gracia	NOUN	_	Gender=Fem|Number=Plur|Typo=Yes	6	obl	_	CorrectForm=Gracias
+2	a	a	ADP	_	_	4	case	_	_
 3	esta	este	DET	_	Gender=Fem|Number=Sing|PronType=Dem	4	det	_	_
-4	lealtad	lealtad	NOUN	_	Gender=Fem|Number=Sing	6	obl	_	SpaceAfter=No
-5	,	,	PUNCT	_	PunctType=Comm	4	punct	_	_
+4	lealtad	lealtad	NOUN	_	Gender=Fem|Number=Sing	1	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
 6	tuvo	tener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 7	como	como	SCONJ	_	_	8	case	_	_
 8	recompensa	recompensa	NOUN	_	Gender=Fem|Number=Sing	6	obl	_	_
