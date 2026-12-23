@@ -18276,8 +18276,8 @@
 11	más	más	ADV	_	Degree=Cmp	12	advmod	_	_
 12	simples	simple	ADJ	_	Number=Plur	9	amod	_	SpaceAfter=No
 13	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
-14	como	como	SCONJ	_	ExtPos=ADP	16	case	_	_
-15	en	en	ADP	_	_	14	fixed	_	_
+14	como	como	SCONJ	_	_	16	case	_	_
+15	en	en	ADP	_	_	16	case	_	_
 16	Aplysia	Aplysia	PROPN	_	_	9	nmod	_	SpaceAfter=No
 17	,	,	PUNCT	_	PunctType=Comm	19	punct	_	_
 18	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
@@ -33455,8 +33455,8 @@
 5	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
 6	solo	solo	ADJ	_	Gender=Masc|Number=Sing	7	amod	_	_
 7	narrador	narrador	NOUN	_	Gender=Masc|Number=Sing	4	obj	_	_
-8	como	como	SCONJ	_	ExtPos=ADP	10	case	_	_
-9	en	en	ADP	_	_	8	fixed	_	_
+8	como	como	SCONJ	_	_	10	case	_	_
+9	en	en	ADP	_	_	10	case	_	_
 10	Fantasía	Fantasía	PROPN	_	_	4	obl	_	SpaceAfter=No
 11	,	,	PUNCT	_	PunctType=Comm	2	punct	_	_
 12	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	_	_
