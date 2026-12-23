@@ -48,7 +48,7 @@
     <feat name="Degree" value="Cmp" upos="ADJ,ADV,PRON">2060</feat><!-- más, mayor, menos, mejor, mejores, menor, mayores, menores, peor, peores -->
     <feat name="Degree" value="Pos" upos="ADJ">2</feat><!-- Annual, Clear -->
     <feat name="Degree" value="Sup" upos="ADJ">79</feat><!-- máximo, máxima, mínima, mínimo, mínimas, óptimo, máximas, máximos, mínimos, óptima -->
-    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">414</feat><!-- junto, a, además, debido, pese, en, respecto, como, cerca, por -->
+    <feat name="ExtPos" value="ADP" upos="ADJ,ADP,ADV,NOUN,SCONJ,VERB">412</feat><!-- junto, a, además, debido, pese, en, respecto, como, cerca, por -->
     <feat name="ExtPos" value="ADV" upos="ADP,ADV,CCONJ,SCONJ">233</feat><!-- además, a, más, hoy, en, ni, mientras, no, por, encima -->
     <feat name="ExtPos" value="CCONJ" upos="ADP,ADV,AUX,CCONJ,PRON,VERB">216</feat><!-- así, es, no, además, o, sino, ya, a, esto, sólo -->
     <feat name="ExtPos" value="PROPN" upos="NOUN,VERB">2</feat><!-- Llanto, danzo -->
@@ -116,7 +116,7 @@
     <dep name="acl">2871</dep>
     <dep name="acl:relcl">5294</dep>
     <dep name="advcl">7117</dep>
-    <dep name="advmod">11327</dep>
+    <dep name="advmod">11328</dep>
     <dep name="amod">24048</dep>
     <dep name="appos">8756</dep>
     <dep name="aux">3234</dep>
@@ -137,12 +137,12 @@
     <dep name="expl:impers">1</dep>
     <dep name="expl:pass">12</dep>
     <dep name="expl:pv">5336</dep>
-    <dep name="fixed">1631</dep>
+    <dep name="fixed">1629</dep>
     <dep name="flat">7432</dep>
     <dep name="goeswith">2</dep>
     <dep name="iobj">1</dep>
     <dep name="mark">8484</dep>
-    <dep name="nmod">39151</dep>
+    <dep name="nmod">39152</dep>
     <dep name="nsubj">18545</dep>
     <dep name="nsubj:outer">2</dep>
     <dep name="nsubj:pass">1254</dep>
