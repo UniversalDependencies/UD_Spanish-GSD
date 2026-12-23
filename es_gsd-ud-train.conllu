@@ -425717,11 +425717,11 @@
 
 # sent_id = es-train-028-s417
 # text = Contrario a cualquiera otra apreciación que le de relevancia o sentido (por ejemplo, que sea "hermoso") posiblemente genere alguna objeción o contradicción.
-1	Contrario	contrario	ADJ	_	ExtPos=ADP|Gender=Masc|Number=Sing	5	case	_	_
-2	a	a	ADP	_	_	1	fixed	_	_
+1	Contrario	contrario	ADJ	_	Gender=Masc|Number=Sing	23	advmod	_	_
+2	a	a	ADP	_	_	5	case	_	_
 3	cualquiera	cualquiera	DET	_	Number=Sing|PronType=Ind	5	det	_	_
 4	otra	otro	DET	_	Gender=Fem|Number=Sing|PronType=Ind	5	det	_	_
-5	apreciación	apreciación	NOUN	_	Gender=Fem|Number=Sing	23	obl	_	_
+5	apreciación	apreciación	NOUN	_	Gender=Fem|Number=Sing	1	obl	_	_
 6	que	que	PRON	_	PronType=Rel	8	nsubj	_	_
 7	le	él	PRON	_	Case=Dat|Number=Sing|Person=3|PronType=Prs	8	obl:arg	_	_
 8	de	dar	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|Typo=Yes|VerbForm=Fin	5	acl:relcl	_	CorrectForm=dé
