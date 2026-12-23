@@ -50141,8 +50141,8 @@
 1	Malas	mal	ADJ	_	Gender=Fem|Number=Plur	2	amod	_	_
 2	caras	cara	NOUN	_	Gender=Fem|Number=Plur	0	root	_	_
 3	y	y	CCONJ	_	_	7	cc	_	_
-4	como	como	SCONJ	_	ExtPos=SCONJ	7	mark	_	_
-5	si	si	SCONJ	_	_	4	fixed	_	_
+4	como	como	SCONJ	_	_	7	mark	_	_
+5	si	si	SCONJ	_	_	7	mark	_	_
 6	te	tú	PRON	_	Case=Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	7	obl:arg	_	_
 7	hicieran	hacer	VERB	_	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	2	conj	_	_
 8	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
@@ -56486,11 +56486,11 @@
 2	nos	yo	PRON	_	Case=Acc,Dat|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs	4	obj	_	_
 3	han	haber	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	_
 4	tratado	tratar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
-5	como	como	SCONJ	_	ExtPos=SCONJ	7	mark	_	_
-6	si	si	SCONJ	_	_	5	fixed	_	_
-7	estuvieramos	estar	VERB	_	Mood=Sub|Number=Plur|Person=1|Tense=Imp|Typo=Yes|VerbForm=Fin	4	advcl	_	CorrectForm=estuviéramos
+5	como	como	SCONJ	_	_	9	mark	_	_
+6	si	si	SCONJ	_	_	9	mark	_	_
+7	estuvieramos	estar	AUX	_	Mood=Sub|Number=Plur|Person=1|Tense=Imp|Typo=Yes|VerbForm=Fin	9	cop	_	CorrectForm=estuviéramos
 8	en	en	ADP	_	_	9	case	_	_
-9	casa	casa	NOUN	_	Gender=Fem|Number=Sing	7	obl	_	SpaceAfter=No
+9	casa	casa	NOUN	_	Gender=Fem|Number=Sing	4	advcl	_	SpaceAfter=No
 10	,	,	PUNCT	_	PunctType=Comm	14	punct	_	_
 11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
 12	restaurante	restaurante	NOUN	_	Number=Sing	14	nsubj	_	_
@@ -69706,8 +69706,8 @@
 # sent_id = es-train-005-s277
 # text = Y como si esto fuera poco, le dio otro golpe en Asunción.
 1	Y	y	CCONJ	_	_	9	cc	_	_
-2	como	como	ADV	_	ExtPos=SCONJ	6	mark	_	_
-3	si	si	SCONJ	_	_	2	fixed	_	_
+2	como	como	SCONJ	_	_	6	mark	_	_
+3	si	si	SCONJ	_	_	6	mark	_	_
 4	esto	este	PRON	_	Number=Sing|PronType=Dem	6	nsubj	_	_
 5	fuera	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	cop	_	_
 6	poco	poco	PRON	_	NumType=Card|PronType=Ind	9	advcl	_	SpaceAfter=No
@@ -98937,15 +98937,15 @@
 
 # sent_id = es-train-007-s233
 # text = ¿Podría el ejército permanecer en silencio como si se tratara de un delito cometido por un particular?
-1	¿	¿	PUNCT	_	PunctSide=Ini|PunctType=Qest	2	punct	_	SpaceAfter=No
-2	Podría	poder	VERB	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	0	root	_	_
+1	¿	¿	PUNCT	_	PunctSide=Ini|PunctType=Qest	5	punct	_	SpaceAfter=No
+2	Podría	poder	AUX	_	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	5	aux	_	_
 3	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
-4	ejército	ejército	NOUN	_	Gender=Masc|Number=Sing	2	nsubj	_	_
-5	permanecer	permanecer	VERB	_	VerbForm=Inf	2	xcomp	_	_
+4	ejército	ejército	NOUN	_	Gender=Masc|Number=Sing	5	nsubj	_	_
+5	permanecer	permanecer	VERB	_	VerbForm=Inf	0	root	_	_
 6	en	en	ADP	_	_	7	case	_	_
-7	silencio	silencio	NOUN	_	Gender=Masc|Number=Sing	2	obl	_	_
-8	como	como	SCONJ	_	ExtPos=SCONJ	11	mark	_	_
-9	si	si	SCONJ	_	_	8	fixed	_	_
+7	silencio	silencio	NOUN	_	Gender=Masc|Number=Sing	5	obl	_	_
+8	como	como	SCONJ	_	_	11	mark	_	_
+9	si	si	SCONJ	_	_	11	mark	_	_
 10	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	11	expl:pv	_	_
 11	tratara	tratar	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	advcl	_	_
 12	de	de	ADP	_	_	14	case	_	_
@@ -98955,7 +98955,7 @@
 16	por	por	ADP	_	_	18	case	_	_
 17	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
 18	particular	particular	NOUN	_	Number=Sing	15	obl:agent	_	SpaceAfter=No
-19	?	?	PUNCT	_	PunctSide=Fin|PunctType=Qest	2	punct	_	_
+19	?	?	PUNCT	_	PunctSide=Fin|PunctType=Qest	5	punct	_	_
 
 # sent_id = es-train-007-s234
 # text = El joven, devenido hombre, va a partir para realizar nuevas proezas, y deja a Brunilda, como prenda de amor y de su fidelidad, el anillo de oro que él robó procedente del tesoro que custodiaba el dragón, Fafner.
@@ -99775,8 +99775,8 @@
 10	todos	todo	DET	_	Gender=Masc|Number=Plur|PronType=Tot	12	det	_	_
 11	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	_	_
 12	trámites	trámite	NOUN	_	Gender=Masc|Number=Plur	9	obj	_	_
-13	como	como	ADV	_	ExtPos=SCONJ	17	mark	_	_
-14	si	si	SCONJ	_	_	13	fixed	_	_
+13	como	como	SCONJ	_	_	17	mark	_	_
+14	si	si	SCONJ	_	_	17	mark	_	_
 15	fuera	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	17	cop	_	_
 16	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
 17	vivienda	vivienda	NOUN	_	Gender=Fem|Number=Sing	9	advcl	_	_
@@ -104426,8 +104426,8 @@
 1	Los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	_
 2	planetas	planeta	NOUN	_	Gender=Masc|Number=Plur	7	nsubj	_	_
 3	pequeños	pequeño	ADJ	_	Gender=Masc|Number=Plur	2	amod	_	_
-4	como	como	ADV	_	ExtPos=SCONJ	7	mark	_	_
-5	si	si	SCONJ	_	_	4	fixed	_	_
+4	como	como	SCONJ	_	_	7	mark	_	_
+5	si	si	SCONJ	_	_	7	mark	_	_
 6	fueran	ser	AUX	_	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	7	cop	_	_
 7	monumentos	monumento	NOUN	_	Gender=Masc|Number=Plur	0	root	_	_
 8	increados	increado	ADJ	_	Gender=Masc|Number=Plur|VerbForm=Part	7	amod	_	_
@@ -199261,8 +199261,8 @@
 28	de	de	ADP	_	_	30	case	_	_
 29	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
 30	trabajo	trabajo	NOUN	_	Gender=Masc|Number=Sing	26	obl	_	_
-31	como	como	SCONJ	_	ExtPos=SCONJ	35	mark	_	_
-32	si	si	SCONJ	_	_	31	fixed	_	_
+31	como	como	SCONJ	_	_	35	mark	_	_
+32	si	si	SCONJ	_	_	35	mark	_	_
 33	fuera	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	35	cop	_	_
 34	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
 35	ladrón	ladrón	NOUN	_	Gender=Masc|Number=Sing	26	advcl	_	SpaceAfter=No
@@ -229182,10 +229182,10 @@
 35	tamaño	tamaño	NOUN	_	Gender=Masc|Number=Sing	33	obj	_	_
 36	demasiado	demasiado	ADV	_	_	37	advmod	_	_
 37	pequeño	pequeño	ADJ	_	Gender=Masc|Number=Sing	35	amod	_	_
-38	como	como	SCONJ	_	ExtPos=SCONJ	41	mark	_	_
-39	para	para	ADP	_	_	38	fixed	_	_
+38	como	como	SCONJ	_	_	41	mark	_	_
+39	para	para	ADP	_	_	41	mark	_	_
 40	ser	ser	AUX	_	VerbForm=Inf	41	cop	_	_
-41	capaces	capaz	ADJ	_	Number=Plur	33	advcl	_	_
+41	capaces	capaz	ADJ	_	Number=Plur	37	advcl	_	_
 42	de	de	ADP	_	_	43	mark	_	_
 43	donar	donar	VERB	_	VerbForm=Inf	41	advcl	_	_
 44	electrones	electrón	NOUN	_	Gender=Masc|Number=Plur	43	obj	_	_
@@ -271112,10 +271112,10 @@
 22	no	no	ADV	_	Polarity=Neg	23	advmod	_	_
 23	existen	existir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	advcl	_	SpaceAfter=No
 24	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
-25	es	ser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
-26	como	como	ADV	_	ExtPos=SCONJ	28	mark	_	_
-27	si	si	SCONJ	_	_	26	fixed	_	_
-28	cerrases	cerrar	VERB	_	Mood=Sub|Number=Sing|Person=2|Tense=Imp|VerbForm=Fin	25	advcl	_	_
+25	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
+26	como	como	SCONJ	_	_	28	mark	_	_
+27	si	si	SCONJ	_	_	28	mark	_	_
+28	cerrases	cerrar	VERB	_	Mood=Sub|Number=Sing|Person=2|Tense=Imp|VerbForm=Fin	25	csubj	_	_
 29	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
 30	hotelito	hotelito	NOUN	_	Gender=Masc|Number=Sing	28	obj	_	_
 31	para	para	ADP	_	_	32	case	_	_
@@ -279469,7 +279469,7 @@
 11	enfocados	enfocado	ADJ	_	Gender=Masc|Number=Plur|VerbForm=Part	0	root	_	_
 12	a	a	ADP	_	_	14	case	_	_
 13	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
-14	hidratación	hidratación	NOUN	_	Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+14	hidratación	hidratación	NOUN	_	Gender=Fem|Number=Sing	11	obl	_	SpaceAfter=No
 15	,	,	PUNCT	_	PunctType=Comm	16	punct	_	_
 16	rejuvenecimiento	rejuvenecimiento	NOUN	_	Gender=Masc|Number=Sing	14	conj	_	_
 17	de	de	ADP	_	_	19	case	_	_
@@ -279479,14 +279479,14 @@
 21	contorno	contorno	NOUN	_	Gender=Masc|Number=Sing	14	conj	_	_
 22	de	de	ADP	_	_	23	case	_	_
 23	ojos	ojo	NOUN	_	Gender=Masc|Number=Plur	21	nmod	_	_
-24	y	y	CCONJ	_	_	21	cc	_	_
-25	cómo	cómo	ADV	_	ExtPos=ADV|PronType=Int	30	advmod	_	_
-26	no	no	ADV	_	Polarity=Neg	25	fixed	_	SpaceAfter=No
-27	,	,	PUNCT	_	PunctType=Comm	25	punct	_	_
+24	y	y	CCONJ	_	_	30	cc	_	_
+25	cómo	cómo	ADV	_	PronType=Int	26	advmod	_	_
+26	no	no	ADV	_	Polarity=Neg	30	advcl	_	SpaceAfter=No
+27	,	,	PUNCT	_	PunctType=Comm	26	punct	_	_
 28-29	al	_	_	_	_	_	_	_	_
 28	a	a	ADP	_	_	30	case	_	_
 29	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
-30	público	público	NOUN	_	Gender=Masc|Number=Sing	14	nmod	_	_
+30	público	público	NOUN	_	Gender=Masc|Number=Sing	14	conj	_	_
 31	masculino	masculino	ADJ	_	Gender=Masc|Number=Sing	30	amod	_	SpaceAfter=No
 32	,	,	PUNCT	_	PunctType=Comm	36	punct	_	_
 33	cada	cada	DET	_	Number=Sing|PronType=Tot	34	det	_	_
@@ -364076,8 +364076,8 @@
 10	fue	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	11	cop	_	_
 11	impresionante	impresionante	ADJ	_	Number=Sing	2	conj	_	SpaceAfter=No
 12	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
-13	como	como	ADV	_	ExtPos=SCONJ	17	mark	_	_
-14	si	si	SCONJ	_	_	13	fixed	_	_
+13	como	como	SCONJ	_	_	17	mark	_	_
+14	si	si	SCONJ	_	_	17	mark	_	_
 15	me	yo	PRON	_	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	17	obl:arg	_	_
 16	hubieran	haber	AUX	_	Mood=Sub|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	17	aux	_	_
 17	construido	construir	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	11	advcl	_	_
@@ -398338,8 +398338,8 @@
 
 # sent_id = es-train-027-s27
 # text = Como que una hija de Guillermo, llamada Romila (de la que no se sabe la madre) es identificada con la que fue mujer y por tanto hermanastra de Bera, caso de que se hubiese producido este matrimonio (que no era excepcional en la época) Bera probablemente sería hijo de la primera mujer para poder casarse con una mujer más joven que él;
-1	Como	como	SCONJ	_	ExtPos=SCONJ	21	mark	_	_
-2	que	que	SCONJ	_	_	1	fixed	_	_
+1	Como	como	SCONJ	_	_	21	mark	_	_
+2	que	que	SCONJ	_	_	21	mark	_	_
 3	una	uno	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
 4	hija	hija	NOUN	_	Gender=Fem|Number=Sing	21	nsubj:pass	_	_
 5	de	de	ADP	_	_	6	case	_	_
@@ -417715,7 +417715,7 @@
 1	El	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
 2	verano	verano	NOUN	_	Gender=Masc|Number=Sing	6	nsubj	_	_
 3	cada	cada	DET	_	Number=Sing|PronType=Tot	4	det	_	_
-4	vez	vez	NOUN	_	Gender=Fem|Number=Sing	7	obl	_	_
+4	vez	vez	NOUN	_	Gender=Fem|Number=Sing	6	obl	_	_
 5	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
 6	va	ir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 7	quedando	quedar	VERB	_	VerbForm=Ger	6	xcomp	_	_
@@ -417729,7 +417729,7 @@
 15	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	18	expl:pv	_	_
 16	nos	yo	PRON	_	Case=Dat|Number=Plur|Person=1|PrepCase=Npr|PronType=Prs	18	obl:arg	_	_
 17	ha	haber	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	aux	_	_
-18	echado	echar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	7	conj	_	_
+18	echado	echar	VERB	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	6	conj	_	_
 19	encima	encima	ADV	_	_	18	advmod	_	_
 20	y	y	CCONJ	_	_	28	cc	_	_
 21	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
@@ -417739,30 +417739,30 @@
 25	rutina	rutina	NOUN	_	Gender=Fem|Number=Sing	22	nmod	_	_
 26	es	ser	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	cop	_	_
 27	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
-28	hecho	hecho	NOUN	_	Gender=Masc|Number=Sing	7	conj	_	_
+28	hecho	hecho	NOUN	_	Gender=Masc|Number=Sing	6	conj	_	_
 29	pero	pero	CCONJ	_	_	42	cc	_	SpaceAfter=No
 30	,	,	PUNCT	_	PunctType=Comm	36	punct	_	_
-31	como	como	ADV	_	ExtPos=SCONJ	36	mark	_	_
-32	si	si	SCONJ	_	_	31	fixed	_	_
+31	como	como	SCONJ	_	_	36	mark	_	_
+32	si	si	SCONJ	_	_	36	mark	_	_
 33	fuese	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	36	cop	_	_
 34	un	uno	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
 35	ilusorio	ilusorio	ADJ	_	Gender=Masc|Number=Sing	36	amod	_	_
-36	oasis	oasis	NOUN	_	Gender=Masc	42	advcl	_	_
+36	oasis	oasis	NOUN	_	Gender=Masc|Number=Sing	42	advcl	_	_
 37	en	en	ADP	_	_	39	case	_	_
 38	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	39	det	_	_
 39	calendario	calendario	NOUN	_	Gender=Masc|Number=Sing	36	nmod	_	SpaceAfter=No
 40	,	,	PUNCT	_	PunctType=Comm	36	punct	_	_
 41	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	42	expl:pv	_	_
-42	acerca	acercar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	_
+42	acerca	acercar	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	_
 43	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	44	det	_	_
-44	Puente	puente	NOUN	_	_	42	nsubj	_	_
+44	Puente	puente	NOUN	_	Gender=Masc|Number=Sing	42	nsubj	_	_
 45	de	de	ADP	_	_	47	case	_	_
 46	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	47	det	_	_
-47	Constitución	constitución	NOUN	_	_	44	nmod	_	SpaceAfter=No
+47	Constitución	constitución	NOUN	_	Gender=Fem|Number=Sing	44	nmod	_	SpaceAfter=No
 48	,	,	PUNCT	_	PunctType=Comm	51	punct	_	_
 49	¡	¡	PUNCT	_	PunctSide=Ini|PunctType=Excl	51	punct	_	SpaceAfter=No
 50	bendito	bendito	ADJ	_	Gender=Masc|Number=Sing|VerbForm=Part	51	amod	_	_
-51	puente	puente	NOUN	_	Gender=Masc|Number=Sing	42	dep	_	SpaceAfter=No
+51	puente	puente	NOUN	_	Gender=Masc|Number=Sing	42	parataxis	_	SpaceAfter=No
 52	!	!	PUNCT	_	PunctSide=Fin|PunctType=Excl	51	punct	_	_
 
 # sent_id = es-train-028-s172
