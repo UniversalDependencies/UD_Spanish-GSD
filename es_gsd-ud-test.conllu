@@ -5751,7 +5751,7 @@
 11	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	12	det	_	_
 12	vida	vida	NOUN	_	Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
 13	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
-14	sea	sea	CCONJ	_	_	17	cc	_	_
+14	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cc	_	_
 15	en	en	ADP	_	_	17	case	_	_
 16	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
 17	misma	mismo	NOUN	_	Gender=Fem|Number=Sing	5	obl	_	_
@@ -5893,9 +5893,9 @@
 3	quiere	querer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 4	a	a	ADP	_	_	5	case	_	_
 5	Benzema	Benzema	PROPN	_	_	3	obj	_	_
-6	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	advcl	_	_
+6	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	advcl	_	_
 7	como	como	SCONJ	_	_	8	mark	_	_
-8	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	_	_
+8	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	advcl	_	_
 9	y	y	CCONJ	_	_	10	cc	_	_
 10	viene	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
 11	a	a	ADP	_	_	13	case	_	_
@@ -8476,7 +8476,7 @@
 8	de	de	ADP	_	_	10	case	_	_
 9	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
 10	generación	generación	NOUN	_	Gender=Fem|Number=Sing	7	nmod	_	_
-11	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	_
+11	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	_
 12	con	con	ADP	_	_	13	case	_	_
 13	renovables	renovable	NOUN	_	Number=Plur	11	obl	_	_
 14	y	y	CCONJ	_	_	17	cc	_	_

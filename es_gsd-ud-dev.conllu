@@ -11364,7 +11364,7 @@
 33	rodeen	rodear	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	30	acl:relcl	_	SpaceAfter=No
 34	,	,	PUNCT	_	PunctType=Comm	36	punct	_	_
 35	ya	ya	ADV	_	_	36	advmod	_	_
-36	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	33	parataxis	_	_
+36	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	33	parataxis	_	_
 37	en	en	ADP	_	_	40	case	_	_
 38	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	40	det	_	_
 39	misma	mismo	ADJ	_	Gender=Fem|Number=Sing	40	amod	_	_
@@ -23557,7 +23557,7 @@
 36	en	en	ADP	_	_	37	case	_	_
 37	que	que	PRON	_	PronType=Rel	39	obl	_	_
 38	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	39	obj	_	_
-39	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	35	acl:relcl	_	_
+39	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	35	acl:relcl	_	_
 40	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	_	_
 41	antecedente	antecedente	NOUN	_	Gender=Masc|Number=Sing	39	nsubj	_	SpaceAfter=No
 42	)	)	PUNCT	_	PunctSide=Fin|PunctType=Brck	32	punct	_	SpaceAfter=No
@@ -26319,7 +26319,7 @@
 16	20.000	20000	NUM	_	NumForm=Digit|NumType=Card	15	nummod	_	SpaceAfter=No
 17	,	,	PUNCT	_	PunctType=Comm	20	punct	_	_
 18	o	o	CCONJ	_	ExtPos=CCONJ	20	cc	_	_
-19	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	fixed	_	_
+19	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	fixed	_	_
 20	$	$	SYM	_	Gender=Masc|Number=Sing|VerbForm=Part	15	conj	_	_
 21	80.000	80000	NUM	_	NumForm=Digit|NumType=Card	20	nummod	_	_
 22	por	por	ADP	_	_	23	case	_	_
@@ -26751,9 +26751,9 @@
 45	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	46	expl:pv	_	_
 46	sabe	saber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	conj	_	SpaceAfter=No
 47	,	,	PUNCT	_	PunctType=Comm	50	punct	_	_
-48	sea	sea	CCONJ	_	_	50	cc	_	_
+48	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	50	cc	_	_
 49	como	como	SCONJ	_	_	50	case	_	_
-50	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	56	advcl	_	SpaceAfter=No
+50	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	56	advcl	_	SpaceAfter=No
 51	,	,	PUNCT	_	PunctType=Comm	50	punct	_	_
 52	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	53	det	_	_
 53	Ballas	Ballas	PROPN	_	_	56	obj	_	_
@@ -35085,7 +35085,7 @@
 10	posibilidad	posibilidad	NOUN	_	Gender=Fem|Number=Sing	5	obj	_	_
 11	de	de	ADP	_	_	13	case	_	_
 12	que	que	SCONJ	_	_	13	mark	_	_
-13	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	_
+13	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	_
 14	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	15	det	_	_
 15	responsable	responsable	NOUN	_	Number=Sing	13	nsubj	_	_
 16	de	de	ADP	_	_	17	case	_	_
@@ -39056,7 +39056,7 @@
 5	encargar	encargar	VERB	_	VerbForm=Inf	2	xcomp	_	_
 6	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:pv	_	_
 7	como	como	SCONJ	_	_	8	case	_	_
-8	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	_	_
+8	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	_	_
 9	de	de	ADP	_	_	10	case	_	_
 10	Batman	Batman	PROPN	_	_	5	obl	_	SpaceAfter=No
 11	.	.	PUNCT	_	PunctType=Peri	2	punct	_	_
@@ -40339,7 +40339,7 @@
 4	musical	musical	ADJ	_	Number=Sing	3	amod	_	SpaceAfter=No
 5	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
 6	ya	ya	ADV	_	_	7	mark	_	_
-7	sea	ser	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	_
+7	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	_
 8	rock	rock	NOUN	_	Gender=Fem|Number=Sing|VerbForm=Part	7	nsubj	_	SpaceAfter=No
 9	,	,	PUNCT	_	PunctType=Comm	10	punct	_	_
 10	pop	pop	NOUN	_	_	8	conj	_	SpaceAfter=No
@@ -40520,7 +40520,7 @@
 27	escuela	escuela	NOUN	_	Gender=Fem|Number=Sing	21	obl	_	SpaceAfter=No
 28	,	,	PUNCT	_	PunctType=Comm	32	punct	_	_
 29	ya	ya	ADV	_	_	32	advmod	_	_
-30	sea	sea	CCONJ	_	_	29	cc	_	_
+30	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	cc	_	_
 31	por	por	ADP	_	_	32	case	_	_
 32	desinterés	desinterés	NOUN	_	Gender=Masc|Number=Sing	21	obl	_	_
 33	de	de	ADP	_	_	35	case	_	_
