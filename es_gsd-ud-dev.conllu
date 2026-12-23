@@ -26750,11 +26750,11 @@
 44	nunca	nunca	ADV	_	Polarity=Neg	46	advmod	_	_
 45	se	él	PRON	_	Case=Acc,Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	46	expl:pv	_	_
 46	sabe	saber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	conj	_	SpaceAfter=No
-47	,	,	PUNCT	_	PunctType=Comm	50	punct	_	_
-48	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	50	cc	_	_
-49	como	como	SCONJ	_	_	50	case	_	_
-50	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	56	advcl	_	SpaceAfter=No
-51	,	,	PUNCT	_	PunctType=Comm	50	punct	_	_
+47	,	,	PUNCT	_	PunctType=Comm	48	punct	_	_
+48	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	56	parataxis	_	_
+49	como	como	SCONJ	_	_	50	mark	_	_
+50	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	48	advcl	_	SpaceAfter=No
+51	,	,	PUNCT	_	PunctType=Comm	48	punct	_	_
 52	los	el	DET	_	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	53	det	_	_
 53	Ballas	Ballas	PROPN	_	_	56	obj	_	_
 54	y	y	CCONJ	_	_	55	cc	_	_
@@ -40519,8 +40519,8 @@
 26	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	_	_
 27	escuela	escuela	NOUN	_	Gender=Fem|Number=Sing	21	obl	_	SpaceAfter=No
 28	,	,	PUNCT	_	PunctType=Comm	32	punct	_	_
-29	ya	ya	ADV	_	_	32	advmod	_	_
-30	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	cc	_	_
+29	ya	ya	ADV	_	ExtPos=CCONJ	32	cc	_	_
+30	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	fixed	_	_
 31	por	por	ADP	_	_	32	case	_	_
 32	desinterés	desinterés	NOUN	_	Gender=Masc|Number=Sing	21	obl	_	_
 33	de	de	ADP	_	_	35	case	_	_

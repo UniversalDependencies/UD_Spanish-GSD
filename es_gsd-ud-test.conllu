@@ -5751,10 +5751,10 @@
 11	su	su	DET	_	Number=Sing|Person=3|Poss=Yes|PronType=Prs	12	det	_	_
 12	vida	vida	NOUN	_	Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
 13	,	,	PUNCT	_	PunctType=Comm	17	punct	_	_
-14	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cc	_	_
+14	sea	ser	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	_
 15	en	en	ADP	_	_	17	case	_	_
 16	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
-17	misma	mismo	NOUN	_	Gender=Fem|Number=Sing	5	obl	_	_
+17	misma	mismo	NOUN	_	Gender=Fem|Number=Sing	5	advcl	_	_
 18	o	o	CCONJ	_	_	21	cc	_	_
 19	en	en	ADP	_	_	21	case	_	_
 20	distinta	distinto	ADJ	_	Gender=Fem|Number=Sing	21	amod	_	_
