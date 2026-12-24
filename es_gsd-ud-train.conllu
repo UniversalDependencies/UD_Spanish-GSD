@@ -251888,13 +251888,13 @@
 
 # sent_id = es-train-017-s296
 # text = Esta rico, solo que deberían de echarle más ganas en el servicio a domicilio, tienes que repetir como 5 veces los datos, y el que contesta como que esta jugando.
-1	Esta	estar	AUX	_	Mood=Ind|Number=Sing|VerbForm=Fin	2	cop	_	_
+1	Esta	estar	AUX	_	Mood=Ind|Number=Sing|Typo=Yes|VerbForm=Fin	2	cop	_	CorrectForm=Está
 2	rico	rico	ADJ	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
 3	,	,	PUNCT	_	PunctType=Comm	8	punct	_	_
 4	solo	sólo	ADV	_	ExtPos=CCONJ	8	cc	_	_
 5	que	que	SCONJ	_	_	4	fixed	_	_
 6	deberían	deber	AUX	_	Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	8	aux	_	_
-7	de	de	ADP	_	_	6	fixed	_	_
+7	de	de	ADP	_	_	8	mark	_	_
 8-9	echarle	_	_	_	_	_	_	_	_
 8	echar	echar	VERB	_	VerbForm=Inf	2	conj	_	_
 9	le	él	PRON	_	Case=Dat|Number=Sing|Person=3|PronType=Prs	8	obl:arg	_	_
@@ -293398,11 +293398,11 @@
 22-23	del	_	_	_	_	_	_	_	_
 22	de	de	ADP	_	_	24	case	_	_
 23	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
-24	Partido	Partido	PROPN	_	Gender=Masc|Number=Sing	21	nmod	_	_
+24	Partido	partido	NOUN	_	Gender=Masc|Number=Sing	21	nmod	_	_
 25	de	de	ADP	_	_	27	case	_	_
 26	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	_	_
-27	Revolución	Revolución	PROPN	_	Gender=Fem|Number=Sing	24	nmod	_	_
-28	Democrática	Democrática	PROPN	_	_	27	amod	_	SpaceAfter=No
+27	Revolución	revolución	NOUN	_	Gender=Fem|Number=Sing	24	nmod	_	_
+28	Democrática	democrático	ADJ	_	Gender=Fem|Number=Sing	27	amod	_	SpaceAfter=No
 29	,	,	PUNCT	_	PunctType=Comm	30	punct	_	_
 30	Ricardo	Ricardo	PROPN	_	Gender=Masc|Number=Sing	21	appos	_	_
 31	Higuera	Higuera	PROPN	_	Gender=Masc|Number=Sing	30	flat	_	_
@@ -293419,7 +293419,7 @@
 42-43	del	_	_	_	_	_	_	_	_
 42	de	de	ADP	_	_	44	case	_	_
 43	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	44	det	_	_
-44	PRD	Prd	PROPN	_	_	41	nmod	_	_
+44	PRD	PRD	PROPN	_	_	41	nmod	_	_
 45	Veracruz	Veracruz	PROPN	_	_	44	flat	_	_
 46	que	que	PRON	_	PronType=Rel	47	nsubj	_	_
 47	tienen	tener	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	41	acl:relcl	_	_
@@ -293432,7 +293432,7 @@
 54	Herrera	Herrera	PROPN	_	_	53	flat	_	SpaceAfter=No
 55	,	,	PUNCT	_	PunctType=Comm	47	punct	_	_
 56	deberán	deber	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	58	aux	_	_
-57	de	de	ADP	_	_	56	fixed	_	_
+57	de	de	ADP	_	_	58	mark	_	_
 58-59	romperlas	_	_	_	_	_	_	_	_
 58	romper	romper	VERB	_	VerbForm=Inf	38	ccomp	_	_
 59	las	él	PRON	_	Case=Acc|Gender=Fem|Number=Plur|Person=3|PrepCase=Npr|PronType=Prs	58	obj	_	_
