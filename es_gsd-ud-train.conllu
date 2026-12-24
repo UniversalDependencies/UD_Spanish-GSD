@@ -102567,8 +102567,8 @@
 24	de	de	ADP	_	_	26	case	_	_
 25	las	el	DET	_	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	26	det	_	_
 26	hojas	hoja	NOUN	_	Gender=Fem|Number=Plur	23	nmod	_	_
-27	en	en	ADP	_	ExtPos=SCONJ	31	mark	_	_
-28	cuanto	cuanto	ADV	_	_	27	fixed	_	_
+27	en	en	ADP	_	_	28	case	_	_
+28	cuanto	cuanto	ADV	_	_	31	obl	_	_
 29	te	tú	PRON	_	Case=Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	31	obl:arg	_	_
 30	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	31	obj	_	_
 31	ponen	poner	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	advcl	_	_
@@ -126361,9 +126361,9 @@
 50	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	51	det	_	_
 51	delantal	delantal	NOUN	_	Gender=Masc|Number=Sing	48	nmod	_	SpaceAfter=No
 52	,	,	PUNCT	_	PunctType=Comm	60	punct	_	_
-53	por	por	ADP	_	ExtPos=SCONJ	60	mark	_	CorrectSpaceAfter=Yes|SpaceAfter=No
-54	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	53	fixed	_	_
-55	tanto	tanto	PRON	_	Gender=Masc|Number=Sing|NumType=Card|PronType=Dem	53	fixed	_	_
+53	por	por	ADP	_	_	55	case	_	CorrectSpaceAfter=Yes|SpaceAfter=No
+54	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	55	det	_	_
+55	tanto	tanto	PRON	_	Gender=Masc|Number=Sing|NumType=Card|PronType=Dem	60	obl	_	_
 56	ya	ya	ADV	_	_	60	cc	_	_
 57	no	no	ADV	_	Polarity=Neg	58	advmod	_	_
 58	sólo	sólo	ADV	_	_	60	advmod	_	_
@@ -321592,10 +321592,10 @@
 
 # sent_id = es-train-022-s36
 # text = Por lo tanto, reunió de urgencia a un poderoso ejército, con el cual marchó contra Eduardo.
-1	Por	por	ADP	_	ExtPos=SCONJ	5	mark	_	_
-2	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	1	fixed	_	_
-3	tanto	tanto	ADV	_	_	1	fixed	_	SpaceAfter=No
-4	,	,	PUNCT	_	PunctType=Comm	1	punct	_	_
+1	Por	por	ADP	_	_	3	case	_	_
+2	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	3	det	_	_
+3	tanto	tanto	ADV	_	_	5	obl	_	SpaceAfter=No
+4	,	,	PUNCT	_	PunctType=Comm	3	punct	_	_
 5	reunió	reunir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 6	de	de	ADP	_	_	7	case	_	_
 7	urgencia	urgencia	NOUN	_	Gender=Fem|Number=Sing	5	obl	_	_
@@ -354151,8 +354151,8 @@
 18	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
 19	octava	octavo	ADJ	_	Gender=Fem|Number=Sing|NumType=Ord	20	amod	_	_
 20	mayor	mayor	ADJ	_	Degree=Cmp|Number=Sing	13	conj	_	_
-21	en	en	ADP	_	ExtPos=ADV	24	advmod	_	_
-22	cuanto	cuanto	ADV	_	_	21	fixed	_	_
+21	en	en	ADP	_	_	22	case	_	_
+22	cuanto	cuanto	ADV	_	_	24	nmod	_	_
 23	a	a	ADP	_	_	24	case	_	_
 24	población	población	NOUN	_	Gender=Fem|Number=Sing	20	nmod	_	_
 25-26	del	_	_	_	_	_	_	_	_
